@@ -1,0 +1,6 @@
+ipykernel
+ipytest
+pytest
+folium
+pandas
+numpy
