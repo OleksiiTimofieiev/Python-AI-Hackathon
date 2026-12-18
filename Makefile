@@ -1,8 +1,8 @@
 # Virtual environment helpers, built on venv.sh. Run `make` to list the targets.
 #
-# make runs each recipe in a child shell, so it cannot activate or deactivate
-# the virtual environment in *your* shell: those two targets print the command
-# to run instead.
+# make cannot change the shell you run it from, so `make activate` opens a new
+# shell with .venv active, and `make deactivate` (run inside it) closes that
+# shell and returns you to the one you started from.
 #
 # Pick a different interpreter with: make create PYTHON=python3.12
 
@@ -23,13 +23,11 @@ $(STAMP): $(wildcard requirements.txt)
 	@bash ./venv.sh create
 	@touch $@
 
-activate: $(STAMP) ## Show how to activate .venv (creates it first if needed)
-	@echo "make cannot change your current shell. Run:"
-	@echo "    source venv.sh activate"
+activate: $(STAMP) ## Open a new shell with .venv active (creates .venv first if needed)
+	@bash ./venv.sh activate
 
-deactivate: ## Show how to deactivate .venv
-	@echo "make cannot change your current shell. Run:"
-	@echo "    source venv.sh deactivate"
+deactivate: ## Leave the shell opened by make activate
+	@bash ./venv.sh deactivate
 
 clean: ## Delete .venv (deactivate it first if it is active)
 	rm -rf $(VENV)
