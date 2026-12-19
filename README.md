@@ -22,7 +22,7 @@ Run `make` with no target to print this list.
 | Command           | What it does                                                                 |
 | ----------------- | ---------------------------------------------------------------------------- |
 | `make help`       | Show the available commands (the default when you run `make`).              |
-| `make create`     | Create `.venv` and install `requirements.txt`. Reinstalls when it changes.   |
+| `make create`     | Create `.venv` and sync it with `requirements.txt` when that file changes.   |
 | `make activate`   | Open a new shell with `.venv` active. Runs `make create` first if needed.    |
 | `make deactivate` | Leave the shell opened by `make activate`.                                   |
 | `make clean`      | Delete `.venv`. Deactivate it first if it is active.                         |
@@ -33,13 +33,16 @@ Run `make` with no target to print this list.
 shell (your zsh or bash, with your usual config) that has `.venv` active. Run
 `make deactivate` or `exit` inside it to go back to the shell you started from.
 
-### Adding a package
+### Adding or removing a package
 
-1. Add the package to `requirements.txt`.
-2. Run `make create`.
+Edit `requirements.txt` and save it. `.venv` follows it: packages you add are
+installed, and packages you delete are uninstalled (unless another installed
+package still needs them; their own dependencies stay installed).
 
-`make create` only reinstalls when `requirements.txt` has changed since the last
-install; otherwise it does nothing.
+- In the shell opened by `make activate`, this happens by itself at the next
+  prompt: press Enter or run any command.
+- Anywhere else, run `make create`. It does nothing if `requirements.txt` has
+  not changed since the last sync.
 
 ### Using a different Python version
 

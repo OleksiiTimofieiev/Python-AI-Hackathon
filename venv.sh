@@ -6,12 +6,14 @@
 #   source venv.sh activate     # activate .venv in the current shell
 #   source venv.sh deactivate   # deactivate the active virtual environment
 #   ./venv.sh create            # create + install only
+#   ./venv.sh sync              # install what requirements.txt adds, uninstall what it drops
 #   ./venv.sh activate          # open a new shell with .venv active (make activate)
 #   ./venv.sh deactivate        # run in that shell: close it (make deactivate)
 #
 # A script run as a child process cannot change the environment of the shell
 # that started it, so run that way, 'activate' opens a new shell (your zsh or
-# bash, with your usual config) instead, and 'deactivate' closes it.
+# bash, with your usual config) instead, and 'deactivate' closes it. That shell
+# syncs .venv at the next prompt whenever requirements.txt changes.
 #
 # Pick a different interpreter with PYTHON, e.g.:
 #   PYTHON=python3.12 source venv.sh create
@@ -51,14 +53,31 @@ _venv_shell() {
     # starts up breaks Powerlevel10k's instant prompt.
     cat > "$_v_tmp/rc" <<'EOF'
 . "$_VENV_SH_VENV/bin/activate"
+_venv_sh_dir="$_VENV_SH_VENV"
 unset _VENV_SH_VENV
-_venv_sh_exit_check() {
+# Before each prompt: exit if 'venv.sh deactivate' asked to, and sync .venv if
+# requirements.txt changed since the last sync (or since the last failed try).
+# Keeps $? for the prompt.
+_venv_sh_precmd() {
+    local _rc=$? _req="${_venv_sh_dir%/*}/requirements.txt"
+    local _stamp="$_venv_sh_dir/.installed" _failed="$VENV_SH_SHELL/sync-failed"
     if [ -e "$VENV_SH_SHELL/exit" ]; then exit 0; fi
+    if [ -f "$_req" ] && { [ ! -e "$_stamp" ] || [ "$_req" -nt "$_stamp" ]; } &&
+        { [ ! -e "$_failed" ] || [ "$_req" -nt "$_failed" ]; }; then
+        echo "requirements.txt changed: syncing .venv"
+        if command bash "${_venv_sh_dir%/*}/venv.sh" sync; then
+            command rm -f "$_failed"
+        else
+            command touch "$_failed"
+            echo "Could not sync .venv. Fix requirements.txt and save it to try again."
+        fi
+    fi
+    return $_rc
 }
 if [ -n "${ZSH_VERSION:-}" ]; then
-    precmd_functions+=(_venv_sh_exit_check)
+    precmd_functions+=(_venv_sh_precmd)
 else
-    PROMPT_COMMAND="_venv_sh_exit_check${PROMPT_COMMAND:+; $PROMPT_COMMAND}"
+    PROMPT_COMMAND="_venv_sh_precmd${PROMPT_COMMAND:+; $PROMPT_COMMAND}"
 fi
 EOF
 
@@ -66,6 +85,7 @@ EOF
     unset MAKELEVEL MAKEFLAGS MFLAGS
 
     echo "Opening a new shell with $_v_dir active ($("$_v_dir/bin/python" --version 2>&1))."
+    echo "Changes to requirements.txt are applied at the next prompt."
     echo "Leave it with: make deactivate (or exit)"
 
     case "${SHELL##*/}" in
@@ -124,15 +144,68 @@ _venv_main() {
                 "$_v_python" -m venv "$_v_dir" || return 1
                 "$_v_dir/bin/python" -m pip install --upgrade pip || return 1
             fi
-            if [ -f "$_venv_root/requirements.txt" ]; then
-                echo "Installing packages from requirements.txt"
-                "$_v_dir/bin/python" -m pip install -r "$_venv_root/requirements.txt" || return 1
-            fi
+            _venv_main sync || return 1
             if [ "$_venv_sourced" = 1 ]; then
                 _venv_main activate
             else
                 echo "Done. Activate it with: make activate (or source venv.sh activate)"
             fi
+            ;;
+
+        sync)
+            # .venv/.installed is a copy of requirements.txt as of the last sync.
+            # Its mtime is when that copy was taken, before installing: make, and
+            # the 'make activate' shell, sync again once requirements.txt is newer.
+            local _v_req="$_venv_root/requirements.txt" _v_stamp="$_v_dir/.installed"
+            if [ ! -x "$_v_dir/bin/python" ]; then
+                echo "error: no virtual environment at $_v_dir" >&2
+                echo "Create it first: make create (or source venv.sh create)" >&2
+                return 1
+            fi
+            rm -f "$_v_stamp.new"
+            if [ -f "$_v_req" ]; then
+                cp "$_v_req" "$_v_stamp.new" || return 1
+            else
+                touch "$_v_stamp.new" || return 1
+            fi
+            # Uninstall the packages that were in it last time and are not now,
+            # unless a package that stays installed depends on them.
+            "$_v_dir/bin/python" -I - "$_v_stamp" "$_v_stamp.new" <<'EOF' || { rm -f "$_v_stamp.new"; return 1; }
+import re, subprocess, sys
+from importlib.metadata import distributions
+
+def norm(name):
+    return re.sub(r"[-_.]+", "-", name).lower()
+
+def name_of(spec):
+    m = re.match(r"\s*([A-Za-z0-9][A-Za-z0-9._-]*)", spec)
+    return norm(m.group(1)) if m else None
+
+def listed(path):
+    try:
+        with open(path) as f:
+            lines = f.read().splitlines()
+    except OSError:
+        return set()
+    return {name_of(line) for line in lines
+            if line.strip() and not line.lstrip().startswith(("#", "-"))} - {None}
+
+installed = {norm(d.name or ""): d for d in distributions()}
+removed = (listed(sys.argv[1]) - listed(sys.argv[2])) & installed.keys()
+needed = {name_of(req) for name, dist in installed.items() if name not in removed
+          for req in dist.requires or [] if not re.search(r"\bextra\s*==", req)}
+for name in sorted(removed & needed):
+    print(f"Keeping {name}: removed from requirements.txt, but another package needs it", flush=True)
+gone = sorted(removed - needed)
+if gone:
+    print("Uninstalling, removed from requirements.txt:", " ".join(gone), flush=True)
+    sys.exit(subprocess.call([sys.executable, "-m", "pip", "uninstall", "-y", *gone]))
+EOF
+            if [ -f "$_v_req" ]; then
+                echo "Installing packages from requirements.txt"
+                "$_v_dir/bin/python" -m pip install -r "$_v_req" || { rm -f "$_v_stamp.new"; return 1; }
+            fi
+            mv -f "$_v_stamp.new" "$_v_stamp"
             ;;
 
         activate)
@@ -174,7 +247,7 @@ _venv_main() {
             ;;
 
         *)
-            echo "error: unknown command '$_v_cmd' (use create, activate, deactivate or help)" >&2
+            echo "error: unknown command '$_v_cmd' (use create, sync, activate, deactivate or help)" >&2
             return 1
             ;;
     esac

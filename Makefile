@@ -16,12 +16,12 @@ help: ## Show this help
 	@grep -E '^[a-z]+:.*## ' $(MAKEFILE_LIST) | \
 		awk 'BEGIN {FS = ":.*## "} {printf "  make %-11s %s\n", $$1, $$2}'
 
-create: $(STAMP) ## Create .venv and install requirements.txt (reinstalls when it changes)
+create: $(STAMP) ## Create .venv and sync it with requirements.txt (adds and removes packages)
 
-# The stamp is newer than requirements.txt once its packages are installed.
+# venv.sh writes the stamp: a copy of requirements.txt as of the last sync, so
+# make syncs again once requirements.txt is newer.
 $(STAMP): $(wildcard requirements.txt)
 	@bash ./venv.sh create
-	@touch $@
 
 activate: $(STAMP) ## Open a new shell with .venv active (creates .venv first if needed)
 	@bash ./venv.sh activate
