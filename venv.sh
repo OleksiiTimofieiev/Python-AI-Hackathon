@@ -5,10 +5,13 @@
 #   source venv.sh create       # create .venv, install requirements.txt, then activate
 #   source venv.sh activate     # activate .venv in the current shell
 #   source venv.sh deactivate   # deactivate the active virtual environment
-#   ./venv.sh create            # create + install only (an executed script cannot activate)
+#   ./venv.sh create            # create + install only
+#   ./venv.sh activate          # open a new shell with .venv active (make activate)
+#   ./venv.sh deactivate        # run in that shell: close it (make deactivate)
 #
-# 'activate' and 'deactivate' must be sourced: a script run as a child process
-# cannot change the environment of the shell that started it.
+# A script run as a child process cannot change the environment of the shell
+# that started it, so run that way, 'activate' opens a new shell (your zsh or
+# bash, with your usual config) instead, and 'deactivate' closes it.
 #
 # Pick a different interpreter with PYTHON, e.g.:
 #   PYTHON=python3.12 source venv.sh create
@@ -29,6 +32,78 @@ else
     return 1 2>/dev/null || exit 1
 fi
 _venv_root="$(cd "$(dirname "$_venv_script")" && pwd)"
+
+# 'activate' run as a program: start a new interactive shell that reads the
+# user's usual startup files and then activates .venv, so .venv/bin is first in
+# PATH. 'deactivate' run as a program inside it creates $VENV_SH_SHELL/exit; a
+# prompt hook sees the file once that command returns, and exits the shell.
+_venv_shell() {
+    local _v_dir="$1" _v_tmp _v_base="${TMPDIR:-/tmp}"
+
+    if [ -n "${VENV_SH_SHELL:-}" ] && [ "${VIRTUAL_ENV:-}" = "$_v_dir" ]; then
+        echo "Already in the shell opened by 'make activate'. Leave it with: make deactivate"
+        return 0
+    fi
+
+    _v_tmp="$(mktemp -d "${_v_base%/}/venv-sh.XXXXXX")" || return 1
+
+    # Read last by both zsh and bash. It must print nothing: output while zsh
+    # starts up breaks Powerlevel10k's instant prompt.
+    cat > "$_v_tmp/rc" <<'EOF'
+. "$_VENV_SH_VENV/bin/activate"
+unset _VENV_SH_VENV
+_venv_sh_exit_check() {
+    if [ -e "$VENV_SH_SHELL/exit" ]; then exit 0; fi
+}
+if [ -n "${ZSH_VERSION:-}" ]; then
+    precmd_functions+=(_venv_sh_exit_check)
+else
+    PROMPT_COMMAND="_venv_sh_exit_check${PROMPT_COMMAND:+; $PROMPT_COMMAND}"
+fi
+EOF
+
+    # The new shell must not look like a sub-make to the make commands run in it.
+    unset MAKELEVEL MAKEFLAGS MFLAGS
+
+    echo "Opening a new shell with $_v_dir active ($("$_v_dir/bin/python" --version 2>&1))."
+    echo "Leave it with: make deactivate (or exit)"
+
+    case "${SHELL##*/}" in
+        zsh)
+            # zsh has no --rcfile: point ZDOTDIR here, and have these files load
+            # the user's own from where zsh would have found them.
+            cat > "$_v_tmp/.zshenv" <<'EOF'
+ZDOTDIR="$_VENV_SH_ZDOTDIR"
+[ -f "$ZDOTDIR/.zshenv" ] && . "$ZDOTDIR/.zshenv"
+_VENV_SH_ZDOTDIR="$ZDOTDIR"   # the user's .zshenv may have changed it
+ZDOTDIR="$VENV_SH_SHELL"      # so that zsh reads .zshrc from here too
+EOF
+            cat > "$_v_tmp/.zshrc" <<'EOF'
+ZDOTDIR="$_VENV_SH_ZDOTDIR"
+unset _VENV_SH_ZDOTDIR
+# /etc/zshrc set HISTFILE from ZDOTDIR while ZDOTDIR pointed to this folder.
+if [ "${HISTFILE:-}" = "$VENV_SH_SHELL/.zsh_history" ]; then
+    HISTFILE="$ZDOTDIR/.zsh_history"
+fi
+[ -f "$ZDOTDIR/.zshrc" ] && . "$ZDOTDIR/.zshrc"
+. "$VENV_SH_SHELL/rc"
+EOF
+            VENV_SH_SHELL="$_v_tmp" _VENV_SH_VENV="$_v_dir" \
+                _VENV_SH_ZDOTDIR="${ZDOTDIR:-$HOME}" ZDOTDIR="$_v_tmp" "$SHELL" -i
+            ;;
+        *)
+            cat > "$_v_tmp/bashrc" <<'EOF'
+[ -f "$HOME/.bashrc" ] && . "$HOME/.bashrc"
+. "$VENV_SH_SHELL/rc"
+EOF
+            VENV_SH_SHELL="$_v_tmp" _VENV_SH_VENV="$_v_dir" \
+                bash --rcfile "$_v_tmp/bashrc" -i
+            ;;
+    esac
+
+    rm -rf "$_v_tmp"
+    echo "Left the .venv shell."
+}
 
 _venv_main() {
     # Names are prefixed so they cannot clash with variables set by bin/activate.
@@ -56,39 +131,46 @@ _venv_main() {
             if [ "$_venv_sourced" = 1 ]; then
                 _venv_main activate
             else
-                echo "Done. Activate it with: source venv.sh activate"
+                echo "Done. Activate it with: make activate (or source venv.sh activate)"
             fi
             ;;
 
         activate)
-            if [ "$_venv_sourced" != 1 ]; then
-                echo "error: 'activate' must be sourced: source venv.sh activate" >&2
-                return 1
-            fi
             if [ ! -f "$_v_dir/bin/activate" ]; then
                 echo "error: no virtual environment at $_v_dir" >&2
-                echo "Create it first: source venv.sh create" >&2
+                echo "Create it first: make create (or source venv.sh create)" >&2
                 return 1
             fi
-            . "$_v_dir/bin/activate" || return 1
-            echo "Activated $VIRTUAL_ENV ($(python --version 2>&1))"
+            if [ "$_venv_sourced" = 1 ]; then
+                . "$_v_dir/bin/activate" || return 1
+                echo "Activated $VIRTUAL_ENV ($(python --version 2>&1))"
+            else
+                _venv_shell "$_v_dir"
+            fi
             ;;
 
         deactivate)
-            if [ "$_venv_sourced" != 1 ]; then
-                echo "error: 'deactivate' must be sourced: source venv.sh deactivate" >&2
+            if [ "$_venv_sourced" = 1 ]; then
+                if [ -z "${VIRTUAL_ENV:-}" ] || ! command -v deactivate >/dev/null 2>&1; then
+                    echo "No virtual environment is active."
+                    return 0
+                fi
+                deactivate
+                echo "Deactivated."
+            elif [ -n "${VENV_SH_SHELL:-}" ] && [ -d "$VENV_SH_SHELL" ]; then
+                # In the shell opened by 'activate': it exits when this returns.
+                touch "$VENV_SH_SHELL/exit" || return 1
+            elif [ -n "${VIRTUAL_ENV:-}" ]; then
+                echo "error: $VIRTUAL_ENV was activated in this shell itself, not by 'make activate'," >&2
+                echo "and make cannot change this shell. Deactivate it with: deactivate" >&2
                 return 1
-            fi
-            if [ -z "${VIRTUAL_ENV:-}" ] || ! command -v deactivate >/dev/null 2>&1; then
+            else
                 echo "No virtual environment is active."
-                return 0
             fi
-            deactivate
-            echo "Deactivated."
             ;;
 
         help|-h|--help)
-            sed -n '2,15p' "$_venv_script" | sed 's/^# \{0,1\}//'
+            sed -n '2,/^$/p' "$_venv_script" | sed 's/^# \{0,1\}//'
             ;;
 
         *)
@@ -99,7 +181,7 @@ _venv_main() {
 }
 
 if _venv_main "$@"; then _venv_rc=0; else _venv_rc=1; fi
-unset -f _venv_main
+unset -f _venv_main _venv_shell
 unset _venv_script _venv_root _venv_sourced
 if [ "$_venv_rc" = 0 ]; then
     unset _venv_rc
