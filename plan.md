@@ -40,5 +40,9 @@ subway:
 population:
 
 
+task:
+
+- which parks and restaurants to include <- score + top 50
+
 
 
