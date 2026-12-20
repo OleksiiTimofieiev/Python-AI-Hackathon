@@ -4,3 +4,4 @@ pytest
 folium
 pandas
 numpy
+matplotlib
