@@ -1,0 +1,1967 @@
+park_id,name,borough,type,acres,lat,lon,subway_stations_800m,restaurants_500m
+B001,American Playground,Brooklyn,Playground,0.896,40.72878,-73.957908,2,105
+B002,Amersfort Park,Brooklyn,Neighborhood Park,3.557,40.628654,-73.939008,0,10
+B006,Beattie Square,Brooklyn,Triangle/Plaza,0.012,40.696179,-73.934109,4,66
+B007,Bensonhurst Park,Brooklyn,Recreational Field/Courts,17.5,40.596511,-74.001298,0,24
+B008,Betsy Head Park,Brooklyn,Community Park,10.555,40.663102,-73.913004,2,15
+B010,Brooklyn Botanic Garden,Brooklyn,Buildings/Institutions,47.57,40.66772,-73.963871,3,7
+B012,Brower Park,Brooklyn,Neighborhood Park,7.047,40.673839,-73.943392,3,23
+B016,Maria Hernandez Park,Brooklyn,Neighborhood Park,6.873,40.703172,-73.923864,4,179
+B017,Bushwick Playground,Brooklyn,Jointly Operated Playground,2.783,40.696002,-73.912134,3,67
+B018,Canarsie Park,Brooklyn,Community Park,132.2,40.629977,-73.891832,0,8
+B019,Carroll Park,Brooklyn,Neighborhood Park,1.874,40.6811,-73.995477,2,107
+B021,Commodore Barry Park,Brooklyn,Community Park,10.391,40.697296,-73.978938,1,16
+B023,Lafayette Playground,Brooklyn,Playground,0.517,40.692546,-73.930047,4,39
+B024,Orient Grove,Brooklyn,Garden,0.149,40.714751,-73.940226,3,102
+B025,Cooper Park,Brooklyn,Neighborhood Park,6.401,40.715853,-73.93724,2,46
+B026,Cuyler Gore Park,Brooklyn,Neighborhood Park,1.158,40.685662,-73.97194,7,115
+B027,Veterans Triangle,Brooklyn,Triangle/Plaza,0.025,40.656998,-73.903943,3,6
+B028,Dyker Beach Park,Brooklyn,Community Park,216.655,40.61128,-74.018906,0,0
+B029,Eastern Parkway,Brooklyn,Parkway,63.636,40.669896,-73.945835,3,44
+B030,Eastern Parkway Extension,Brooklyn,Mall,2.064,40.674013,-73.912843,2,17
+B031,Fidelity Triangle,Brooklyn,Triangle/Plaza,0.005,40.722453,-73.942926,1,58
+B032,Fort Greene Park,Brooklyn,Community Park,30.168,40.691525,-73.975511,5,64
+B035,John Paul Jones Park,Brooklyn,Neighborhood Park,5.317,40.610912,-74.034087,1,7
+B036,Fort Stirling Park,Brooklyn,Triangle/Plaza,0.214,40.698454,-73.996524,3,43
+B037,Freedom Triangle,Brooklyn,Triangle/Plaza,0.004,40.696652,-73.930641,3,79
+B040,Grand Army Plaza,Brooklyn,Triangle/Plaza,14.257,40.673946,-73.970134,3,60
+B041,Grant Gore,Brooklyn,Triangle/Plaza,0.019,40.675996,-73.952031,5,88
+B042,Gravesend Park,Brooklyn,Neighborhood Park,6.379,40.623559,-73.984351,3,12
+B043,Greenpoint Playground,Brooklyn,Playground,0.504,40.735728,-73.95901,1,55
+B044,Dr. Ronald McNair Park,Brooklyn,Neighborhood Park,1.361,40.670709,-73.962014,3,63
+B045,Heisser Triangle,Brooklyn,Triangle/Plaza,0.027,40.698853,-73.918122,4,112
+B047,Highland Park,Brooklyn,Flagship Park,45.059,40.68497,-73.8867,2,0
+B047A,Highland Park Childrens Garden,Brooklyn,Garden,0.41,40.682897,-73.887816,3,15
+B049,Irving Square Park,Brooklyn,Neighborhood Park,2.76,40.69244,-73.90918,2,41
+B050,Van Voorhees Playground,Brooklyn,Playground,5.739,40.69032,-73.999338,1,48
+B052,Leif Ericson Park,Brooklyn,Neighborhood Park,16.8,40.633342,-74.015963,2,55
+B054,Lincoln Terrace / Arthur S. Somers Park,Brooklyn,Community Park,17.14,40.666787,-73.926926,2,59
+B055,Sternberg Park,Brooklyn,Playground,4.044,40.706225,-73.947241,5,55
+B056,Martin Luther King Jr. Playground,Brooklyn,Playground,2.29,40.667693,-73.89044,4,10
+B057,Marine Park,Brooklyn,Community Park,800.0,40.596876,-73.920302,0,0
+B058,McCarren Park,Brooklyn,Community Park,36.493,40.720857,-73.951841,3,167
+B061,McLaughlin Park,Brooklyn,Recreational Field/Courts,1.976,40.696515,-73.986048,7,45
+B062,Memorial Gore,Brooklyn,Triangle/Plaza,0.066,40.714766,-73.942195,3,98
+B063,Milestone Park,Brooklyn,Neighborhood Park,0.476,40.609488,-73.999448,3,77
+B065,Ocean Parkway Malls,Brooklyn,Mall,140.0,40.612013,-73.969062,2,18
+B066,Owl's Head Park,Brooklyn,Neighborhood Park,24.218,40.640143,-74.032252,0,5
+B068,Parade Ground,Brooklyn,Recreational Field/Courts,39.5,40.650774,-73.968519,3,24
+B070,Machate Circle,Brooklyn,Triangle/Plaza,4.32,40.650999,-73.97218,2,19
+B073,Prospect Park,Brooklyn,Flagship Park,526.25,40.661356,-73.969685,1,1
+B077,Coffey Park,Brooklyn,Neighborhood Park,8.271,40.677666,-74.008461,0,30
+B078,Grace Playground,Brooklyn,Jointly Operated Playground,2.73,40.671369,-73.894432,7,12
+B079,Saratoga Park,Brooklyn,Neighborhood Park,3.214,40.684981,-73.919,4,42
+B080,Asser Levy Park,Brooklyn,Community Park,21.039,40.57473,-73.973529,4,29
+B082,Shore Park and Parkway,Brooklyn,Community Park,58.0,40.625774,-74.037041,0,0
+B085,Metropolitan Recreation Center,Brooklyn,Buildings/Institutions,0.181,40.714985,-73.960266,3,292
+B087,Sunset Park,Brooklyn,Community Park,24.498,40.647976,-74.003743,2,79
+B088,Herbert Von King Park,Brooklyn,Community Park,7.819,40.689673,-73.946621,2,45
+B089,Lowry Triangle,Brooklyn,Triangle/Plaza,0.11,40.680557,-73.964502,3,112
+B093,Weeksville Playground,Brooklyn,Playground,0.295,40.677238,-73.919456,2,12
+B094,Sgt. Joyce Kilmer Square,Brooklyn,Triangle/Plaza,0.001,40.625046,-73.992137,3,7
+B095,Ennis Playground,Brooklyn,Playground,0.554,40.670753,-73.993843,3,33
+B096,Sgt. William Dougherty Playground,Brooklyn,Playground,0.429,40.723645,-73.93705,0,13
+B097,Sledge Playground,Brooklyn,Playground,0.328,40.638177,-73.897825,0,21
+B098,Martin Luther Playground,Brooklyn,Playground,0.913,40.645776,-74.01973,2,27
+B099,Lt. Joseph Petrosino Park,Brooklyn,Playground,0.871,40.619119,-73.998511,4,20
+B100,Seth Low Playground/ Bealin Square,Brooklyn,Neighborhood Park,4.945,40.608136,-73.986359,2,20
+B102,Crispus Attucks Playground,Brooklyn,Playground,0.934,40.681578,-73.959192,4,66
+B103,Cypress Hills Playground,Brooklyn,Neighborhood Park,4.947,40.670444,-73.871682,1,9
+B105,Taaffe Playground,Brooklyn,Neighborhood Park,1.821,40.695275,-73.960701,1,39
+B106A,Police Officer John G. Scarangella Park,Brooklyn,Neighborhood Park,3.214,40.594666,-73.984339,4,23
+B106B,Lafayette Playground,Brooklyn,Jointly Operated Playground,1.187,40.594512,-73.985296,4,22
+B107,Lion's Pride Playground,Brooklyn,Playground,0.865,40.662695,-73.899765,6,4
+B109,Bill Brown Playground,Brooklyn,Neighborhood Park,3.214,40.592164,-73.945658,0,22
+B110,Marion Hopkinson Playground,Brooklyn,Neighborhood Park,1.32,40.681745,-73.913255,6,39
+B111,Washington Park,Brooklyn,Neighborhood Park,3.03,40.673053,-73.9847,2,120
+B111A,Washington Skate Park,Brooklyn,Jointly Operated Playground,1.549,40.672727,-73.985581,2,110
+B112,Lot,Brooklyn,Lot,0.975,40.711593,-73.965698,1,126
+B113A,Cadman Plaza Park,Brooklyn,Neighborhood Park,10.384,40.698378,-73.990558,5,68
+B113B,Korean War Veterans Plaza,Brooklyn,Neighborhood Park,1.195,40.695653,-73.990545,6,114
+B113C,Columbus Park,Brooklyn,Neighborhood Park,5.43,40.693654,-73.989972,7,153
+B113D,Lot,Brooklyn,Lot,2.878,40.700018,-73.989032,4,116
+B113E,Walt Whitman Park,Brooklyn,Triangle/Plaza,2.913,40.698226,-73.989365,5,54
+B114,Msgr. McGolrick Park,Brooklyn,Neighborhood Park,9.134,40.724441,-73.943354,1,52
+B115,Cohn Triangle,Brooklyn,Triangle/Plaza,0.07,40.707433,-73.964801,1,39
+B116,Zion Triangle,Brooklyn,Triangle/Plaza,0.213,40.668759,-73.918788,1,18
+B117,Lindsay Triangle,Brooklyn,Triangle/Plaza,0.039,40.704297,-73.948492,5,40
+B118A,St. Mary's Park,Brooklyn,Recreational Field/Courts,0.345,40.676456,-73.997265,2,53
+B118B,St. Mary's Park,Brooklyn,Playground,0.367,40.675785,-73.99754,2,43
+B121,Dodger Playground,Brooklyn,Playground,0.293,40.664881,-73.952374,3,62
+B123,Alben Square,Brooklyn,Triangle/Plaza,0.005,40.639247,-73.99423,3,31
+B124,William Sheridan Playground,Brooklyn,Jointly Operated Playground,1.17,40.715239,-73.964189,1,192
+B125,Calvert Vaux Park,Brooklyn,Recreational Field/Courts,85.527,40.584506,-73.994755,0,0
+B126,Red Hook Recreation Area,Brooklyn,Community Park,58.503,40.671869,-74.005701,0,5
+B126A,Todd Triangle,Brooklyn,Triangle/Plaza,0.035,40.672278,-74.009104,0,7
+B127,Martinez Playground,Brooklyn,Recreational Field/Courts,1.373,40.709065,-73.944589,7,115
+B128,Colonel David Marcus Playground,Brooklyn,Playground,1.974,40.609877,-73.969331,3,18
+B129,Kaiser Park,Brooklyn,Community Park,26.257,40.579178,-73.995916,0,5
+B130,Greenwood Playground,Brooklyn,Neighborhood Park,3.39,40.65037,-73.97638,2,17
+B131,Rudd Playground,Brooklyn,Playground,1.278,40.683372,-73.905394,5,10
+B132,Gilbert Ramirez Park,Brooklyn,Neighborhood Park,1.034,40.705953,-73.93454,2,72
+B135,Newtown Barge Playground,Brooklyn,Recreational Field/Courts,6.235,40.735924,-73.960976,1,25
+B137,Sixteen Sycamores Playground,Brooklyn,Playground,0.567,40.686749,-73.980928,8,127
+B139,Heckscher Playground,Brooklyn,Playground,1.24,40.695108,-73.918256,3,31
+B140,Banneker Playground,Brooklyn,Jointly Operated Playground,1.67,40.690453,-73.94896,2,30
+B141,City Line Park,Brooklyn,Jointly Operated Playground,6.05,40.679467,-73.874897,4,43
+B142,Bedford Playground,Brooklyn,Playground,0.996,40.70824,-73.963926,1,78
+B144,Ocean Hill Playground,Brooklyn,Jointly Operated Playground,1.595,40.674429,-73.912187,3,20
+B145,Thomas Greene Playground,Brooklyn,Community Park,2.525,40.680317,-73.985351,3,60
+B146,Quaker Parrot Park at the Dust Bowl,Brooklyn,Recreational Field/Courts,1.65,40.632686,-74.013505,2,80
+B147,Monsignor Crawford Field,Brooklyn,Recreational Field/Courts,2.291,40.614319,-73.91644,0,14
+B148,Rolph Henry Playground,Brooklyn,Playground,0.213,40.655849,-73.947605,2,48
+B149A,Elton Playground,Brooklyn,Playground,0.622,40.665932,-73.880738,2,9
+B149B,Linwood Playground,Brooklyn,Playground,0.705,40.666124,-73.880402,2,9
+B150,Kolbert Playground,Brooklyn,Playground,1.581,40.620071,-73.957999,2,22
+B151,Dome Playground,Brooklyn,Neighborhood Park,1.385,40.638201,-73.980184,2,29
+B152,Rappaport Playground,Brooklyn,Neighborhood Park,1.148,40.636983,-74.000705,4,45
+B153,South Pacific Playground,Brooklyn,Neighborhood Park,2.264,40.675649,-73.92029,2,11
+B154,Berry Playground,Brooklyn,Playground,0.327,40.712654,-73.963532,2,200
+B155,Triangle,Brooklyn,Triangle/Plaza,0.017,40.670154,-73.880013,2,11
+B156,Powell Playground,Brooklyn,Playground,1.024,40.671276,-73.904858,4,24
+B157,Kelly Park Playground,Brooklyn,Jointly Operated Playground,1.447,40.604374,-73.956463,2,8
+B158,Garibaldi Playground,Brooklyn,Playground,0.437,40.608949,-74.000071,3,87
+B159,Mount Prospect Park,Brooklyn,Neighborhood Park,7.79,40.671578,-73.966644,4,28
+B160,Ketchum Triangle,Brooklyn,Triangle/Plaza,0.057,40.605514,-73.982308,2,27
+B161,James Forten Playground,Brooklyn,Playground,0.59,40.676659,-73.965707,5,100
+B162,Brizzi Playground,Brooklyn,Playground,0.649,40.642411,-73.994637,3,24
+B163,Sperandeo Brothers Playground,Brooklyn,Jointly Operated Playground,2.799,40.677095,-73.88445,5,25
+B164,Bath Beach Park,Brooklyn,Playground,2.964,40.602436,-74.011082,0,12
+B165,Spring Creek Park,Brooklyn,Nature Area,54.963,40.659569,-73.862289,0,0
+B165A,Spring Creek Park,Brooklyn,Nature Area,2.203,40.640388,-73.878676,0,0
+B166B,Homecrest Playground,Brooklyn,Playground,2.372,40.586105,-73.9573,1,57
+B166C,Coney Island Boat Basin,Brooklyn,Recreational Field/Courts,36.81,40.582703,-73.991387,0,5
+B166D,McGuire Fields,Brooklyn,Recreational Field/Courts,77.181,40.613709,-73.899398,0,0
+B166E,Sixteen Lindens Triangle,Brooklyn,Triangle/Plaza,0.487,40.584388,-73.95242,1,72
+B167,La Guardia Playground,Brooklyn,Playground,0.406,40.710464,-73.959765,4,198
+B167A,La Guardia Playground,Brooklyn,Recreational Field/Courts,0.773,40.709894,-73.959134,3,167
+B168,Continental Army Plaza,Brooklyn,Triangle/Plaza,0.532,40.710584,-73.960451,3,193
+B169,Coney Island Beach & Boardwalk,Brooklyn,Waterfront Facility,399.473,40.571523,-73.978791,2,58
+B169A,Brighton Playground,Brooklyn,Playground,1.225,40.575178,-73.965394,2,37
+B169B,Poseidon Playground,Brooklyn,Recreational Field/Courts,2.944,40.572451,-73.992084,0,10
+B171,Linden Sitting Area,Brooklyn,Triangle/Plaza,0.139,40.653955,-73.918302,0,15
+B172,Heffernan Triangle,Brooklyn,Triangle/Plaza,0.029,40.646322,-73.995465,2,31
+B173,Fraser Square,Brooklyn,Triangle/Plaza,0.667,40.619953,-73.941195,0,9
+B174,Park,Brooklyn,Triangle/Plaza,0.061,40.6551,-73.921765,0,14
+B175,Dahill Triangle,Brooklyn,Triangle/Plaza,0.006,40.61252,-73.974303,3,30
+B176,Trust Triangle,Brooklyn,Triangle/Plaza,0.078,40.616555,-73.930147,0,29
+B179,Flatbush Malls,Brooklyn,Mall,0.8,40.632631,-73.960998,2,32
+B180,Flatbush Mall,Brooklyn,Mall,0.02,40.629627,-73.960092,3,4
+B182,Howard Malls,Brooklyn,Triangle/Plaza,0.191,40.663918,-73.919837,2,39
+B184,Avenue R Mall,Brooklyn,Mall,0.258,40.605204,-73.963718,2,45
+B190,Barone Triangle,Brooklyn,Triangle/Plaza,0.15,40.620131,-73.907553,0,9
+B191,Park,Brooklyn,Triangle/Plaza,0.097,40.640304,-73.994554,3,22
+B192,Russell Pedersen Playground,Brooklyn,Jointly Operated Playground,1.37,40.626384,-74.036185,1,1
+B192A,Fort Hamilton Athletic Field,Brooklyn,Recreational Field/Courts,6.02,40.626662,-74.037385,0,0
+B193,Hamilton Metz Field,Brooklyn,Neighborhood Park,2.112,40.662569,-73.940969,1,14
+B194,Harmony Triangle,Brooklyn,Triangle/Plaza,0.1,40.702985,-73.949878,5,22
+B196,Pvt. Sonsire Triangle,Brooklyn,Triangle/Plaza,0.036,40.71833,-73.952268,3,141
+B197,Mellett Playground,Brooklyn,Neighborhood Park,1.056,40.596998,-73.957469,2,67
+B200,Elizabeth Stroud Playground,Brooklyn,Playground,0.29,40.679677,-73.931116,1,30
+B202,Lithuania Square,Brooklyn,Triangle/Plaza,0.02,40.70822,-73.949715,5,88
+B205,Corporal Wiltshire Square,Brooklyn,Triangle/Plaza,0.051,40.610952,-73.953371,1,25
+B206,Sunners Playground,Brooklyn,Playground,0.197,40.632473,-73.92957,0,16
+B207,Sarsfield Playground,Brooklyn,Playground,0.579,40.62021,-73.937502,0,13
+B208,Pfc Norton Playground,Brooklyn,Playground,0.55,40.614558,-73.944859,0,8
+B209,Galapo Playground,Brooklyn,Playground,0.565,40.597999,-73.946736,2,33
+B210A,John Allen Payne Playground,Brooklyn,Playground,1.51,40.639964,-74.023865,2,17
+B210C,Cough Triangle,Brooklyn,Triangle/Plaza,0.032,40.674562,-74.00001,2,35
+B210F,Admiral Triangle,Brooklyn,Playground,0.433,40.676938,-74.001099,2,42
+B210G,Triangle Three Sixteen,Brooklyn,Triangle/Plaza,0.28,40.667321,-73.995019,3,32
+B210H,Harold Ickes Playground,Brooklyn,Playground,1.816,40.682459,-74.00592,0,31
+B210I,Gonzalo Plasencia Playground,Brooklyn,Jointly Operated Playground,1.236,40.652585,-74.008422,2,98
+B210J,Pena Herrera Playground,Brooklyn,Jointly Operated Playground,0.736,40.649305,-74.012044,2,71
+B210L,64th Street Community Garden,Brooklyn,Strip,0.009,40.637849,-74.018532,3,57
+B210M,Park,Brooklyn,Strip,0.008,40.635653,-74.016225,3,76
+B210N,Park,Brooklyn,Strip,0.002,40.634046,-74.013239,2,108
+B210O,Park,Brooklyn,Strip,0.006,40.638811,-74.024291,2,40
+B210P,Dan Ross Playground,Brooklyn,Playground,0.256,40.622793,-74.02157,1,46
+B210Q,Park,Brooklyn,Strip,0.004,40.620736,-74.017801,0,5
+B210R,Park,Brooklyn,Strip,0.004,40.620008,-74.021231,1,28
+B210S,Park,Brooklyn,Strip,0.004,40.619626,-74.022132,1,37
+B210T,Park,Brooklyn,Strip,0.004,40.620988,-74.024706,2,69
+B210U,Park,Brooklyn,Strip,0.002,40.615165,-74.024799,1,9
+B210V,Park,Brooklyn,Parkway,0.586,40.614128,-74.0271,1,22
+B210W,John J Carty Park,Brooklyn,Neighborhood Park,8.565,40.613273,-74.030161,1,25
+B211,Lady Moody Triangle,Brooklyn,Triangle/Plaza,0.052,40.596656,-73.974237,5,27
+B212,Hot Spot Tot Lot,Brooklyn,Playground,0.322,40.630875,-73.956411,4,3
+B213,Gravesend Triangle,Brooklyn,Triangle/Plaza,0.06,40.595032,-73.96942,3,13
+B214,Linden Park,Brooklyn,Jointly Operated Playground,9.445,40.65897,-73.886971,1,30
+B215,Decatur Playground,Brooklyn,Jointly Operated Playground,1.5,40.681439,-73.936557,2,60
+B216,Raymond Bush Playground,Brooklyn,Jointly Operated Playground,2.015,40.68636,-73.939633,1,71
+B217,Marcy Playground,Brooklyn,Community Park,3.201,40.695518,-73.950908,3,21
+B218,Paerdegat Park,Brooklyn,Community Park,3.56,40.638058,-73.938127,0,11
+B219,Callahan-Kelly Playground,Brooklyn,Community Park,3.461,40.678349,-73.905346,6,14
+B220,Washington Hall Park,Brooklyn,Playground,0.901,40.695344,-73.966787,0,67
+B221,Steuben Playground,Brooklyn,Neighborhood Park,1.171,40.69746,-73.963485,0,33
+B223A,Dimattina Playground,Brooklyn,Recreational Field/Courts,1.38,40.679986,-74.002794,1,39
+B223B,Dimattina Playground,Brooklyn,Playground,0.52,40.680697,-74.001967,1,53
+B223C,Park,Brooklyn,Strip,0.003,40.676929,-73.992953,3,40
+B223DA,Adam Yauch Park,Brooklyn,Playground,1.363,40.692102,-73.999153,2,44
+B223DB,Brooklyn Heights Promenade,Brooklyn,Triangle/Plaza,0.026,40.694745,-73.999467,2,31
+B223DC,Brooklyn Heights Promenade,Brooklyn,Triangle/Plaza,0.04,40.694711,-73.998002,2,50
+B223DD,Brooklyn Heights Promenade,Brooklyn,Triangle/Plaza,0.108,40.695565,-73.99822,3,43
+B223DE,Brooklyn Heights Promenade,Brooklyn,Triangle/Plaza,0.21,40.695687,-73.997674,3,44
+B223DF,Brooklyn Heights Promenade,Brooklyn,Triangle/Plaza,0.08,40.695957,-73.997801,3,44
+B223DG,Brooklyn Heights Promenade,Brooklyn,Triangle/Plaza,0.32,40.697408,-73.997251,3,57
+B223DH,Brooklyn Heights Promenade,Brooklyn,Triangle/Plaza,0.093,40.698734,-73.996462,3,50
+B223DI,Brooklyn Heights Promenade,Brooklyn,Triangle/Plaza,0.138,40.699092,-73.996283,3,54
+B223DJ,Brooklyn Heights Promenade,Brooklyn,Triangle/Plaza,0.09,40.69956,-73.996484,3,46
+B223E,Fruit Street Sitting Area,Brooklyn,Triangle/Plaza,0.92,40.700095,-73.99583,4,69
+B223F,Squibb Park,Brooklyn,Neighborhood Park,0.626,40.700904,-73.995492,3,76
+B223G,Hillside Dog Park,Brooklyn,Neighborhood Park,2.06,40.701398,-73.994346,3,91
+B223H,Harry Chapin Playground,Brooklyn,Playground,0.3,40.700669,-73.994933,4,78
+B223I,Anchorage Plaza,Brooklyn,Triangle/Plaza,2.2,40.701532,-73.991039,3,125
+B223IA,Clumber Corner,Brooklyn,Parkway,0.947,40.701093,-73.989289,3,119
+B223IB,Bar and Grill Park,Brooklyn,Parkway,0.489,40.701256,-73.988147,3,107
+B223IC,Park,Brooklyn,Triangle/Plaza,0.047,40.701012,-73.98732,3,95
+B223JA,Park,Brooklyn,Triangle/Plaza,0.09,40.701953,-73.988321,3,106
+B223JB,Susan Smith McKinney Steward Park,Brooklyn,Playground,1.884,40.701085,-73.985837,3,64
+B223JC,Bridge Park 3,Brooklyn,Recreational Field/Courts,1.934,40.700293,-73.985239,3,57
+B223JD,Maritcha R. Lyons Park,Brooklyn,Triangle/Plaza,0.233,40.70074,-73.986327,3,70
+B223K,Trinity Park,Brooklyn,Parkway,6.3,40.69917,-73.984311,4,38
+B223MA,Arbor Place,Brooklyn,Triangle/Plaza,0.068,40.695434,-73.979498,3,24
+B223NA,Classon Playground,Brooklyn,Playground,2.982,40.699066,-73.962062,0,5
+B223NB,Classon Triangle,Brooklyn,Triangle/Plaza,0.206,40.699256,-73.961146,0,5
+B223OA,Park,Brooklyn,Managed Sites,0.064,40.70347,-73.959937,2,9
+B223OB,Marcy Park South,Brooklyn,Recreational Field/Courts,0.357,40.707526,-73.958084,3,69
+B223OC,Rodney Park South,Brooklyn,Recreational Field/Courts,0.392,40.70755,-73.957295,4,73
+B223PA,Rodney Park Center,Brooklyn,Recreational Field/Courts,0.237,40.708485,-73.956691,4,98
+B223PB,Rodney Park North,Brooklyn,Recreational Field/Courts,0.37,40.709067,-73.956309,4,122
+B223PC,Strawberry Playground,Brooklyn,Playground,0.319,40.709718,-73.955902,4,152
+B223PD,Rodney Playground Center,Brooklyn,Neighborhood Park,0.189,40.710281,-73.955616,5,162
+B223PE,Blue Playground,Brooklyn,Playground,0.29,40.711159,-73.955075,5,180
+B223QA,Marcy Green South,Brooklyn,Triangle/Plaza,0.104,40.708746,-73.957284,4,109
+B223QB,Marcy Green Center,Brooklyn,Triangle/Plaza,0.195,40.709292,-73.956974,4,126
+B223QC,Marcy Green North,Brooklyn,Triangle/Plaza,0.137,40.710005,-73.956679,4,152
+B223R,Jaime Campiz Playground,Brooklyn,Playground,0.752,40.713546,-73.954384,4,212
+B223S,Macri Triangle,Brooklyn,Triangle/Plaza,0.57,40.714393,-73.952102,3,176
+B223T,Father Giorgio Triangle,Brooklyn,Triangle/Plaza,0.067,40.716157,-73.949716,3,126
+B223U,Lentol Garden,Brooklyn,Triangle/Plaza,0.762,40.720118,-73.945277,3,63
+B223V,Badame Sessa Triangle,Brooklyn,Triangle/Plaza,0.067,40.716968,-73.9481,3,124
+B224,P.O. Reinaldo Salgado Playground,Brooklyn,Neighborhood Park,2.289,40.687923,-73.925842,2,38
+B224A,Citizens For A Better Community,Brooklyn,Garden,0.299,40.687971,-73.926707,2,35
+B225,St. Andrew's Playground,Brooklyn,Neighborhood Park,3.38,40.678686,-73.942235,2,39
+B226,Mt. Carmel Triangle,Brooklyn,Triangle/Plaza,0.102,40.715835,-73.951655,3,140
+B227,P.S. 125 Playground,Brooklyn,Playground,0.208,40.665154,-73.90908,5,21
+B228,Dr. Green Playground,Brooklyn,Playground,1.791,40.667197,-73.907055,4,38
+B229,Triangle,Brooklyn,Triangle/Plaza,0.019,40.616449,-73.91645,0,25
+B230,Nicholas Naquan Heyward Jr. Park,Brooklyn,Neighborhood Park,1.041,40.684592,-73.987882,6,96
+B231,Samuel Goldberg Triangle,Brooklyn,Triangle/Plaza,0.015,40.611717,-73.978316,3,51
+B232,Dean Playground,Brooklyn,Neighborhood Park,1.3,40.680893,-73.973213,7,193
+B233,Park,Brooklyn,Triangle/Plaza,0.312,40.697991,-73.985667,5,31
+B234,Tilden Playground,Brooklyn,Neighborhood Park,1.19,40.647613,-73.931408,0,40
+B235,Herman Dolgon Playground,Brooklyn,Neighborhood Park,1.894,40.598095,-73.940007,0,23
+B236,Glenwood Playground,Brooklyn,Neighborhood Park,1.43,40.636737,-73.91978,0,17
+B237,John Hancock Playground,Brooklyn,Jointly Operated Playground,1.547,40.682335,-73.954533,2,85
+B239,Sheepshead Playground,Brooklyn,Jointly Operated Playground,2.087,40.588806,-73.94017,0,8
+B240,Tucker Place,Brooklyn,Triangle/Plaza,0.155,40.583402,-73.941264,0,6
+B242,Meucci Triangle,Brooklyn,Triangle/Plaza,0.045,40.595656,-73.983123,4,31
+B243,Golconda Playground,Brooklyn,Neighborhood Park,1.5,40.697826,-73.982285,3,10
+B244,McDonald Playground,Brooklyn,Neighborhood Park,3.485,40.600567,-73.972114,4,29
+B245,St. John's Park,Brooklyn,Community Park,9.04,40.674363,-73.934792,2,31
+B246,Jerome Playground,Brooklyn,Jointly Operated Playground,0.694,40.658932,-73.879602,0,7
+B247,Breukelen Ballfields,Brooklyn,Community Park,16.16,40.652515,-73.892503,1,23
+B248,Fox Playground,Brooklyn,Jointly Operated Playground,2.27,40.632335,-73.923933,0,24
+B249,Van Dyke Playground,Brooklyn,Neighborhood Park,1.398,40.664432,-73.904011,6,18
+B250,Nostrand Playground,Brooklyn,Jointly Operated Playground,3.023,40.638117,-73.947061,3,37
+B251,Manhattan Beach Park,Brooklyn,Community Park,42.941,40.576615,-73.943093,0,2
+B252,West Playground,Brooklyn,Neighborhood Park,2.387,40.587082,-73.970067,2,16
+B253,Albert L. Parham Playground,Brooklyn,Jointly Operated Playground,1.253,40.690373,-73.970774,3,81
+B254,Wingate Park,Brooklyn,Jointly Operated Playground,5.888,40.65857,-73.9442,2,14
+B255A,Park,Brooklyn,Strip,0.002,40.671306,-74.004003,1,7
+B255B,Park,Brooklyn,Strip,0.113,40.664748,-73.992534,3,74
+B255C,Purple Playground,Brooklyn,Playground,0.711,40.663004,-73.98967,2,92
+B255D,Park,Brooklyn,Parkway,0.281,40.662956,-73.988908,1,91
+B255E,Park,Brooklyn,Triangle/Plaza,0.736,40.661486,-73.988317,2,69
+B255F,Detective Joseph Mayrose Park,Brooklyn,Neighborhood Park,1.314,40.661481,-73.987658,2,69
+B255G,Butterfly Gardens,Brooklyn,Neighborhood Park,0.442,40.660222,-73.986504,2,53
+B255H,Thomas J. Cuite Park,Brooklyn,Playground,0.487,40.65424,-73.978663,2,14
+B255I,Park,Brooklyn,Parkway,0.438,40.654527,-73.97819,2,14
+B255J,Seeley Park,Brooklyn,Triangle/Plaza,0.364,40.653433,-73.977932,2,15
+B255K,Sitting Area,Brooklyn,Triangle/Plaza,0.93,40.652703,-73.976888,1,17
+B255M,Park,Brooklyn,Triangle/Plaza,0.205,40.650906,-73.974006,1,23
+B255N,Park,Brooklyn,Triangle/Plaza,0.116,40.650049,-73.973536,1,29
+B255O,Park,Brooklyn,Triangle/Plaza,0.058,40.656969,-73.981894,1,35
+B256,Brooklyn Academy Of Music,Brooklyn,Managed Sites,0.965,40.686461,-73.977694,8,158
+B257,Frost Playground,Brooklyn,Playground,0.739,40.718727,-73.93901,2,16
+B258,Brevoort Playground,Brooklyn,Playground,1.485,40.680466,-73.922754,2,23
+B259,Underwood Park,Brooklyn,Neighborhood Park,1.187,40.688579,-73.966422,5,45
+B260,Howard Playground,Brooklyn,Community Park,1.0,40.671727,-73.90809,3,35
+B260A,Howard Pool,Brooklyn,Community Park,0.67,40.672751,-73.90894,4,32
+B262,Potomac Playground,Brooklyn,Jointly Operated Playground,1.315,40.682067,-73.944303,2,76
+B263,Sumner Playground,Brooklyn,Jointly Operated Playground,1.97,40.697274,-73.942755,4,49
+B264,Roebling Playground,Brooklyn,Jointly Operated Playground,1.23,40.706346,-73.96172,2,37
+B265,Rainbow Playground,Brooklyn,Playground,0.46,40.640558,-74.011089,3,166
+B266,Star Spangled Playground,Brooklyn,Jointly Operated Playground,1.687,40.691893,-73.957948,2,51
+B267,Winthrop Playground,Brooklyn,Jointly Operated Playground,1.252,40.656566,-73.954362,4,58
+B268,Nautilus Playground,Brooklyn,Playground,1.38,40.571729,-73.996276,0,5
+B270,Brownsville Playground,Brooklyn,Community Park,3.017,40.656516,-73.902206,3,3
+B271,Railroad Playground,Brooklyn,Neighborhood Park,2.3,40.649428,-73.914262,0,10
+B272,Marlboro Playground,Brooklyn,Neighborhood Park,1.072,40.591217,-73.980839,4,11
+B273,Aimee Triangle,Brooklyn,Triangle/Plaza,0.11,40.612987,-73.943981,0,8
+B274,Bayview Playground,Brooklyn,Jointly Operated Playground,1.21,40.634913,-73.88691,0,11
+B275,Grady Playground,Brooklyn,Jointly Operated Playground,3.403,40.583049,-73.964705,1,13
+B277,Benson Playground,Brooklyn,Jointly Operated Playground,0.934,40.602429,-74.002253,3,88
+B278,Sam Leggio Triangle,Brooklyn,Triangle/Plaza,0.011,40.685309,-73.882377,3,6
+B279,Wilson Playground,Brooklyn,Jointly Operated Playground,1.606,40.642661,-73.894841,1,7
+B280,Nellie Bly Park,Brooklyn,Managed Sites,1.056,40.590843,-73.994459,0,8
+B282,Patrick O'Rourke Playground,Brooklyn,Jointly Operated Playground,1.23,40.619158,-74.014018,0,14
+B283,Belmont Playground,Brooklyn,Jointly Operated Playground,0.682,40.675489,-73.862835,3,25
+B284,Marc And Jason's Playground,Brooklyn,Community Park,1.148,40.663491,-73.949548,4,51
+B285,Harry Maze Playground,Brooklyn,Neighborhood Park,2.427,40.643414,-73.92317,0,8
+B286,Bartlett Playground,Brooklyn,Playground,1.032,40.700895,-73.946085,5,49
+B287,Andries Playground,Brooklyn,Jointly Operated Playground,0.964,40.622842,-73.94647,0,11
+B288,Slope Park Playground,Brooklyn,Jointly Operated Playground,0.504,40.661273,-73.989518,2,66
+B289,Cutinella Triangle,Brooklyn,Triangle/Plaza,0.076,40.591904,-73.976948,5,18
+B290,Public Place,Brooklyn,Triangle/Plaza,0.112,40.678313,-73.865204,3,42
+B291,Power Playground,Brooklyn,Neighborhood Park,2.295,40.618125,-73.927313,0,37
+B292,Pratt Playground,Brooklyn,Neighborhood Park,0.918,40.692629,-73.962512,2,53
+B293,Classon Playground,Brooklyn,Jointly Operated Playground,1.336,40.689423,-73.96055,3,56
+B294,Jackie Robinson Park Playground,Brooklyn,Jointly Operated Playground,1.774,40.680229,-73.927749,2,31
+B295,Oxport Playground,Brooklyn,Jointly Operated Playground,1.033,40.697596,-73.976229,0,21
+B296,Luna Playground,Brooklyn,Playground,1.76,40.576098,-73.978407,3,83
+B297,Albemarle Playground,Brooklyn,Jointly Operated Playground,0.538,40.645928,-73.980585,2,43
+B298,Stockton Playground,Brooklyn,Jointly Operated Playground,1.089,40.697284,-73.948674,4,23
+B301,Greene Playground,Brooklyn,Jointly Operated Playground,0.917,40.686341,-73.965987,5,56
+B302,Charlie's Place,Brooklyn,Playground,1.26,40.699122,-73.945945,4,45
+B304,Kennedy King Playground,Brooklyn,Jointly Operated Playground,0.79,40.65858,-73.922004,2,15
+B305,P.S. 279 Playground,Brooklyn,Jointly Operated Playground,0.23,40.644619,-73.89335,1,2
+B306,Playground 286,Brooklyn,Jointly Operated Playground,0.868,40.591025,-73.938396,0,15
+B307,Tiger Playground,Brooklyn,Jointly Operated Playground,0.926,40.688253,-73.910981,4,38
+B308,Yak Playground,Brooklyn,Jointly Operated Playground,0.444,40.592317,-73.936548,0,14
+B309,Pink Playground,Brooklyn,Playground,1.0,40.666546,-73.862669,0,2
+B310,Bushwick Playground,Brooklyn,Community Park,1.29,40.701761,-73.939432,5,70
+B311,Ten Eyck Playground,Brooklyn,Jointly Operated Playground,1.091,40.708866,-73.938821,4,78
+B312,Woodruff Playground,Brooklyn,Jointly Operated Playground,0.536,40.665387,-73.866022,0,4
+B313,El Shabazz Playground,Brooklyn,Jointly Operated Playground,0.89,40.682791,-73.930436,1,51
+B315,Surf Playground,Brooklyn,Jointly Operated Playground,0.933,40.573722,-73.992363,0,13
+B316,DiGilio Playground,Brooklyn,Community Park,0.826,40.632647,-73.977164,2,29
+B317,Lafayette Gardens Playground,Brooklyn,Playground,0.705,40.689734,-73.957471,2,62
+B320,Park Slope Playground,Brooklyn,Jointly Operated Playground,0.955,40.676813,-73.978513,5,153
+B321,Edmonds Playground,Brooklyn,Jointly Operated Playground,0.917,40.689181,-73.971523,5,101
+B322,Pulaski Playground,Brooklyn,Jointly Operated Playground,1.416,40.693602,-73.941697,3,28
+B323,Hattie Carthan Playground,Brooklyn,Jointly Operated Playground,1.195,40.685589,-73.946115,3,53
+B324,Jacob Joffe Fields,Brooklyn,Community Park,2.984,40.625341,-73.919368,0,13
+B325,Fish Playground,Brooklyn,Jointly Operated Playground,1.035,40.678214,-73.914682,4,18
+B326,Cobble Hill Park,Brooklyn,Neighborhood Park,0.585,40.688208,-73.996007,2,120
+B329,Lindower Park,Brooklyn,Community Park,6.7,40.612102,-73.911521,0,12
+B331,Neptune Playground,Brooklyn,Jointly Operated Playground,1.243,40.578254,-73.980641,3,70
+B332,Evergreen Playground,Brooklyn,Jointly Operated Playground,0.87,40.686109,-73.91076,4,31
+B334,Fermi Playground,Brooklyn,Jointly Operated Playground,1.061,40.700606,-73.928324,4,123
+B335,Bildersee Playground,Brooklyn,Jointly Operated Playground,1.416,40.635676,-73.911661,0,20
+B336,Abe Stark Skating Rink,Brooklyn,Buildings/Institutions,8.807,40.573746,-73.985601,1,59
+B336A,Lot,Brooklyn,Lot,1.702,40.573877,-73.988119,1,23
+B337,Century Playground,Brooklyn,Jointly Operated Playground,2.282,40.57702,-73.970399,4,28
+B338,Tom McDonald Triangle,Brooklyn,Triangle/Plaza,0.032,40.622027,-74.022797,1,67
+B339,Newport Playground,Brooklyn,Jointly Operated Playground,0.918,40.660865,-73.907035,5,11
+B340,Garden Playground,Brooklyn,Jointly Operated Playground,0.915,40.701093,-73.93831,4,81
+B342,100% Playground,Brooklyn,Jointly Operated Playground,1.616,40.646437,-73.89913,2,19
+B343,Osborn Playground,Brooklyn,Neighborhood Park,1.9,40.655731,-73.905933,3,6
+B345,Ethan Allen Playground,Brooklyn,Jointly Operated Playground,0.8,40.655709,-73.886941,0,29
+B346,Ericsson Playground,Brooklyn,Jointly Operated Playground,1.06,40.720357,-73.948223,3,112
+B347,Carver Playground,Brooklyn,Jointly Operated Playground,0.964,40.68031,-73.920541,3,21
+B348,Willoughby Playground,Brooklyn,Jointly Operated Playground,0.907,40.694451,-73.946785,3,20
+B349,Bath Playground,Brooklyn,Jointly Operated Playground,1.157,40.594967,-73.993133,2,11
+B350,Stroud Playground,Brooklyn,Jointly Operated Playground,1.194,40.674928,-73.961894,4,97
+B351,Kosciuszko Pool,Brooklyn,Buildings/Institutions,2.391,40.69121,-73.949445,2,29
+B352,Curtis Playground,Brooklyn,Playground,1.003,40.640957,-73.917425,0,8
+B353,Bergen Beach Playground,Brooklyn,Jointly Operated Playground,0.927,40.62244,-73.909558,0,4
+B356,North Pacific Playground,Brooklyn,Playground,0.155,40.685272,-73.982066,9,97
+B357,Jackie Robinson Playground,Brooklyn,Jointly Operated Playground,1.0,40.665784,-73.959227,4,36
+B358,De Hostos Playground,Brooklyn,Jointly Operated Playground,1.1,40.702673,-73.949304,5,25
+B359,Eleanor Roosevelt Playground,Brooklyn,Jointly Operated Playground,1.211,40.69277,-73.935583,2,48
+B360,Remsen Playground,Brooklyn,Jointly Operated Playground,1.333,40.642332,-73.907366,1,11
+B361,Boerum Park,Brooklyn,Jointly Operated Playground,0.918,40.684647,-73.990314,4,146
+B362,Chester Playground,Brooklyn,Jointly Operated Playground,1.0,40.668695,-73.91185,1,38
+B363,Houston Playground,Brooklyn,Jointly Operated Playground,0.918,40.672203,-73.905069,5,24
+B364,Woods Playground,Brooklyn,Jointly Operated Playground,1.438,40.674548,-73.928964,2,26
+B366,Duke Park,Brooklyn,Playground,0.137,40.66684,-73.893281,6,8
+B368,The Cyclone,Brooklyn,Managed Sites,1.17,40.574379,-73.977744,3,68
+B369,Steeplechase Park,Brooklyn,Community Park,10.01,40.574072,-73.983958,2,81
+B371,Spring Creek Park,Brooklyn,Community Park,42.583,40.652009,-73.871503,0,19
+B372,Friends Field,Brooklyn,Community Park,6.7,40.618726,-73.972905,3,11
+B375,Chiarantano Playground,Brooklyn,Jointly Operated Playground,0.206,40.636978,-73.933464,0,10
+B376,Fidler-Wyckoff House Park,Brooklyn,Historic House Park,1.13,40.644548,-73.920644,0,7
+B377,Floyd Patterson Ballfields,Brooklyn,Recreational Field/Courts,2.3,40.660877,-73.904089,4,9
+B378,University Place,Brooklyn,Triangle/Plaza,1.161,40.691026,-73.981581,7,165
+B379,Coney Island Creek Park,Brooklyn,Nature Area,8.892,40.581451,-74.004715,0,0
+B380,Robert E. Venable Park,Brooklyn,Neighborhood Park,2.939,40.674426,-73.865236,3,19
+B381,Thomas Boyland Park,Brooklyn,Neighborhood Park,1.82,40.681735,-73.907532,4,22
+B382A,Roberto Clemente Ballfield,Brooklyn,Recreational Field/Courts,1.93,40.706355,-73.967673,0,16
+B382B,Jacob's Ladder Playground,Brooklyn,Neighborhood Park,1.085,40.704854,-73.967,0,2
+B383,Success Garden,Brooklyn,Neighborhood Park,0.918,40.664693,-73.897496,6,10
+B384,Fresh Creek Nature Preserve,Brooklyn,Nature Area,77.044,40.64404,-73.884548,0,4
+B385,WNYC Transmitter Park,Brooklyn,Neighborhood Park,6.611,40.729784,-73.961991,1,52
+B386,Ten Eyck Plaza,Brooklyn,Playground,0.46,40.709309,-73.949355,7,100
+B387,Hilltop Playground,Brooklyn,Jointly Operated Playground,1.095,40.675322,-73.914333,2,21
+B388,Gateway Triangle,Brooklyn,Triangle/Plaza,0.07,40.683946,-73.968143,6,70
+B389,Umma Park,Brooklyn,Playground,0.111,40.653757,-73.962037,2,74
+B390,Mother Cabrini Park,Brooklyn,Playground,0.467,40.684402,-74.00494,0,42
+B391,Lt. Federico Narvaez Tot Lot,Brooklyn,Playground,0.125,40.640203,-73.965784,3,52
+B392,Lott Park,Brooklyn,Triangle/Plaza,0.06,40.648184,-73.954098,3,70
+B393,Sheepshead Bay Piers,Brooklyn,Waterfront Facility,1.22,40.583342,-73.944721,0,23
+B394,Four Sparrow Marsh,Brooklyn,Nature Area,64.665,40.601608,-73.905362,0,0
+B395,Green Central Knoll,Brooklyn,Neighborhood Park,2.741,40.70194,-73.933047,4,75
+B396,Nehemiah Park,Brooklyn,Playground,1.648,40.662249,-73.905526,4,10
+B397,Carter G. Woodson Children's Park,Brooklyn,Community Park,0.918,40.668456,-73.905835,4,30
+B398,Kosciuszko Street Garden,Brooklyn,Garden,0.185,40.692273,-73.939301,1,22
+B399,Gardens Of Union,Brooklyn,Garden,0.203,40.676792,-73.982224,2,119
+B400,Hattie Carthan Community Garden,Brooklyn,Garden,0.809,40.689796,-73.948499,2,36
+B401,Grand Ferry Park,Brooklyn,Neighborhood Park,1.7,40.71682,-73.967401,0,65
+B403,Harmony Park,Brooklyn,Neighborhood Park,1.56,40.677932,-73.934432,2,19
+B404,East Flatbush Children's Playground,Brooklyn,Playground,0.106,40.663321,-73.92705,2,48
+B405,Epiphany Playground,Brooklyn,Playground,0.5,40.708564,-73.96555,1,61
+B406,Paerdegat Basin Park,Brooklyn,Nature Area,118.795,40.626452,-73.906742,0,1
+B407,South Oxford Park,Brooklyn,Neighborhood Park,1.187,40.683739,-73.97245,7,172
+B408,Human Compass Garden,Brooklyn,Garden,0.073,40.684695,-74.002168,1,42
+B409,The Amazing Garden,Brooklyn,Garden,0.103,40.683206,-74.003471,1,43
+B410,The Backyard,Brooklyn,Garden,0.225,40.68326,-74.00563,0,32
+B411,Summit Street Community Garden,Brooklyn,Garden,0.103,40.682422,-74.003582,1,40
+B413,Hull Street Garden,Brooklyn,Garden,0.32,40.680158,-73.907681,5,25
+B414,E 4th Street Garden,Brooklyn,Garden,0.184,40.648384,-73.977149,2,25
+B415,Georgia Ave Garden,Brooklyn,Garden,0.037,40.661166,-73.89473,5,17
+B416,TLC Sculpture Park Garden,Brooklyn,Garden,0.172,40.672755,-73.900716,5,7
+B417,PS 4K PARADISE GARDEN,Brooklyn,Garden,0.3,40.674753,-73.885083,4,13
+B418,Valentino Pier,Brooklyn,Neighborhood Park,4.525,40.678324,-74.01879,0,19
+B419,Sutter Ballfields,Brooklyn,Recreational Field/Courts,1.836,40.671162,-73.88758,4,10
+B420,Umoja Garden,Brooklyn,Garden,0.206,40.687741,-73.919487,2,33
+B421,Brooklyn Bears Carlton Av Garden,Brooklyn,Garden,0.14,40.685759,-73.971156,6,119
+B422,Bkln Bears Rockwell Pl Garden,Brooklyn,Garden,0.082,40.686939,-73.979252,8,168
+B423,Project Roots,Brooklyn,Garden,0.172,40.702751,-73.948052,5,37
+B424,Earth Spirit Garden,Brooklyn,Garden,0.23,40.712565,-73.959485,3,244
+B425,St Nicholas-olive St Garden,Brooklyn,Garden,0.089,40.713315,-73.939078,3,93
+B427,Sunshine Community Garden,Brooklyn,Garden,0.115,40.705308,-73.944046,6,72
+B428,Goodwin Gardens,Brooklyn,Garden,0.348,40.691177,-73.923532,3,24
+B429,Hope Ballfield,Brooklyn,Neighborhood Park,1.363,40.697479,-73.917127,3,83
+B430,Lewis Playground,Brooklyn,Playground,0.161,40.695445,-73.937951,2,60
+B431,Brooklyn Bridge Park,Brooklyn,Community Park,21.377,40.697708,-73.997992,3,40
+B432,American Veterans Memorial Pier,Brooklyn,Waterfront Facility,3.169,40.639643,-74.037778,0,3
+B433,Hendrick I. Lott House,Brooklyn,Historic House Park,0.734,40.61033,-73.932646,0,5
+B434,Old Gravesend Cemetery,Brooklyn,Cemetery,1.649,40.594591,-73.97454,4,34
+B435,Tilyou Playground,Brooklyn,Playground,0.299,40.577857,-73.958314,1,45
+B436,Gethsemane Garden,Brooklyn,Garden,0.045,40.659021,-73.909653,3,14
+B438,700 Decatur St Block Association,Brooklyn,Garden,0.115,40.683775,-73.914305,5,32
+B439,All People's Church of the Apostolic Faith Community Garden,Brooklyn,Garden,0.064,40.694438,-73.945916,3,25
+B440,Amboy Neighborhood Center,Brooklyn,Garden,0.391,40.665211,-73.913871,3,19
+B441,American Heart,Brooklyn,Garden,0.05,40.693344,-73.946987,2,21
+B442,Ps 149 Artsy Bloom Community Garden,Brooklyn,Garden,0.056,40.669504,-73.891717,5,10
+B443,Atkins Gardeners,Brooklyn,Garden,0.068,40.673724,-73.878391,2,15
+B444,Berry Street Garden,Brooklyn,Garden,0.137,40.713418,-73.963655,2,207
+B445,Ten Eyck Houses Garden,Brooklyn,Garden,0.114,40.70983,-73.950193,6,115
+B446,Big Red Garden,Brooklyn,Garden,0.043,40.668882,-73.889851,4,6
+B448,Cedar Tree Garden,Brooklyn,Garden,0.177,40.687789,-73.959189,5,64
+B449,New Vision Garden,Brooklyn,Garden,0.321,40.666046,-73.887203,4,13
+B450,Clara's Garden,Brooklyn,Garden,0.129,40.674382,-73.889106,5,17
+B451,Clifton Pl Memorial Park and Garden,Brooklyn,Garden,0.165,40.688491,-73.954538,2,70
+B452,Concerned Residents of Barbey Street,Brooklyn,Garden,0.052,40.674362,-73.888059,5,15
+B453,Concerned Residents of Montauk Avenue,Brooklyn,Garden,0.091,40.673903,-73.878236,2,15
+B455,Crystal Wells Block Association,Brooklyn,Garden,0.344,40.67807,-73.875388,4,34
+B456,Walt L Shemal Garden,Brooklyn,Garden,0.149,40.677433,-73.95365,3,110
+B458,East End Community Garden,Brooklyn,Garden,0.161,40.673636,-73.890729,4,15
+B460,Elton St Block Association,Brooklyn,Garden,0.097,40.668664,-73.881837,3,11
+B461,Euclid Garden,Brooklyn,Garden,0.181,40.673666,-73.871861,3,19
+B462,Family Community Garden,Brooklyn,Garden,0.275,40.665352,-73.881324,2,12
+B463,Fantasy Garden,Brooklyn,Garden,0.23,40.664332,-73.916894,3,22
+B464,Farmers Garden,Brooklyn,Garden,0.154,40.674734,-73.918449,2,9
+B465,First Quincy St Block Association,Brooklyn,Garden,0.13,40.687948,-73.944365,1,43
+B466,First Temple Of David,Brooklyn,Garden,0.049,40.666444,-73.890511,4,13
+B467,Floral Vineyard,Brooklyn,Garden,0.107,40.673824,-73.884583,4,13
+B468,Escape To Nature,Brooklyn,Garden,0.032,40.674039,-73.889531,5,15
+B469,Good Shepherds Garden,Brooklyn,Garden,0.114,40.670701,-73.879593,2,9
+B470,Granite St Block Association,Brooklyn,Garden,0.172,40.682421,-73.907653,5,20
+B471,Green Gems,Brooklyn,Garden,0.539,40.676451,-73.875186,4,24
+B472,Greene Av United Neighbors Association *,Brooklyn,Garden,0.046,40.688174,-73.951318,3,63
+B473,Hancock T and T,Brooklyn,Garden,0.081,40.683076,-73.943007,2,83
+B474,Hart to Hart,Brooklyn,Garden,0.332,40.693136,-73.947336,2,26
+B475,Herbal Garden of East NY,Brooklyn,Garden,0.248,40.674135,-73.888608,5,16
+B476,Sh'ma Yisrael,Brooklyn,Garden,0.145,40.675522,-73.915955,2,12
+B477,Jerome Gardens,Brooklyn,Garden,0.036,40.670795,-73.8861,4,6
+B478,Jerry and The Senior Gents,Brooklyn,Garden,0.057,40.672383,-73.888136,6,10
+B479,Lefferts Pl Block Association,Brooklyn,Garden,0.068,40.680235,-73.95738,4,65
+B480,Lincoln Rd Block Association,Brooklyn,Garden,0.065,40.661259,-73.952299,3,53
+B481,Madison Square Garden Association,Brooklyn,Garden,0.165,40.694723,-73.912834,3,33
+B482,Madison Street Block Association,Brooklyn,Garden,0.08,40.684017,-73.955664,4,86
+B484,Gregory's Garden,Brooklyn,Garden,0.119,40.672704,-73.886065,4,11
+B485,Ps 53,Brooklyn,Garden,0.061,40.666282,-73.891217,4,15
+B486,Green Valley Garden,Brooklyn,Garden,0.19,40.658262,-73.9016,4,2
+B487,Preston Community Garden,Brooklyn,Garden,0.058,40.672,-73.920534,1,16
+B488,Red Gate Garden,Brooklyn,Garden,0.104,40.693716,-73.949172,3,26
+B489,Red Shed Garden,Brooklyn,Garden,0.123,40.716094,-73.940256,2,91
+B490,Santos White Garden,Brooklyn,Garden,0.141,40.576053,-73.988269,1,28
+B491,Shield Of Faith,Brooklyn,Garden,0.172,40.677622,-73.87867,5,23
+B492,St John Cantius Parish,Brooklyn,Garden,0.183,40.667452,-73.893984,5,9
+B493,Upon This Rock Comm Garden,Brooklyn,Garden,0.081,40.674319,-73.877815,2,14
+B494,Vernon Tandt Block Association,Brooklyn,Garden,0.152,40.694952,-73.943875,3,29
+B495,Vernon/throop Av Block Association,Brooklyn,Garden,0.039,40.695287,-73.943248,3,29
+B496,Victory Garden,Brooklyn,Garden,0.046,40.66646,-73.887332,4,13
+B498,Louis Pl Friends,Brooklyn,Garden,0.041,40.677711,-73.917584,2,10
+B499,Madison Community Greenthumb,Brooklyn,Garden,0.057,40.687739,-73.921787,2,32
+B500,Patrick Van Doren Pocket Park,Brooklyn,Garden,0.039,40.689376,-73.929945,2,34
+B501,St Mark's Block Association,Brooklyn,Garden,0.211,40.673361,-73.921717,1,10
+B502,Shiloh Garden,Brooklyn,Garden,0.074,40.6862,-73.945048,2,49
+B503,Stars Of Hope,Brooklyn,Garden,0.033,40.685385,-73.95154,3,57
+B504,Ponderosa Garden,Brooklyn,Garden,0.191,40.649241,-73.897015,2,8
+B505,Sterling Community Group,Brooklyn,Garden,0.116,40.671121,-73.92195,1,14
+B506,Prophecy Garden,Brooklyn,Garden,0.091,40.659157,-73.89505,4,18
+B508,Vernon Cases Community Garden,Brooklyn,Garden,0.165,40.694259,-73.950301,3,28
+B509,Jordan Magic Garden,Brooklyn,Garden,0.164,40.671673,-73.889802,5,9
+B510,Marcus Garvey Tenant's Assoc. Garden,Brooklyn,Garden,0.23,40.669345,-73.916134,1,23
+B511,Jes Good Rewards Childeren's Garden,Brooklyn,Garden,0.213,40.666928,-73.913753,3,27
+B512,Hoparkinson R&L Block Association Garden,Brooklyn,Garden,0.104,40.662021,-73.912133,2,19
+B513,United Community Centers Youth Farm,Brooklyn,Garden,0.138,40.659668,-73.907823,5,11
+B514,Nehemiah Ten Garden,Brooklyn,Garden,0.275,40.668704,-73.886057,4,12
+B515,United Community Center,Brooklyn,Garden,0.525,40.665388,-73.886819,3,13
+B516,Powell Street Livonia Garden,Brooklyn,Garden,0.459,40.663351,-73.901827,6,2
+B517,Phoenix Community Garden,Brooklyn,Garden,0.475,40.678517,-73.911683,5,23
+B518,Victory Garden's Group,Brooklyn,Garden,0.058,40.689143,-73.927745,2,35
+B519,Spencer St Block Association,Brooklyn,Garden,0.043,40.691345,-73.954631,3,63
+B521,Oriental Garden,Brooklyn,Garden,0.191,40.673751,-73.887327,5,14
+B522,Jerome-Glenmore Cornerstone Community Garden,Brooklyn,Garden,0.198,40.674186,-73.887124,5,14
+B523,Park,Brooklyn,Undeveloped,0.161,40.582574,-73.975058,4,14
+B525,Sumpter Community Garden,Brooklyn,Garden,0.057,40.680081,-73.917594,4,15
+B526,Cleveland Street Vegetable Garden,Brooklyn,Garden,0.09,40.674078,-73.883919,4,13
+B527,Hands and Heart Garden,Brooklyn,Garden,0.614,40.66103,-73.895496,5,16
+B528,Howard Garden,Brooklyn,Garden,0.219,40.663607,-73.919296,2,37
+B529,Bushwick Inlet Park,Brooklyn,Neighborhood Park,35.533,40.723989,-73.960614,1,58
+B530,Seasons of Vision,Brooklyn,Garden,0.083,40.678769,-73.927082,2,27
+B532,F.A.R.R. Community Garden,Brooklyn,Garden,0.028,40.678108,-73.926485,2,20
+B533,Abib Newborn Garden,Brooklyn,Garden,0.249,40.659544,-73.905906,4,11
+B536,North 5th Street Pier and Park,Brooklyn,Waterfront Facility,3.083,40.720892,-73.964401,1,53
+B537,Park,Brooklyn,Triangle/Plaza,0.013,40.682383,-73.961512,4,70
+B538,Welcome Home Garden,Brooklyn,Garden,0.059,40.684691,-73.925005,4,53
+B540,Neighborhood Community Garden,Brooklyn,Garden,0.073,40.674666,-73.932824,2,23
+B541,Berriman Playground,Brooklyn,Playground,0.959,40.656836,-73.869469,0,8
+B543,East New York Farms Garden,Brooklyn,Garden,0.101,40.665491,-73.887799,3,15
+B544,100 Quincy Street Community Garden,Brooklyn,Garden,0.052,40.685901,-73.957117,4,60
+B545,Oko Farms Aquaponics Education Garden,Brooklyn,Garden,0.057,40.703666,-73.941309,4,73
+B546,The Feeding Tree,Brooklyn,Garden,0.039,40.685954,-73.944687,2,49
+B547,Park,Brooklyn,Undeveloped,0.983,40.656034,-73.875455,0,10
+B548,Park,Brooklyn,Neighborhood Park,1.351,40.654325,-73.875394,0,10
+B549,Whole Neighborhood Garden,Brooklyn,Garden,0.091,40.689793,-73.954869,3,69
+B550,Keap Fourth Community Garden,Brooklyn,Garden,0.066,40.709218,-73.954999,4,128
+B551,Vinegar Hill Community Garden,Brooklyn,Garden,0.064,40.701379,-73.982386,2,31
+B552,Grand Street Community Garden,Brooklyn,Garden,0.045,40.713721,-73.958812,3,245
+B553,61 Franklin Street Garden,Brooklyn,Garden,0.04,40.72755,-73.957467,2,118
+B554,Brownsville Green,Brooklyn,Garden,0.025,40.668634,-73.921064,1,28
+B555,Beaver Noll Park,Brooklyn,Playground,0.436,40.699652,-73.936159,4,77
+B556,Know Waste Lands,Brooklyn,Garden,0.097,40.697807,-73.925926,3,69
+B558,Linwood Street Garden (Pagan's Garden),Brooklyn,Garden,0.082,40.671,-73.881948,3,9
+B559,South Brooklyn Children's Garden,Brooklyn,Garden,0.083,40.6853,-74.002966,0,41
+B560,Pirate's Cove Garden,Brooklyn,Garden,0.032,40.68152,-74.004433,0,37
+B561,Saratoga Farm,Brooklyn,Garden,0.181,40.678738,-73.915969,3,19
+B562,Surfside Multi-Cultural Garden Coalition,Brooklyn,Garden,0.687,40.573534,-73.994719,0,7
+B563,Student Farm Project,Brooklyn,Garden,0.172,40.66736,-73.910419,3,39
+B564,Positive Seeds of Life Garden,Brooklyn,Garden,0.11,40.661289,-73.899278,4,7
+B565,Isabahlia Community Garden,Brooklyn,Garden,0.06,40.665652,-73.915895,3,17
+B566,Brownsville Community Farm,Brooklyn,Garden,0.117,40.664221,-73.913963,3,15
+B567,Her-King Alagantic Block Association Garden,Brooklyn,Garden,0.045,40.679179,-73.9394,2,47
+B568,Ashford Street Abundant Garden,Brooklyn,Garden,0.133,40.674267,-73.885292,4,13
+B569,Chestnut Street Garden,Brooklyn,Garden,0.086,40.687665,-73.876025,3,3
+B570,Dolly's Park,Brooklyn,Garden,0.052,40.678031,-73.986155,2,58
+B571,East 43rd Street Community Garden,Brooklyn,Garden,0.091,40.628427,-73.934226,0,2
+B572,Hattie Carthan Herban Farm,Brooklyn,Garden,0.137,40.690244,-73.943556,1,40
+B574,Halsey Ralph & Howard Community Garden,Brooklyn,Garden,0.065,40.684633,-73.922832,3,31
+B575,Halsey Garden,Brooklyn,Garden,0.121,40.683222,-73.935693,2,51
+B576,Tranquility Farm (Willoughby Ave. Garden),Brooklyn,Garden,0.123,40.694812,-73.94306,3,26
+B577,EL Garden,Brooklyn,Garden,0.114,40.699593,-73.930737,4,90
+B578,Saratoga Blake Garden,Brooklyn,Garden,0.103,40.664827,-73.916839,3,23
+B579,Imani II Community Garden,Brooklyn,Garden,0.069,40.676594,-73.933132,2,15
+B580,Java Street Community Garden,Brooklyn,Garden,0.063,40.731477,-73.958907,1,115
+B581,Warwick Street Greenery Glow Garden,Brooklyn,Garden,0.041,40.668625,-73.884296,4,11
+B583,Hooper Grove,Brooklyn,Garden,0.053,40.707871,-73.953436,5,84
+B584,Moffat Garden,Brooklyn,Garden,0.038,40.683793,-73.911034,5,30
+B585,Prospect Plaza Park,Brooklyn,Neighborhood Park,0.657,40.671201,-73.918422,0,18
+B586,Garden,Brooklyn,Garden,0.091,40.573214,-73.993931,0,7
+B587,Park,Brooklyn,Managed Sites,9.041,40.573656,-73.980301,2,84
+B589,Box Street Park,Brooklyn,Undeveloped,2.448,40.737695,-73.957909,2,33
+B592,Betty Carter Park,Brooklyn,Neighborhood Park,0.231,40.687173,-73.977124,8,158
+B593,Bed-Stuy Farm,Brooklyn,Garden,0.06,40.681921,-73.926676,2,43
+B594,Maple Street Community Garden,Brooklyn,Neighborhood Park,1.377,40.660975,-73.952902,4,53
+B595,Greenpoint Landing,Brooklyn,Neighborhood Park,1.486,40.736195,-73.960318,1,33
+B596,Flatbush African Burial Ground,Brooklyn,Undeveloped,0.66,40.650183,-73.956278,3,79
+B597,Kingsborough Houses Bergen Playground,Brooklyn,Playground,0.322,40.675121,-73.927045,2,21
+B598,West 23rd St. Garden,Brooklyn,Garden,1.31,40.578773,-73.991191,0,7
+B599,Kingsborough Houses Pacific Playground,Brooklyn,Playground,0.333,40.676171,-73.926909,2,19
+B600,Garden,Brooklyn,Garden,0.151,40.678931,-73.911607,5,23
+B601,MHBA Living Laboratory,Brooklyn,Garden,0.14,40.664268,-73.911059,3,14
+B602,Park,Brooklyn,Triangle/Plaza,0.017,40.6722,-73.915473,1,23
+B603,Jerzee Triangle,Brooklyn,Triangle/Plaza,0.008,40.588748,-73.947332,1,31
+B604,Park,Brooklyn,Triangle/Plaza,0.006,40.6417,-73.992166,3,24
+B605,Ascenzi Square,Brooklyn,Triangle/Plaza,0.031,40.715339,-73.958562,3,283
+B606,Fowler Square,Brooklyn,Triangle/Plaza,0.004,40.687534,-73.976754,8,156
+B607,Park,Brooklyn,Undeveloped,0.172,40.674301,-73.996411,3,40
+B608,St. Mark's Playground,Brooklyn,Playground,0.23,40.674713,-73.940255,2,23
+B609,Park,Brooklyn,Triangle/Plaza,0.045,40.672232,-73.913928,1,25
+M001,Abingdon Square,Manhattan,Triangle/Plaza,0.222,40.737426,-74.005592,5,339
+M002,Ahearn Park,Manhattan,Triangle/Plaza,0.094,40.714782,-73.98352,2,58
+M003,Annunciation Playground,Manhattan,Playground,1.24,40.818297,-73.952109,4,38
+M005,The Battery,Manhattan,Neighborhood Park,21.88,40.702909,-74.015568,7,165
+M006,Tribeca Park,Manhattan,Triangle/Plaza,0.32,40.720136,-74.005461,10,214
+M007,Bowling Green,Manhattan,Triangle/Plaza,1.016,40.704933,-74.013635,10,264
+M008,Bryant Park,Manhattan,Neighborhood Park,9.603,40.753487,-73.982945,7,766
+M009,Bennett Park,Manhattan,Neighborhood Park,1.8,40.852851,-73.938113,5,61
+M010,Central Park,Manhattan,Flagship Park,840.01,40.782484,-73.965558,2,4
+M011,Chelsea Park,Manhattan,Playground,3.9,40.749926,-74.000689,5,219
+M012,Christopher Park,Manhattan,Triangle/Plaza,0.186,40.733358,-74.0019,5,523
+M013,City Hall Park,Manhattan,Neighborhood Park,8.8,40.712803,-74.006153,10,262
+M014,Jackie Robinson Park,Manhattan,Neighborhood Park,12.772,40.826583,-73.941125,6,43
+M015,Columbus Park,Manhattan,Playground,3.233,40.715142,-74.000007,9,309
+M016,Cooper Triangle,Manhattan,Triangle/Plaza,0.165,40.728779,-73.990747,7,489
+M017,Corlears Hook Park,Manhattan,Neighborhood Park,4.355,40.711773,-73.979507,0,8
+M018,Carmansville Playground,Manhattan,Playground,0.573,40.829183,-73.944246,5,46
+M019,Coleman Playground,Manhattan,Playground,2.61,40.711216,-73.993417,2,130
+M020,Dante Park,Manhattan,Triangle/Plaza,0.142,40.771876,-73.982662,4,112
+M021,A Philip Randolph Square,Manhattan,Triangle/Plaza,0.074,40.803892,-73.952473,5,54
+M022,De Witt Clinton Park,Manhattan,Playground,5.829,40.768191,-73.99429,0,57
+M023,Donnellan Square,Manhattan,Triangle/Plaza,0.108,40.827102,-73.942747,6,50
+M024,Dorrance Brooks Square,Manhattan,Triangle/Plaza,0.038,40.818508,-73.947709,4,34
+M025,Duane Park,Manhattan,Triangle/Plaza,0.115,40.717253,-74.009509,10,223
+M026,Dyckman House Museum,Manhattan,Historic House Park,0.545,40.86747,-73.922884,4,95
+M027,Downing Street Playground,Manhattan,Playground,0.223,40.729789,-74.002597,6,545
+M028,Fort Washington Park,Manhattan,Community Park,184.143,40.85134,-73.94258,3,18
+M029,Fort Tryon Park,Manhattan,Community Park,67.213,40.862359,-73.932202,3,23
+M030,Thomas Paine Park,Manhattan,Triangle/Plaza,1.875,40.714779,-74.002614,8,252
+M031,Amelia Gorman Park,Manhattan,Neighborhood Park,1.89,40.8557,-73.932404,5,66
+M032,Greeley Square Park,Manhattan,Triangle/Plaza,0.144,40.748657,-73.9884,11,813
+M033,Hamilton Fish Park,Manhattan,Community Park,4.3,40.719701,-73.980745,1,116
+M034,Hancock Park,Manhattan,Triangle/Plaza,0.067,40.809566,-73.953334,4,53
+M035,Brigadier General Charles Young Triangle,Manhattan,Triangle/Plaza,0.882,40.827125,-73.935579,5,7
+M036,Herald Square,Manhattan,Triangle/Plaza,0.21,40.750482,-73.98799,9,833
+M037,Highbridge Park,Manhattan,Community Park,130.1,40.846497,-73.930464,2,40
+M038,James J Walker Park,Manhattan,Neighborhood Park,1.67,40.729796,-74.006147,5,439
+M039,Harlem River Park,Manhattan,Parkway,46.657,40.839308,-73.930827,1,9
+M040,Johnny Hartman Square,Manhattan,Triangle/Plaza,0.018,40.823214,-73.947,4,94
+M041,Alexander Hamilton Playground,Manhattan,Playground,0.811,40.823092,-73.951308,4,91
+M042,Inwood Hill Park,Manhattan,Community Park,196.398,40.872574,-73.925441,1,0
+M043,Isham Park,Manhattan,Community Park,20.132,40.870661,-73.91969,3,46
+M044,Jackson Square,Manhattan,Triangle/Plaza,0.227,40.738898,-74.002791,5,321
+M045,John Jay Park,Manhattan,Community Park,3.312,40.769236,-73.949478,1,72
+M046,Vietnam Veterans Plaza,Manhattan,Triangle/Plaza,0.728,40.702601,-74.009881,7,235
+M047,Thomas Jefferson Park,Manhattan,Community Park,15.524,40.793203,-73.935591,2,59
+M048,Joan Of Arc Park,Manhattan,Neighborhood Park,1.578,40.794156,-73.976532,2,62
+M051,Richard Tucker Park,Manhattan,Triangle/Plaza,0.051,40.773573,-73.981938,4,110
+M052,Madison Square Park,Manhattan,Neighborhood Park,6.234,40.742205,-73.98797,9,472
+M053,Theodore Roosevelt Park,Manhattan,Buildings/Institutions,17.581,40.781355,-73.974057,5,135
+M054,Mitchel Square,Manhattan,Triangle/Plaza,0.774,40.840196,-73.940063,3,90
+M055,Montefiore Square,Manhattan,Triangle/Plaza,0.34,40.821571,-73.953496,4,70
+M058,Marcus Garvey Park,Manhattan,Community Park,20.165,40.804486,-73.94367,4,79
+M059,Murphy Brothers Playground,Manhattan,Playground,1.275,40.730234,-73.97338,1,13
+M060A,Park Avenue Malls,Manhattan,Mall,0.23,40.762183,-73.970111,6,332
+M060B,Park Avenue Malls,Manhattan,Mall,0.65,40.748565,-73.980053,5,444
+M060C,Park Avenue Malls,Manhattan,Mall,4.623,40.775331,-73.960735,3,140
+M061,Plaza Lafayette,Manhattan,Triangle/Plaza,0.092,40.851299,-73.941142,3,46
+M062,Grand Army Plaza,Manhattan,Triangle/Plaza,0.625,40.76412,-73.973521,8,261
+M063,Gertrude Ederle Recreation Center,Manhattan,Buildings/Institutions,0.69,40.771302,-73.988745,2,65
+M064,Lillian D Wald Playground,Manhattan,Recreational Field/Courts,0.68,40.712064,-73.984404,2,32
+M065,Luther Gulick Park,Manhattan,Neighborhood Park,1.451,40.71588,-73.98185,2,58
+M066,Dr. Gertrude B. Kelly Playground,Manhattan,Neighborhood Park,0.525,40.741661,-74.002019,6,297
+M067,Sophie Irene Loeb,Manhattan,Playground,0.122,40.713246,-73.994224,6,311
+M069,Vesuvio Playground,Manhattan,Neighborhood Park,0.635,40.725418,-74.002626,10,355
+M070,Queensboro Oval,Manhattan,Recreational Field/Courts,1.239,40.759232,-73.960089,4,109
+M071,Riverside Park,Manhattan,Community Park,253.168,40.797556,-73.975719,2,18
+M072,Riverside Park,Manhattan,Neighborhood Park,13.35,40.826075,-73.953667,2,64
+M073,Roger Morris Park,Manhattan,Historic House Park,1.524,40.834504,-73.938487,5,53
+M076,St. Vartan Park,Manhattan,Neighborhood Park,2.759,40.745241,-73.973948,2,120
+M077,St. Nicholas Park,Manhattan,Neighborhood Park,22.74,40.817271,-73.948819,4,31
+M079,St. Catherine's Park,Manhattan,Neighborhood Park,1.383,40.765193,-73.958719,4,152
+M080,Schiff Mall,Manhattan,Mall,0.376,40.719307,-73.990887,7,556
+M081,Carl Schurz Park,Manhattan,Neighborhood Park,14.938,40.775139,-73.9435,1,19
+M082,Seward Park,Manhattan,Neighborhood Park,3.361,40.714795,-73.989238,4,269
+M083,Sherman Square,Manhattan,Triangle/Plaza,0.066,40.776973,-73.981612,4,177
+M085,Straus Park,Manhattan,Triangle/Plaza,0.072,40.801734,-73.968152,3,130
+M086,Stuyvesant Square,Manhattan,Neighborhood Park,3.928,40.733639,-73.983984,5,262
+M087,Sakura Park,Manhattan,Neighborhood Park,2.067,40.813071,-73.962082,2,53
+M088,Tompkins Square Park,Manhattan,Neighborhood Park,10.502,40.726453,-73.981714,2,399
+M089,Union Square Park,Manhattan,Community Park,6.51,40.735841,-73.990424,7,423
+M090,Lafayette Square,Manhattan,Triangle/Plaza,0.018,40.803473,-73.957648,6,48
+M091,Bennett Rest,Manhattan,Nature Area,3.567,40.857422,-73.937311,3,22
+M092A,Haven Avenue,Manhattan,Parkway,1.38,40.848361,-73.942842,3,38
+M092B,Park,Manhattan,Strip,1.494,40.846595,-73.943356,3,25
+M093,Father Duffy Square,Manhattan,Triangle/Plaza,0.076,40.759143,-73.985105,8,641
+M094,Broadway Malls,Manhattan,Mall,5.754,40.786822,-73.976318,4,189
+M094A,Broadway Malls,Manhattan,Mall,1.3,40.808206,-73.963896,2,67
+M095,Broadway Malls,Manhattan,Mall,2.198,40.82681,-73.950084,3,93
+M095A,Broadway Malls,Manhattan,Mall,1.139,40.837294,-73.942603,4,80
+M096,Adam Clayton Powell Jr. Malls,Manhattan,Mall,1.679,40.813134,-73.945405,4,43
+M097,Verdi Square,Manhattan,Triangle/Plaza,0.095,40.779196,-73.981516,4,191
+M098,Washington Square Park,Manhattan,Neighborhood Park,9.749,40.73089,-73.997601,10,432
+M101,Worth Square,Manhattan,Triangle/Plaza,0.269,40.742712,-73.988979,12,485
+M103,Tony Dapolito Recreation Center,Manhattan,Buildings/Institutions,0.208,40.729729,-74.005628,5,467
+M104,Randall's Island Park,Manhattan,Flagship Park,254.3,40.795753,-73.921724,0,6
+M105,Sara D. Roosevelt Park,Manhattan,Neighborhood Park,7.85,40.719633,-73.992616,9,630
+M107,Wards Island Park,Manhattan,Recreational Field/Courts,170.7,40.78453,-73.929733,0,1
+M108A,Louis Cuvillier Park,Manhattan,Neighborhood Park,2.752,40.800896,-73.93088,1,19
+M108B,Park,Manhattan,Parkway,2.13,40.799399,-73.929538,0,14
+M108F,Triboro Plaza,Manhattan,Triangle/Plaza,2.3,40.802316,-73.932544,1,29
+M108G,Playground 103 CIII,Manhattan,Neighborhood Park,1.052,40.787013,-73.939171,1,20
+M108H,Park,Manhattan,Triangle/Plaza,0.034,40.780477,-73.943966,2,57
+M108J,Park,Manhattan,Strip,0.188,40.796873,-73.92928,0,16
+M108N,Peter Detmold Park,Manhattan,Neighborhood Park,0.588,40.753294,-73.963875,1,82
+M108P,Sutton Parks,Manhattan,Triangle/Plaza,0.85,40.756131,-73.960924,2,79
+M108Q,Twenty-Four Sycamores Park,Manhattan,Playground,0.622,40.759472,-73.958695,1,90
+M108Q1,Andrew Haswell Green Park,Manhattan,Neighborhood Park,1.984,40.759515,-73.957655,1,82
+M108R,Sutton Place Park,Manhattan,Neighborhood Park,0.268,40.756639,-73.960112,2,64
+M108T,East River Walk,Manhattan,Waterfront Facility,4.602,40.761906,-73.955,1,79
+M108T01,East River Esplanade,Manhattan,Waterfront Facility,8.595,40.789651,-73.936322,0,12
+M110,William McCray Playground,Manhattan,Playground,0.456,40.815561,-73.937752,3,30
+M111,James Weldon Johnson Playground,Manhattan,Jointly Operated Playground,1.048,40.797185,-73.941868,2,121
+M113,Joseph C. Sauer Park,Manhattan,Neighborhood Park,0.403,40.728118,-73.979635,2,286
+M113A,Children's Garden,Manhattan,Garden,0.037,40.728113,-73.97928,2,271
+M116,ABC Playground,Manhattan,Playground,0.451,40.721797,-73.986036,4,440
+M120A,William F. Passannante Ballfield,Manhattan,Recreational Field/Courts,0.607,40.728552,-74.002244,7,511
+M120B,Playground of the Americas,Manhattan,Playground,0.079,40.728008,-74.002724,8,495
+M122,Captain Jacob Joseph Playground,Manhattan,Playground,0.135,40.71359,-73.98982,3,192
+M123,Peretz Square,Manhattan,Triangle/Plaza,0.192,40.72301,-73.988112,6,539
+M124,First Park,Manhattan,Neighborhood Park,0.763,40.723515,-73.989634,9,494
+M125A,Minetta Green,Manhattan,Triangle/Plaza,0.056,40.730198,-74.001389,7,557
+M125B,Minetta Playground,Manhattan,Playground,0.206,40.730665,-74.001294,7,554
+M125C,West 4th Street Courts,Manhattan,Playground,0.42,40.731183,-74.000876,7,560
+M125D,Minetta Triangle,Manhattan,Triangle/Plaza,0.075,40.729845,-74.001795,7,554
+M125E,Charlton Plaza,Manhattan,Triangle/Plaza,0.039,40.727092,-74.003178,9,460
+M127,Bushman Steps,Manhattan,Triangle/Plaza,0.08,40.832234,-73.940472,4,44
+M130,Constance Baker Motley Recreation Center,Manhattan,Buildings/Institutions,0.17,40.756531,-73.965225,2,257
+M131,Hansborough Recreation Center,Manhattan,Buildings/Institutions,0.29,40.812805,-73.939277,3,38
+M132,Little Flower Playground,Manhattan,Playground,1.294,40.712434,-73.98823,3,111
+M138,Bill Bojangles Robinson Playground,Manhattan,Playground,0.172,40.825277,-73.937288,5,17
+M140,Recreational Area,Manhattan,Community Park,23.093,40.830398,-73.952072,2,26
+M141,Percy E. Sutton Playground,Manhattan,Neighborhood Park,1.635,40.826012,-73.934903,6,10
+M144,John V. Lindsay East River Park,Manhattan,Community Park,45.88,40.716987,-73.975326,0,5
+M145,Albert Capsouto Park,Manhattan,Triangle/Plaza,0.366,40.722023,-74.006046,9,223
+M148,White Playground,Manhattan,Playground,0.684,40.79163,-73.945885,3,115
+M154,Mathews-Palmer Playground,Manhattan,Playground,0.475,40.761385,-73.992716,4,370
+M155,Courtney Callender Playground,Manhattan,Playground,0.653,40.810025,-73.94008,3,60
+M156,McKenna Square,Manhattan,Triangle/Plaza,0.222,40.838466,-73.939404,3,82
+M158,Robert Moses Playground,Manhattan,Playground,1.093,40.748158,-73.969335,1,61
+M159,Frederick Johnson Playground,Manhattan,Recreational Field/Courts,2.445,40.824676,-73.935435,4,16
+M160,Fred Samuel Playground,Manhattan,Playground,0.688,40.817151,-73.939229,4,34
+M161,McCaffrey Playground,Manhattan,Playground,0.436,40.758989,-73.991288,6,525
+M164,Asser Levy Playground,Manhattan,Community Park,2.436,40.736449,-73.975628,1,40
+M165,Baruch Playground,Manhattan,Recreational Field/Courts,2.32,40.717304,-73.97682,0,7
+M166,Harlem Art Park,Manhattan,Neighborhood Park,0.347,40.801031,-73.938788,2,97
+M167,Peck Slip,Manhattan,Triangle/Plaza,0.187,40.707587,-74.001417,4,98
+M169,Samuel Marx Triangle,Manhattan,Triangle/Plaza,0.03,40.802587,-73.952828,4,49
+M170,Petrosino Square,Manhattan,Triangle/Plaza,0.047,40.721193,-73.996495,9,440
+M171,Cherry Clinton Playground,Manhattan,Playground,0.483,40.711288,-73.986235,2,37
+M172,McCarthy Square,Manhattan,Triangle/Plaza,0.039,40.735012,-74.001364,5,441
+M177,Honey Locust Park,Manhattan,Triangle/Plaza,0.295,40.760223,-73.962941,3,184
+M178,Catherine Slip Malls,Manhattan,Mall,0.25,40.709916,-73.996583,2,78
+M180,Lt. Wm. Tighe Triangle,Manhattan,Triangle/Plaza,0.156,40.865708,-73.927788,4,72
+M182,Vladeck Park,Manhattan,Neighborhood Park,0.789,40.712412,-73.982017,2,19
+M183,Peter Minuit Playground,Manhattan,Jointly Operated Playground,0.943,40.794772,-73.947233,4,76
+M184,Samuel N. Bennerson 2nd Playground,Manhattan,Neighborhood Park,0.749,40.773816,-73.98694,3,60
+M186,Brigadier General Charles Young Playground,Manhattan,Neighborhood Park,6.423,40.81921,-73.935539,4,35
+M187,Marx Brothers Playground,Manhattan,Jointly Operated Playground,1.478,40.784333,-73.946165,3,71
+M188,Abe Lebewohl Park,Manhattan,Triangle/Plaza,0.156,40.730073,-73.987069,7,568
+M188A,Abe Lebewohl Triangle,Manhattan,Triangle/Plaza,0.014,40.730418,-73.988411,7,546
+M189,Roosevelt Triangle,Manhattan,Triangle/Plaza,0.073,40.811414,-73.954537,3,55
+M190,Sheltering Arms Playground,Manhattan,Community Park,1.43,40.81503,-73.955836,4,61
+M191,Father Demo Square,Manhattan,Triangle/Plaza,0.247,40.730257,-74.002179,6,574
+M192,Stanley Isaacs Playground,Manhattan,Neighborhood Park,1.227,40.783098,-73.944389,2,47
+M193,Abraham Lincoln Playground,Manhattan,Community Park,0.991,40.812181,-73.937161,2,19
+M194,Alfred E. Smith Playground,Manhattan,Community Park,1.75,40.710566,-73.997476,3,116
+M195,Sidney Hillman Playground,Manhattan,Jointly Operated Playground,0.245,40.715222,-73.979664,1,11
+M196,Playground One,Manhattan,Jointly Operated Playground,0.44,40.712257,-73.997379,4,210
+M198,"Martin Luther King, Jr. Playground",Manhattan,Neighborhood Park,1.0,40.800217,-73.950405,6,39
+M199,Monsignor Kett Playground,Manhattan,Neighborhood Park,1.0,40.862528,-73.920914,4,88
+M200,Booker T. Washington Playground,Manhattan,Jointly Operated Playground,1.441,40.800929,-73.96374,5,141
+M200A,Anibal Aviles Playground,Manhattan,Playground,0.517,40.801153,-73.962789,6,137
+M201,Wald Playground,Manhattan,Jointly Operated Playground,0.525,40.719725,-73.976945,0,22
+M203A,Trygve Lie Plaza,Manhattan,Triangle/Plaza,0.095,40.748621,-73.970444,1,112
+M203B,Ralph Bunche Park,Manhattan,Triangle/Plaza,0.211,40.749374,-73.969938,1,123
+M203D,Mary O'Connor Playground,Manhattan,Playground,0.229,40.749597,-73.970885,1,164
+M203E,Tudor Grove Playground,Manhattan,Playground,0.192,40.749005,-73.971072,1,138
+M204,Moore Playground,Manhattan,Jointly Operated Playground,0.766,40.809385,-73.938508,3,41
+M205,Playground One Twenty Five CXXV,Manhattan,Jointly Operated Playground,1.691,40.810784,-73.955525,4,62
+M206,Tanahey Playground,Manhattan,Neighborhood Park,1.254,40.710174,-73.995184,2,73
+M207,Father Fagan Park,Manhattan,Triangle/Plaza,0.15,40.726656,-74.00333,9,426
+M208A,Alice Kornegay Triangle,Manhattan,Playground,0.883,40.806482,-73.935444,1,40
+M208B,Park,Manhattan,Triangle/Plaza,0.059,40.80711,-73.935543,1,33
+M208C,Harlem River Park,Manhattan,Triangle/Plaza,0.203,40.807805,-73.934656,3,22
+M208D,Harlem River Park,Manhattan,Recreational Field/Courts,5.756,40.806308,-73.933971,1,34
+M208E,Crack Is Wack Playground,Manhattan,Playground,1.369,40.804355,-73.931767,1,29
+M208F,Harlem River Park,Manhattan,Triangle/Plaza,0.267,40.803631,-73.931248,1,24
+M208G,Harlem River Park,Manhattan,Triangle/Plaza,0.351,40.803577,-73.930819,1,21
+M209,Mill Rock Park,Manhattan,Nature Area,8.639,40.780481,-73.938447,0,0
+M211A,St. Nicholas Playground South,Manhattan,Playground,0.67,40.811048,-73.947261,4,79
+M211B,Langston Hughes Playground,Manhattan,Playground,0.66,40.812217,-73.946607,4,62
+M212,The Queen Elizabeth II September 11th Garden,Manhattan,Triangle/Plaza,0.117,40.704568,-74.009013,9,320
+M213,Mae Grant Playground,Manhattan,Neighborhood Park,0.97,40.792432,-73.949427,4,76
+M214,Blake Hobbs Playground,Manhattan,Neighborhood Park,1.0,40.788786,-73.94416,4,83
+M215,Cherry Tree Park,Manhattan,Neighborhood Park,0.95,40.787233,-73.947195,3,86
+M216,Holcombe Rucker Park,Manhattan,Neighborhood Park,3.05,40.829295,-73.935975,3,7
+M217,Howard Bennett Playground,Manhattan,Jointly Operated Playground,1.228,40.813705,-73.93872,3,31
+M218,DeSalvio Playground,Manhattan,Playground,0.266,40.721634,-73.996086,9,419
+M219,Tecumseh Playground,Manhattan,Jointly Operated Playground,0.738,40.7818,-73.978509,5,217
+M220,Frederick Douglass Playground,Manhattan,Neighborhood Park,1.945,40.797094,-73.96752,5,125
+M221,Gutenberg Playground,Manhattan,Jointly Operated Playground,0.551,40.763478,-73.990191,5,409
+M222,Grand Canal Court,Manhattan,Recreational Field/Courts,0.134,40.722278,-74.004992,8,231
+M223,Jacob H. Schiff Playground,Manhattan,Jointly Operated Playground,3.852,40.82051,-73.952021,4,65
+M224,Straus Square,Manhattan,Triangle/Plaza,0.12,40.714364,-73.990209,4,277
+M225,Wagner Playground,Manhattan,Jointly Operated Playground,1.27,40.799781,-73.934934,2,87
+M226,Augustus St. Gaudens Playground,Manhattan,Jointly Operated Playground,0.642,40.73554,-73.982135,4,162
+M227,Peter's Field,Manhattan,Jointly Operated Playground,0.882,40.736103,-73.981563,4,134
+M229,Happy Warrior Playground,Manhattan,Jointly Operated Playground,1.7,40.795481,-73.968589,4,98
+M230,Poor Richard's Playground,Manhattan,Jointly Operated Playground,1.58,40.792657,-73.942829,3,109
+M231,Damrosch Park,Manhattan,Community Park,2.443,40.772216,-73.984999,3,91
+M232,Lincoln Center Plaza,Manhattan,Triangle/Plaza,3.8,40.772603,-73.983583,4,89
+M233,Matthew P. Sapolin Playground,Manhattan,Jointly Operated Playground,0.947,40.777344,-73.98393,3,156
+M234,Wright Brothers Playground,Manhattan,Jointly Operated Playground,0.584,40.831678,-73.941758,5,40
+M235,Sol Lain Plgd,Manhattan,Jointly Operated Playground,0.891,40.714239,-73.983895,2,52
+M236,Samuel Seabury Playground,Manhattan,Jointly Operated Playground,0.786,40.785344,-73.950821,4,113
+M237,Corporal John A. Seravalli Playground,Manhattan,Neighborhood Park,1.143,40.739073,-74.004797,4,293
+M238,Bloomingdale Playground,Manhattan,Jointly Operated Playground,0.715,40.799184,-73.966022,5,146
+M239,P.S. 155 Playground,Manhattan,Jointly Operated Playground,0.834,40.797317,-73.935444,3,81
+M240,Audubon Playground,Manhattan,Jointly Operated Playground,0.656,40.841633,-73.938173,3,84
+M241,Nathan Straus Playground,Manhattan,Jointly Operated Playground,0.851,40.719343,-73.984076,2,309
+M242,Collect Pond Park,Manhattan,Triangle/Plaza,0.994,40.716329,-74.00182,10,328
+M243,Eugene McCabe Field,Manhattan,Jointly Operated Playground,0.789,40.802397,-73.941649,4,86
+M244,Sol Bloom Playground,Manhattan,Jointly Operated Playground,0.837,40.789634,-73.968783,4,78
+M245,Renaissance Playground,Manhattan,Jointly Operated Playground,1.34,40.821348,-73.941551,5,39
+M246,Kimlau Square,Manhattan,Triangle/Plaza,0.242,40.713442,-73.998103,5,270
+M247,St. James Triangle,Manhattan,Triangle/Plaza,0.043,40.712697,-73.99853,6,217
+M249,Penn South Playground,Manhattan,Neighborhood Park,0.6,40.747583,-73.998676,8,215
+M251,Bleecker Playground,Manhattan,Neighborhood Park,0.477,40.736352,-74.005449,4,333
+M254,Gustave Hartman Square,Manhattan,Triangle/Plaza,0.095,40.7208,-73.980865,1,155
+M255,James Madison Plaza,Manhattan,Triangle/Plaza,0.361,40.711483,-74.000485,5,157
+M256,MacArthur Playground,Manhattan,Playground,0.329,40.752247,-73.965226,1,91
+M257,Clement Clarke Moore Park,Manhattan,Neighborhood Park,0.489,40.746665,-74.004366,3,115
+M259,McKinley Playground,Manhattan,Jointly Operated Playground,0.563,40.724256,-73.985779,4,515
+M260,Chelsea Recreation Center,Manhattan,Buildings/Institutions,0.385,40.748324,-74.002266,3,150
+M263,Bellevue South Park,Manhattan,Neighborhood Park,1.593,40.740034,-73.978059,3,159
+M264,Playground Eighty Nine LXXXIX,Manhattan,Jointly Operated Playground,0.402,40.788659,-73.971916,4,140
+M265,Vincent F. Albano Jr. Playground,Manhattan,Playground,0.346,40.741969,-73.978423,3,233
+M268,El Jardin Del Paraiso Park,Manhattan,Garden,0.73,40.722328,-73.97925,0,126
+M270,Dry Dock Playground,Manhattan,Community Park,1.5,40.725456,-73.975446,0,65
+M271A,Harlem RBI,Manhattan,Recreational Field/Courts,0.9,40.786657,-73.943854,3,53
+M273,Wagner Houses Pool,Manhattan,Community Park,1.64,40.801681,-73.932616,1,29
+M276,The Public Theater,Manhattan,Managed Sites,0.718,40.728963,-73.991755,7,420
+M277,Hell's Kitchen Park,Manhattan,Neighborhood Park,0.576,40.762973,-73.992592,4,321
+M278,Jefferson Market Garden,Manhattan,Garden,0.361,40.734465,-73.999555,7,388
+M279,Duarte Square,Manhattan,Triangle/Plaza,0.448,40.72256,-74.005607,8,220
+M280,Tramway Plaza,Manhattan,Triangle/Plaza,0.345,40.761054,-73.964404,4,246
+M281,Clinton Community Garden,Manhattan,Garden,0.35,40.76276,-73.991699,4,394
+M282,Septuagesimo UNO,Manhattan,Triangle/Plaza,0.04,40.778509,-73.984148,4,142
+M283,Battery Park City,Manhattan,Community Park,26.042,40.712411,-74.017151,7,113
+M283A,Battery Park City,Manhattan,Neighborhood Park,1.556,40.711873,-74.016877,8,121
+M284,Convent Garden,Manhattan,Triangle/Plaza,0.134,40.828333,-73.942666,6,40
+M285,Dr. Ronald E. McNair Playground,Manhattan,Neighborhood Park,0.603,40.802549,-73.938117,2,59
+M286,Asphalt Green,Manhattan,Community Park,4.35,40.778628,-73.944003,2,48
+M287,Sheridan Square Viewing Garden,Manhattan,Triangle/Plaza,0.07,40.732976,-74.002055,6,537
+M288,Ramon Aponte Park,Manhattan,Playground,0.174,40.761385,-73.989236,6,579
+M290,Pier 107 CVII,Manhattan,Waterfront Facility,0.356,40.789083,-73.936666,0,12
+M291,Fishbridge Garden,Manhattan,Garden,0.1,40.70903,-74.001304,5,106
+M292,Sunshine Playground,Manhattan,Playground,0.24,40.788479,-73.947824,4,96
+M293,6th St and Ave B Community Garden,Manhattan,Garden,0.39,40.724385,-73.982196,2,348
+M294,Ruppert Park,Manhattan,Neighborhood Park,0.997,40.780958,-73.950132,4,184
+M295,Mercer Playground,Manhattan,Playground,0.446,40.727619,-73.996272,9,403
+M296,132 St Block Association Park,Manhattan,Garden,0.171,40.812267,-73.943064,4,46
+M297,Parks Council Success Garden,Manhattan,Garden,0.25,40.813843,-73.942884,3,46
+M297A,Margrichante Garden,Manhattan,Garden,0.171,40.813705,-73.943357,3,43
+M298,Unity Gardens,Manhattan,Garden,0.129,40.80937,-73.942706,3,70
+M299,Pleasant Village Community Garden,Manhattan,Garden,0.383,40.796586,-73.931629,0,40
+M300,Sherman Creek,Manhattan,Neighborhood Park,15.383,40.858234,-73.921388,3,21
+M301,St. Gregory's Playground,Manhattan,Playground,0.231,40.78953,-73.972049,4,126
+M302,Detective Omar Edwards Park,Manhattan,Neighborhood Park,0.252,40.80271,-73.934989,2,38
+M303,Abyssinian Tot Lot,Manhattan,Playground,0.118,40.81715,-73.940798,3,35
+M304,West 186th Street Basketball Court,Manhattan,Recreational Field/Courts,0.123,40.851873,-73.930916,3,96
+M305,Collyer Brothers Park,Manhattan,Garden,0.034,40.808497,-73.940977,3,71
+M306,W 104th Street Garden,Manhattan,Garden,0.38,40.796933,-73.962007,4,58
+M307,W 87th Street Garden,Manhattan,Garden,0.095,40.787227,-73.971173,5,118
+M308,Washington Market Park,Manhattan,Neighborhood Park,2.15,40.717083,-74.011539,9,217
+M310,Firemen's Memorial Garden,Manhattan,Garden,0.169,40.72431,-73.978058,1,121
+M311,Green Oasis and Gilbert's Garden,Manhattan,Garden,0.388,40.724002,-73.977352,0,85
+M312,9th St Community Garden Park,Manhattan,Garden,0.478,40.725346,-73.977415,1,101
+M313,6BC Botanical Garden,Manhattan,Garden,0.178,40.723784,-73.980569,1,232
+M313A,5th St Slope Garden,Manhattan,Garden,0.096,40.723496,-73.980661,1,219
+M314,Miracle Garden,Manhattan,Garden,0.117,40.722686,-73.983589,2,379
+M315,The Creative Little Garden,Manhattan,Garden,0.063,40.724741,-73.982752,2,396
+M316,Edward P. Bowman Park,Manhattan,Garden,0.051,40.809923,-73.943205,4,72
+M317,Frank White Memorial Garden,Manhattan,Garden,0.086,40.824522,-73.950364,4,103
+M318,Merchant's House Museum,Manhattan,Historic House Park,0.072,40.72771,-73.992213,8,391
+M319A,Sugar Hill Garden,Manhattan,Garden,0.069,40.826092,-73.941962,6,48
+M319B,Edgecombe Park,Manhattan,Garden,0.112,40.826561,-73.942085,5,46
+M320,Old Croton Aqueduct Gatehouse,Manhattan,Garden,0.146,40.808459,-73.959619,5,48
+M321,Lower East Side Playground,Manhattan,Jointly Operated Playground,0.828,40.729394,-73.983039,3,478
+M322,Harris Garden,Manhattan,Garden,0.109,40.829964,-73.942569,6,40
+M323,Diamante Garden,Manhattan,Garden,0.186,40.797934,-73.936489,3,95
+M325,La Plaza Cultural,Manhattan,Garden,0.55,40.725355,-73.978676,1,194
+M325A,La Casita Garden,Manhattan,Garden,0.08,40.725071,-73.978766,1,187
+M325B,Flower Door Garden,Manhattan,Garden,0.03,40.725007,-73.978306,1,167
+M326,Liz Christy Garden,Manhattan,Garden,0.267,40.724111,-73.991801,9,465
+M327,Maggie's Magic Garden,Manhattan,Garden,0.173,40.788763,-73.949154,3,98
+M328,William B. Washington Memorial Garden,Manhattan,Garden,0.084,40.811488,-73.951687,5,48
+M329,Generation X,Manhattan,Garden,0.11,40.722578,-73.981429,2,208
+M330,Family Community Garden,Manhattan,Garden,0.04,40.794944,-73.943463,3,123
+M331,117th St Community Garden,Manhattan,Garden,0.08,40.798786,-73.940511,3,92
+M332,The Secret Garden,Manhattan,Garden,0.05,40.722326,-73.980052,1,165
+M333,Bradhurst Ave Garden,Manhattan,Garden,0.09,40.827687,-73.939364,4,17
+M335,Clinton Community Garden (LES),Manhattan,Garden,0.06,40.719997,-73.984433,3,341
+M336,De Colores Cmty Yard and Center,Manhattan,Garden,0.066,40.725422,-73.97969,1,246
+M337,Dias Y Flores,Manhattan,Garden,0.119,40.729185,-73.980113,2,293
+M338,Neighbors Of Vega Baja,Manhattan,Garden,0.072,40.791856,-73.940014,3,81
+M339,El Sol Brilliante Jr,Manhattan,Garden,0.059,40.728619,-73.979599,2,284
+M340,Elizabeth Langley Memorial Garden,Manhattan,Garden,0.11,40.816102,-73.940997,3,40
+M341,Garden Of Love,Manhattan,Garden,0.087,40.804539,-73.956315,5,37
+M342,Community Garden Association,Manhattan,Garden,0.023,40.72822,-73.97879,1,219
+M343,Vamos Sembrar,Manhattan,Garden,0.023,40.728065,-73.978624,1,206
+M344,Humacao Community Garden,Manhattan,Garden,0.11,40.791292,-73.939416,2,64
+M345,Kenkeleba House Garden,Manhattan,Garden,0.249,40.722275,-73.982838,2,311
+M347,Mobilization For Change,Manhattan,Garden,0.043,40.799851,-73.962443,4,108
+M348,Morris-Jumel Ecological Education Garden,Manhattan,Garden,0.1,40.835764,-73.939112,5,71
+M349,New 123rd St Block Association Garden,Manhattan,Garden,0.14,40.806709,-73.947565,4,75
+M350,Peachtree Garden,Manhattan,Garden,0.12,40.721654,-73.98197,2,220
+M351,Joseph Daniel Wilson Garden,Manhattan,Garden,0.117,40.807691,-73.950671,4,64
+M352,Yu Suen Garden,Manhattan,Garden,0.06,40.72858,-73.97845,1,187
+M353,Riverside Park South,Manhattan,Community Park,71.933,40.777552,-73.991522,0,4
+M354,Orchard Alley Garden,Manhattan,Garden,0.224,40.721288,-73.978397,0,94
+M355,Robert L. Clinkscales Playground and Community Garden,Manhattan,Neighborhood Park,0.436,40.822727,-73.940144,3,41
+M356,P.S. 76 Garden,Manhattan,Garden,0.053,40.806333,-73.951304,4,69
+M357,Los Amigos Garden,Manhattan,Garden,0.061,40.722388,-73.981793,2,218
+M359,Campos Garden,Manhattan,Garden,0.119,40.727297,-73.977654,1,136
+M360,The High Line,Manhattan,Community Park,6.73,40.745704,-74.005706,2,158
+M361,Lower East Side Ecology Center,Manhattan,Garden,0.15,40.724665,-73.979663,1,221
+M362,W 124th Street Community Garden,Manhattan,Garden,0.046,40.806964,-73.945113,4,81
+M363,Harlem Rose Garden,Manhattan,Garden,0.163,40.80841,-73.939755,3,64
+M364,Jackie Robinson Community Garden,Manhattan,Garden,0.058,40.80315,-73.939887,3,64
+M365,Our Little Green Acre Garden,Manhattan,Garden,0.052,40.808211,-73.952029,4,49
+M366,Tribeca Dog Run,Manhattan,Recreational Field/Courts,0.096,40.716025,-74.011738,8,226
+M367,Peaceful Valley Garden,Manhattan,Garden,0.052,40.800381,-73.944026,5,65
+M368,West 111th St. People's Garden,Manhattan,Garden,0.109,40.803979,-73.963723,5,135
+M370,Sam and Sadie Koenig Garden,Manhattan,Garden,0.056,40.724011,-73.978251,0,121
+M371,Hope Garden,Manhattan,Garden,0.046,40.722006,-73.984055,2,401
+M372,Allied Productions/Le Petit Versailles,Manhattan,Garden,0.034,40.721126,-73.981774,2,209
+M373,La Perla Garden,Manhattan,Garden,0.04,40.798224,-73.963165,5,109
+M374,CEP Community Garden,Manhattan,Garden,0.057,40.811113,-73.950994,4,40
+M375,Pleasant Park Garden,Manhattan,Garden,0.116,40.794186,-73.934532,1,51
+M376,West Harlem Piers,Manhattan,Waterfront Facility,4.712,40.819701,-73.960655,2,17
+M377,Bradhurst Gardens Association,Manhattan,Garden,0.046,40.827614,-73.939678,4,19
+M378,Pearl St Playground,Manhattan,Playground,0.342,40.70792,-74.003928,8,228
+M379,Canal Park,Manhattan,Neighborhood Park,0.669,40.725367,-74.010622,5,81
+M380,United Block Association Garden,Manhattan,Garden,0.076,40.810665,-73.941186,3,61
+M382,110th Street Block Association Garden,Manhattan,Garden,0.048,40.796097,-73.947203,5,61
+M383,La Cuevita Garden,Manhattan,Garden,0.057,40.799202,-73.944442,5,79
+M384,Pueblo Unido Garden,Manhattan,Garden,0.054,40.796406,-73.947126,5,58
+M385,DeLury Square,Manhattan,Triangle/Plaza,0.209,40.709039,-74.004979,10,254
+M386,Imagination Playground,Manhattan,Playground,0.363,40.706209,-74.004112,7,182
+M387,TRUCE Garden,Manhattan,Garden,0.123,40.804563,-73.953018,6,47
+M388,Carolina Garden,Manhattan,Garden,0.063,40.802841,-73.940259,4,75
+M389,St. Mark's Garden,Manhattan,Garden,0.101,40.796596,-73.934098,1,57
+M390,Jane Street Garden,Manhattan,Garden,0.055,40.738115,-74.004737,5,326
+M392,El Gallo Garden,Manhattan,Garden,0.082,40.799778,-73.940664,4,89
+M393,Oasis Garden,Manhattan,Garden,0.122,40.766322,-73.991248,1,199
+M394,St. Nicholas Miracle Garden,Manhattan,Garden,0.038,40.811469,-73.951055,5,47
+M395,Fiorello La Guardia Park,Manhattan,Neighborhood Park,0.545,40.728571,-73.998219,9,461
+M396,Children's Magical Garden,Manhattan,Garden,0.069,40.720479,-73.986051,4,420
+M397,11 BC Serenity Garden,Manhattan,Garden,0.054,40.72661,-73.978108,1,157
+M398,Dorothy K. McGowan Memorial Garden,Manhattan,Garden,0.045,40.833852,-73.941949,5,59
+M399,Bella Abzug Park,Manhattan,Neighborhood Park,2.592,40.755727,-74.000453,2,182
+M400,Luigi's Garden of Love,Manhattan,Garden,0.043,40.80347,-73.954559,4,40
+M401,Lydia's Magic Garden (El Girasol Magic Garden),Manhattan,Garden,0.104,40.800032,-73.942109,4,79
+M402,Chelsea Green,Manhattan,Playground,0.23,40.741604,-73.996079,9,311
+M403,Walter Miller III Memorial Garden (La Casa Frela),Manhattan,Garden,0.047,40.802919,-73.945381,5,59
+M404,NYC AIDS Memorial Park at St. Vincent's Triangle,Manhattan,Triangle/Plaza,0.382,40.737211,-74.001199,5,329
+M405,Electric Ladybug Garden,Manhattan,Garden,0.115,40.800904,-73.956323,5,42
+M406,Harlem Grown 134th Street Green House,Manhattan,Garden,0.068,40.814078,-73.943381,3,42
+M407,Harlem Valley Garden,Manhattan,Garden,0.057,40.814804,-73.9439,3,37
+M408,Siempre Verde Garden,Manhattan,Garden,0.061,40.72003,-73.984365,2,345
+M409,Harlem Grown 127th Street Learning Annex,Manhattan,Garden,0.033,40.809562,-73.946234,3,79
+M410,Sage Garden,Manhattan,Garden,0.054,40.722659,-73.980571,2,189
+M411,Plaza,Manhattan,Undeveloped,0.262,40.728938,-74.006664,5,353
+M413,Rapkin-Gayle Plaza,Manhattan,Neighborhood Park,0.287,40.720396,-73.999148,10,442
+M414,Manuel Plaza,Manhattan,Neighborhood Park,0.224,40.727712,-73.992197,8,392
+M415,Lorraine Hansberry Plaza,Manhattan,Undeveloped,0.623,40.763897,-73.992835,3,262
+M416,Park,Manhattan,Waterfront Facility,0.311,40.742918,-73.971846,0,36
+M417,Diversity Edible Farm,Manhattan,Garden,0.082,40.79637,-73.94605,5,79
+M418,Mission Garden,Manhattan,Garden,0.093,40.796783,-73.946677,5,62
+M419,Villa Santruce,Manhattan,Garden,0.096,40.79644,-73.945661,5,82
+M420,Sugar Hill Hope Garden,Manhattan,Garden,0.345,40.829556,-73.943176,6,46
+M421,Park,Manhattan,Neighborhood Park,0.493,40.72221,-73.994793,8,430
+Q001,Alley Pond Park,Queens,Flagship Park,635.514,40.75361,-73.746864,0,0
+Q001A,Alley Athletic Playground,Queens,Recreational Field/Courts,27.531,40.739684,-73.736108,0,0
+Q002,Grover Cleveland Playground,Queens,Neighborhood Park,5.1,40.710899,-73.911144,0,27
+Q003,Ashmead Park,Queens,Triangle/Plaza,0.059,40.702808,-73.790205,0,22
+Q004,Astoria Park,Queens,Community Park,59.956,40.778543,-73.923259,0,3
+Q004A,Ralph Demarco Park,Queens,Neighborhood Park,5.82,40.784601,-73.917308,0,6
+Q005,Baisley Pond Park,Queens,Community Park,109.609,40.675888,-73.786181,0,4
+Q006,Bowne Park,Queens,Neighborhood Park,11.788,40.770521,-73.807363,0,1
+Q007,Bayswater Park,Queens,Community Park,40.16,40.599497,-73.769656,2,1
+Q008,Brookville Park,Queens,Community Park,89.946,40.65954,-73.745642,0,0
+Q009,Hermon A. MacNeil Park,Queens,Neighborhood Park,28.87,40.79306,-73.851707,0,0
+Q010,Clearview Park Golf Course,Queens,Managed Sites,110.93,40.782232,-73.788862,0,3
+Q010A,Little Bay Park,Queens,Community Park,55.22,40.79009,-73.787922,0,4
+Q011,Poppenhusen Playground,Queens,Playground,1.14,40.781263,-73.844583,0,47
+Q012,Crocheron Park,Queens,Community Park,45.79,40.771533,-73.767554,0,0
+Q012B,John Golden Park,Queens,Community Park,17.0,40.773887,-73.768235,0,1
+Q013,Veterans Grove,Queens,Playground,0.626,40.742655,-73.877588,4,60
+Q014,Astoria Heights Playground,Queens,Jointly Operated Playground,2.2,40.76042,-73.91174,1,80
+Q015,Forest Park,Queens,Flagship Park,506.86,40.702053,-73.853003,0,4
+Q017,The Olde Towne of Flushing Burial Ground,Queens,Neighborhood Park,3.474,40.754634,-73.802343,0,12
+Q018,Gordon Triangle,Queens,Triangle/Plaza,0.08,40.748752,-73.951942,4,68
+Q019,Garlinge Triangle,Queens,Triangle/Plaza,0.008,40.728223,-73.890636,0,29
+Q020,Highland Park,Queens,Community Park,101.28,40.687724,-73.888354,0,0
+Q021,Cunningham Park,Queens,Flagship Park,358.0,40.733819,-73.768804,0,0
+Q021C,Seven Gables Playground,Queens,Jointly Operated Playground,1.297,40.744194,-73.766433,0,1
+Q022,Margaret I. Carman Green - Weeping Beech,Queens,Playground,2.6,40.76339,-73.824628,1,91
+Q023,Rufus King Park,Queens,Neighborhood Park,11.5,40.703695,-73.804001,4,86
+Q024,Kissena Park,Queens,Community Park,237.147,40.745346,-73.804828,0,0
+Q025,Major Mark Park,Queens,Triangle/Plaza,0.9,40.711694,-73.788584,2,54
+Q026,Park Of The Americas,Queens,Neighborhood Park,3.076,40.748563,-73.861919,3,102
+Q027,Laurelton Parkway,Queens,Parkway,59.612,40.6774,-73.731755,0,11
+Q028,Beach Channel Park,Queens,Waterfront Facility,12.624,40.582072,-73.842556,1,12
+Q028A,Tribute Park,Queens,Triangle/Plaza,0.83,40.582104,-73.839094,1,24
+Q029,William F Moore Park,Queens,Neighborhood Park,0.196,40.743679,-73.855474,0,39
+Q030,Midland Malls,Queens,Mall,1.803,40.717142,-73.784107,1,13
+Q031,Lawrence Virgilio Playground,Queens,Neighborhood Park,3.009,40.74747,-73.910747,3,46
+Q031A,Doughboy Park,Queens,Triangle/Plaza,1.71,40.746471,-73.909013,3,57
+Q032,McKenna Triangle,Queens,Triangle/Plaza,0.01,40.745691,-73.942466,5,117
+Q033,Mall Eighteen,Queens,Mall,0.09,40.783157,-73.841644,0,46
+Q034,Sabba Park,Queens,Triangle/Plaza,0.467,40.742811,-73.915824,3,103
+Q035,Mall Thirty Four XXXIV,Queens,Mall,0.55,40.755069,-73.872969,1,74
+Q036A,Rafferty Triangle,Queens,Triangle/Plaza,0.1,40.747498,-73.943335,6,134
+Q037,Neponsit Mall,Queens,Mall,0.76,40.570572,-73.861301,0,0
+Q040,Elmjack Mall,Queens,Mall,0.241,40.746339,-73.890742,4,173
+Q041,Newtown Playground,Queens,Neighborhood Park,0.703,40.736326,-73.86955,2,64
+Q042,Poppenhusen Park,Queens,Triangle/Plaza,0.05,40.787852,-73.845805,0,16
+Q044,L/CPL Thomas P. Noonan Jr. Playground,Queens,Playground,1.05,40.741096,-73.922473,2,133
+Q046,Josephine Caminiti Playground,Queens,Playground,0.398,40.743923,-73.861553,1,42
+Q047,Queens Village Veterans Plaza,Queens,Triangle/Plaza,0.32,40.718077,-73.73591,0,27
+Q048,Rainey Park,Queens,Neighborhood Park,8.09,40.766333,-73.94082,0,7
+Q050,Rockaway Beach,Queens,Waterfront Facility,31.5,40.575216,-73.835874,1,6
+Q051,Archie Spigner Park,Queens,Community Park,10.79,40.693041,-73.779317,0,7
+Q052,Captain Tilly Park,Queens,Neighborhood Park,9.16,40.712159,-73.798814,2,25
+Q053,Equity Playground,Queens,Playground,1.314,40.691317,-73.853413,2,45
+Q055,Veteran's Square,Queens,Triangle/Plaza,0.1,40.747766,-73.863404,2,98
+Q056,Clemens Triangle,Queens,Triangle/Plaza,0.01,40.699474,-73.904815,4,128
+Q057,Sohncke Square,Queens,Triangle/Plaza,0.044,40.745516,-73.906323,2,72
+Q058,Dunningham Triangle,Queens,Triangle/Plaza,0.003,40.744193,-73.879705,3,116
+Q059,Catharine Turner Richardson Park,Queens,Triangle/Plaza,0.101,40.768259,-73.747197,0,12
+Q060,Nine Heroes Plaza,Queens,Triangle/Plaza,0.02,40.745845,-73.889686,4,178
+Q061,Steinmann Triangle,Queens,Triangle/Plaza,0.214,40.74514,-73.909153,2,54
+Q062,Fleetwood Triangle,Queens,Triangle/Plaza,0.027,40.722503,-73.86691,0,16
+Q063,Luke J. Lang Square,Queens,Triangle/Plaza,0.001,40.724573,-73.913319,0,12
+Q065,John Vincent Daniels Jr. Square,Queens,Triangle/Plaza,0.254,40.744164,-73.913451,2,63
+Q066B,Triborough Bridge Playground B,Queens,Playground,1.295,40.774619,-73.923071,1,31
+Q066C,Triborough Bridge Playground C,Queens,Recreational Field/Courts,0.46,40.773982,-73.922246,1,36
+Q066D,Triborough Bridge Playground D,Queens,Recreational Field/Courts,0.46,40.773471,-73.921516,2,44
+Q066E,Triborough Bridge Playground E,Queens,Recreational Field/Courts,0.46,40.773023,-73.920909,3,39
+Q066F,Hoyt Playground,Queens,Neighborhood Park,2.2,40.771579,-73.917208,3,60
+Q066G,Sitting Area,Queens,Triangle/Plaza,1.16,40.776027,-73.923035,1,12
+Q066H,Chappetto Square,Queens,Recreational Field/Courts,1.226,40.77501,-73.922381,1,22
+Q067,Pigeon Paradise,Queens,Triangle/Plaza,0.071,40.748665,-73.896585,4,127
+Q067A,General Hart Playground,Queens,Neighborhood Park,0.896,40.748748,-73.897312,4,111
+Q068,Triangle 90,Queens,Undeveloped,0.006,40.747874,-73.875774,4,93
+Q069,Middleburgh Triangle,Queens,Triangle/Plaza,0.002,40.737454,-73.868042,2,25
+Q070,Trolley Car Triangle,Queens,Triangle/Plaza,0.032,40.762114,-73.872104,0,13
+Q072,Short Triangle,Queens,Triangle/Plaza,0.01,40.745872,-73.945012,5,80
+Q073,Plaut Triangle,Queens,Triangle/Plaza,0.25,40.758407,-73.797315,0,19
+Q075,Glendale Veterans Triangle,Queens,Triangle/Plaza,0.005,40.70108,-73.879453,0,17
+Q076,Legion Triangle,Queens,Triangle/Plaza,0.05,40.686536,-73.866915,3,18
+Q079,Wellbrock Triangle,Queens,Triangle/Plaza,0.008,40.678013,-73.832016,3,35
+Q080,Veterans Plaza,Queens,Triangle/Plaza,0.09,40.758748,-73.874811,0,47
+Q082,Wayanda Park,Queens,Jointly Operated Playground,2.554,40.710765,-73.739032,0,14
+Q083,Jackie Robinson Parkway,Queens,Parkway,72.75,40.699724,-73.864234,0,4
+Q084,Grand Central Parkway,Queens,Parkway,160.415,40.733663,-73.752883,0,1
+Q084B,Tepper Triangle,Queens,Triangle/Plaza,0.2,40.718768,-73.791701,0,8
+Q085,Gorman Playground,Queens,Neighborhood Park,2.755,40.762383,-73.884235,0,16
+Q086,Flushing Fields,Queens,Community Park,7.671,40.774616,-73.816665,0,2
+Q090,Federalist Triangle,Queens,Triangle/Plaza,0.062,40.725859,-73.898839,0,23
+Q092,Police Officer Edward Byrne Park,Queens,Community Park,4.966,40.667343,-73.807449,0,5
+Q094,Tudor Park,Queens,Community Park,13.543,40.672626,-73.852136,0,10
+Q094D,Gemini Fields,Queens,Recreational Field/Courts,10.761,40.670696,-73.852792,0,11
+Q095,Vito Locascio Field,Queens,Recreational Field/Courts,3.258,40.669959,-73.843721,1,13
+Q096,Belt Parkway,Queens,Parkway,202.647,40.666452,-73.789932,0,3
+Q096A,Locust Grove Civic Triangle,Queens,Triangle/Plaza,0.315,40.666279,-73.823147,0,6
+Q096B,Southern Fields,Queens,Recreational Field/Courts,5.593,40.665693,-73.826214,2,0
+Q096C,Mentone Playground,Queens,Undeveloped,1.102,40.666228,-73.742879,0,2
+Q096E,Lefferts Playground,Queens,Playground,2.937,40.66548,-73.821258,0,0
+Q096G,Park,Queens,Strip,0.009,40.667043,-73.818028,0,6
+Q098,Frank D. O'Connor Playground,Queens,Neighborhood Park,1.537,40.744243,-73.886715,3,140
+Q099,Flushing Meadows Corona Park,Queens,Flagship Park,870.761,40.743238,-73.841747,0,0
+Q100A,Daniel Carter Beard Mall,Queens,Triangle/Plaza,0.658,40.763196,-73.831098,1,358
+Q101,Middle Village Playground,Queens,Neighborhood Park,0.448,40.710092,-73.87362,0,22
+Q102,Juniper Valley Park,Queens,Community Park,55.639,40.720183,-73.880425,0,1
+Q103,Raymond O'Connor Park,Queens,Neighborhood Park,5.4,40.771711,-73.779333,0,2
+Q104,Queensbridge Park,Queens,Community Park,20.863,40.75578,-73.948171,2,16
+Q105,Howard Von Dohlen Playground,Queens,Neighborhood Park,1.381,40.699439,-73.812976,3,42
+Q106,Daniel M. O'Connell Playground,Queens,Neighborhood Park,2.043,40.699866,-73.758095,0,7
+Q107,Springfield Park,Queens,Community Park,23.543,40.661314,-73.761948,0,0
+Q108,Laurelton Playground,Queens,Neighborhood Park,1.785,40.669998,-73.736528,0,8
+Q116,One Room Schoolhouse Park,Queens,Triangle/Plaza,0.14,40.763402,-73.879559,0,22
+Q118,Police Officer Nicholas Demutiis Park,Queens,Neighborhood Park,1.151,40.681769,-73.839276,3,39
+Q119,Frederick B. Judge Playground,Queens,Neighborhood Park,2.217,40.68341,-73.808117,0,6
+Q120,Harvard Playground,Queens,Neighborhood Park,0.581,40.709136,-73.781589,1,41
+Q121,Detective Keith L Williams Park,Queens,Community Park,7.683,40.702888,-73.784436,0,3
+Q121A,William Simmons Community Garden Club,Queens,Garden,0.599,40.701632,-73.783032,0,3
+Q122,Junction Playground,Queens,Neighborhood Park,0.54,40.754706,-73.872141,2,83
+Q123,Astoria Health Playground,Queens,Playground,0.207,40.767899,-73.932602,0,21
+Q126,Francis Lewis Park,Queens,Neighborhood Park,16.831,40.79712,-73.825251,0,0
+Q127,Marconi Park,Queens,Neighborhood Park,4.635,40.693585,-73.795526,0,7
+Q128,London Planetree Playground,Queens,Neighborhood Park,1.837,40.686135,-73.853234,1,8
+Q129,"Phil ""Scooter"" Rizzuto Park",Queens,Community Park,4.353,40.694794,-73.821589,0,14
+Q130,Motor Parkway,Queens,Nature Area,13.894,40.737019,-73.753577,0,1
+Q131,Frank Principe Park,Queens,Community Park,7.461,40.727459,-73.904744,0,15
+Q133,Pat Williams Playground,Queens,Playground,0.514,40.713011,-73.729473,0,4
+Q133A,Hempstead Ballfield,Queens,Recreational Field/Courts,1.94,40.710739,-73.728762,0,2
+Q133B,Hempstead Bench Spread,Queens,Triangle/Plaza,0.274,40.710476,-73.729602,0,3
+Q134,Jack Breininger Park,Queens,Neighborhood Park,3.4,40.725831,-73.728981,0,6
+Q135,Cross Island Parkway,Queens,Parkway,326.895,40.760633,-73.758942,0,9
+Q135A,McKee Triangle,Queens,Triangle/Plaza,0.059,40.787496,-73.816355,0,33
+Q136,Playground 115,Queens,Playground,0.287,40.785224,-73.852606,0,1
+Q137,Columbus Square,Queens,Triangle/Plaza,0.1,40.770058,-73.917546,3,80
+Q139,Drumm Triangle,Queens,Triangle/Plaza,0.166,40.699159,-73.887879,0,15
+Q140,Barclay Triangle,Queens,Triangle/Plaza,0.047,40.761683,-73.867594,0,17
+Q141,Murray Playground,Queens,Neighborhood Park,2.524,40.747232,-73.948829,4,95
+Q142,Jacob Riis Triangle,Queens,Triangle/Plaza,0.005,40.701653,-73.83437,2,30
+Q147,Ruoff Triangle,Queens,Triangle/Plaza,0.054,40.682528,-73.852726,3,14
+Q148,Catholic War Veterans Square,Queens,Triangle/Plaza,0.006,40.675532,-73.815614,0,18
+Q151,Grand Slope,Queens,Triangle/Plaza,0.207,40.734502,-73.883153,1,24
+Q152,Horsebrook Island,Queens,Triangle/Plaza,0.03,40.735657,-73.872081,2,65
+Q157,Metro Triangle,Queens,Triangle/Plaza,0.02,40.703867,-73.825266,3,11
+Q160,O'Sullivan Plaza,Queens,Triangle/Plaza,0.03,40.764737,-73.882823,0,14
+Q162,Rockaway Beach and Boardwalk,Queens,Waterfront Facility,498.154,40.588601,-73.776133,1,0
+Q162E,Beach 59th St Playground,Queens,Playground,0.618,40.589088,-73.789,2,0
+Q162H01,Park,Queens,Nature Area,1.14,40.59249,-73.759415,0,0
+Q162I,Rockaway Beach and Boardwalk,Queens,Waterfront Facility,3.809,40.592936,-73.7533,0,7
+Q162J,Beach 17 Playground,Queens,Neighborhood Park,13.75,40.594488,-73.748803,0,5
+Q162J01,Beach 9 Playground,Queens,Neighborhood Park,4.863,40.595293,-73.745022,0,1
+Q163,Rockaway Beach Boardwalk,Queens,Waterfront Facility,376.2,40.58116,-73.81464,2,1
+Q164,Rockaway Beach,Queens,Waterfront Facility,166.71,40.569864,-73.85221,0,0
+Q168,Alexander Grey Triangle,Queens,Triangle/Plaza,0.01,40.79442,-73.812376,0,12
+Q172,Corona Plaza,Queens,Triangle/Plaza,0.041,40.749821,-73.862711,3,124
+Q173,American Triangle,Queens,Triangle/Plaza,0.009,40.748368,-73.86327,3,115
+Q174A,St. Michael's Playground,Queens,Neighborhood Park,5.43,40.758977,-73.900144,0,4
+Q177,Tudor Malls,Queens,Mall,0.137,40.674056,-73.85225,1,9
+Q186,Jackson Mill Green,Queens,Triangle/Plaza,0.065,40.76639,-73.875701,0,9
+Q190,Corporal Ruoff Square,Queens,Triangle/Plaza,0.084,40.680335,-73.844376,3,42
+Q203,David J O'Connell Square,Queens,Triangle/Plaza,0.055,40.676515,-73.820509,0,20
+Q205A,Big Bush Playground,Queens,Community Park,2.5,40.739605,-73.902623,1,9
+Q205B,Nathan Weidenbaum Playground,Queens,Playground,0.732,40.738156,-73.902237,0,9
+Q206,Eight Oaks Triangle,Queens,Triangle/Plaza,0.045,40.707125,-73.826931,2,24
+Q207,MacDonald Park,Queens,Neighborhood Park,1.415,40.72225,-73.846827,2,94
+Q208,Litchhult Square,Queens,Triangle/Plaza,0.074,40.716223,-73.745353,0,15
+Q209,Lawrence Triangle,Queens,Triangle/Plaza,0.138,40.755897,-73.815697,0,16
+Q211,Maple Playground,Queens,Neighborhood Park,0.978,40.75587,-73.826082,1,171
+Q212,Queens Valley Playground,Queens,Jointly Operated Playground,0.876,40.721872,-73.823748,0,6
+Q213,Studley Triangle,Queens,Triangle/Plaza,0.024,40.762221,-73.803562,0,107
+Q214,Leonard Square,Queens,Triangle/Plaza,0.06,40.76408,-73.809776,0,110
+Q215,Whitey Ford Field,Queens,Recreational Field/Courts,3.45,40.777575,-73.934864,0,1
+Q217,Lt. Frank McConnell Park,Queens,Triangle/Plaza,0.207,40.693935,-73.827324,1,16
+Q218,Dutch Kills Playground,Queens,Jointly Operated Playground,2.4,40.757244,-73.933247,3,66
+Q219,Rockaway Freeway,Queens,Parkway,8.422,40.591712,-73.797498,2,16
+Q220B,Norelli-Hargreaves Playground,Queens,Playground,1.427,40.690182,-73.808742,0,17
+Q220C,Dr. Charles R. Drew Park,Queens,Recreational Field/Courts,6.336,40.680724,-73.803035,0,1
+Q220D,Foch Sitting Area,Queens,Triangle/Plaza,0.051,40.67753,-73.802147,0,18
+Q220E,Playground One Forty,Queens,Playground,1.37,40.675144,-73.801258,0,22
+Q220F,Maple Grove Park,Queens,Triangle/Plaza,1.5,40.711952,-73.824171,2,9
+Q220G,Hoover - Manton Playgrounds,Queens,Neighborhood Park,5.2,40.711476,-73.821237,1,10
+Q222,Glenwood Landing,Queens,Triangle/Plaza,0.3,40.775032,-73.739861,0,1
+Q223,Fresh Meadows Park,Queens,Triangle/Plaza,1.23,40.740728,-73.785405,0,33
+Q224,Calvary Monument,Queens,Cemetery,0.048,40.730789,-73.92959,0,1
+Q225,Broad Channel Veteran's Park,Queens,Triangle/Plaza,0.565,40.611044,-73.818895,1,1
+Q226,Hallets Cove Playground,Queens,Neighborhood Park,5.844,40.772837,-73.935996,0,4
+Q231,Sergeant Colyer Square,Queens,Triangle/Plaza,0.104,40.674819,-73.805511,0,19
+Q232,Dwyer Square,Queens,Triangle/Plaza,0.002,40.754746,-73.91671,2,92
+Q243,Norelli-Hargreaves Memorial Triangle,Queens,Triangle/Plaza,0.036,40.695765,-73.805549,1,28
+Q245,Hollis Veterans Square,Queens,Triangle/Plaza,0.018,40.710358,-73.771395,0,10
+Q246,Travis Triangle,Queens,Triangle/Plaza,0.221,40.766789,-73.813016,0,69
+Q254,Corporal Frank F. Fagan Sq.,Queens,Triangle/Plaza,0.004,40.756926,-73.914069,2,89
+Q259,Memorial Circle,Queens,Triangle/Plaza,0.1,40.578539,-73.840977,1,19
+Q262,Alameda Malls,Queens,Mall,0.553,40.765041,-73.743095,0,17
+Q266,Westbourne Playground,Queens,Jointly Operated Playground,1.13,40.608006,-73.764424,0,0
+Q267,Court Square Park,Queens,Triangle/Plaza,0.492,40.746368,-73.94348,5,119
+Q268,Bell Malls,Queens,Mall,1.652,40.751752,-73.764126,0,2
+Q275,Patricia A. Brackley Park,Queens,Triangle/Plaza,0.157,40.581592,-73.846132,0,13
+Q277,South Gate Mall,Queens,Mall,0.145,40.673704,-73.759485,0,5
+Q281,Nakks Malls,Queens,Mall,0.185,40.708302,-73.74236,0,4
+Q284,Sixteen Oaks Grove,Queens,Triangle/Plaza,0.22,40.758415,-73.938169,3,32
+Q285,Al Stabile Playground,Queens,Jointly Operated Playground,0.494,40.677272,-73.83553,3,7
+Q289,Pinocchio Playground,Queens,Jointly Operated Playground,1.016,40.705513,-73.875287,0,3
+Q290,"""Uncle"" Vito F. Maranzano Glendale Playground",Queens,Playground,1.15,40.704941,-73.881772,0,16
+Q291,Starr Playground,Queens,Playground,0.9,40.709785,-73.917805,2,36
+Q293,Saul Weprin Playground,Queens,Jointly Operated Playground,1.964,40.748066,-73.776417,0,1
+Q294,Utopia Playground,Queens,Neighborhood Park,2.98,40.73073,-73.792784,0,2
+Q296,Playground Thirty Five XXXV,Queens,Playground,0.218,40.754822,-73.922052,4,69
+Q298,Paul Raimonda Playground,Queens,Playground,1.31,40.772796,-73.897434,0,9
+Q299,Overlook Park,Queens,Nature Area,2.327,40.770471,-73.872369,0,7
+Q300,Kissena Corridor Park,Queens,Community Park,100.873,40.748251,-73.82346,0,31
+Q300A,Kissena Corridor Park,Queens,Community Park,45.937,40.741599,-73.78152,0,14
+Q300A1,Holy Cow Playground,Queens,Jointly Operated Playground,2.7,40.741504,-73.776994,0,1
+Q301,Jamaica Playground,Queens,Jointly Operated Playground,2.456,40.693324,-73.790944,0,3
+Q302,Evergreen Park,Queens,Jointly Operated Playground,3.32,40.697532,-73.89666,1,41
+Q303,Travers Park,Queens,Playground,1.919,40.753971,-73.889335,0,46
+Q304,Ehrenreich-Austin Playground,Queens,Playground,1.161,40.715523,-73.836866,2,36
+Q305,Mafera Park,Queens,Community Park,5.4,40.707215,-73.891236,2,13
+Q306,The Painter's Playground,Queens,Jointly Operated Playground,1.699,40.72055,-73.860011,0,13
+Q307,Delphin H. Greene Playground,Queens,Jointly Operated Playground,2.8,40.685,-73.728899,0,0
+Q308,Bowne Playground,Queens,Jointly Operated Playground,1.28,40.758193,-73.82488,1,216
+Q309,Jamaica Bay Park,Queens,Nature Area,149.54,40.617868,-73.768677,0,0
+Q310,Glen Oaks Oval,Queens,Community Park,2.948,40.749538,-73.715634,0,8
+Q313,Arverne Playground,Queens,Playground,0.993,40.592847,-73.785165,2,1
+Q314,Fresh Meadows Playground,Queens,Jointly Operated Playground,1.35,40.734121,-73.796192,0,5
+Q316,Captain Dermody Triangle,Queens,Triangle/Plaza,0.191,40.755606,-73.764212,0,15
+Q317,Tall Oak Playground,Queens,Jointly Operated Playground,1.48,40.7461,-73.758205,0,26
+Q318,Playground Eighty LXXX,Queens,Jointly Operated Playground,1.35,40.744665,-73.709585,0,9
+Q319,Annadale Playground,Queens,Jointly Operated Playground,1.013,40.731126,-73.851792,1,37
+Q321,Van Alst Playground,Queens,Jointly Operated Playground,1.033,40.770579,-73.92827,1,43
+Q322,Bellaire Playground,Queens,Jointly Operated Playground,0.809,40.721513,-73.758036,0,14
+Q325,Gladys Warren Triangle,Queens,Triangle/Plaza,0.113,40.707239,-73.764145,0,4
+Q326,James A. Bland Playground,Queens,Playground,0.551,40.758262,-73.831115,1,460
+Q327,Castlewood Playground,Queens,Jointly Operated Playground,2.059,40.749505,-73.721769,0,0
+Q328,Bellerose Playground,Queens,Jointly Operated Playground,0.996,40.732792,-73.717966,0,4
+Q329,Pomonok Playground,Queens,Jointly Operated Playground,3.596,40.736097,-73.813927,0,19
+Q330,Locust Manor Playground,Queens,Jointly Operated Playground,2.003,40.68598,-73.756346,0,1
+Q332,Woodtree Playground,Queens,Neighborhood Park,1.033,40.777523,-73.902365,0,11
+Q333,Ravenswood Playground,Queens,Neighborhood Park,2.758,40.762602,-73.935333,0,27
+Q334,Playground Twenty One,Queens,Jointly Operated Playground,1.439,40.778275,-73.798501,0,15
+Q335,Russell Sage Playground,Queens,Jointly Operated Playground,1.526,40.723789,-73.851501,2,42
+Q336,Judge Moses Weinstein Playground,Queens,Community Park,3.25,40.71802,-73.820588,0,8
+Q337,Maurice A FitzGerald Playground,Queens,Playground,1.201,40.690325,-73.839764,1,20
+Q338,Admiral Playground,Queens,Jointly Operated Playground,0.759,40.771022,-73.737853,0,46
+Q339,Cambria Playground,Queens,Community Park,4.635,40.689142,-73.74293,0,0
+Q340,Torsney Playground,Queens,Playground,2.027,40.747342,-73.921595,3,89
+Q341A,Park,Queens,Triangle/Plaza,0.011,40.742467,-73.897833,3,56
+Q341B,Latham Park,Queens,Triangle/Plaza,0.025,40.741333,-73.896977,3,14
+Q341C,Sherry Dog Run,Queens,Triangle/Plaza,0.354,40.741345,-73.898775,2,19
+Q341D,Spargo Park,Queens,Strip,0.375,40.741331,-73.897196,3,14
+Q341E,Crosson Green,Queens,Triangle/Plaza,0.064,40.742449,-73.896909,3,53
+Q341F,Crosson Park,Queens,Triangle/Plaza,0.094,40.742915,-73.895858,4,60
+Q342,Electric Playground,Queens,Neighborhood Park,1.749,40.735963,-73.805373,0,6
+Q343,Whitestone Playground,Queens,Jointly Operated Playground,1.648,40.791997,-73.808472,0,17
+Q344,Emerald Playground,Queens,Jointly Operated Playground,1.265,40.731028,-73.805992,0,11
+Q345,Redfern Playground,Queens,Playground,3.04,40.611227,-73.749643,0,0
+Q346,Challenge Playground,Queens,Jointly Operated Playground,2.035,40.756621,-73.727961,0,3
+Q347,Colden Playground,Queens,Jointly Operated Playground,1.466,40.770249,-73.827251,0,10
+Q348,Willow Lake Playground,Queens,Jointly Operated Playground,1.277,40.722718,-73.837116,2,8
+Q349,Telephone Playground,Queens,Jointly Operated Playground,1.056,40.738462,-73.75659,0,10
+Q351,Peters Field,Queens,Neighborhood Park,2.872,40.706024,-73.774855,0,12
+Q352,Hillside Playground,Queens,Jointly Operated Playground,1.16,40.740998,-73.71318,0,4
+Q353,Grassmere Playground,Queens,Jointly Operated Playground,1.239,40.599265,-73.758889,2,5
+Q354,Playground Seventy Five,Queens,Jointly Operated Playground,0.749,40.726409,-73.80824,0,2
+Q355,Strippoli Square,Queens,Triangle/Plaza,0.061,40.757214,-73.907622,2,27
+Q356,Alley Park,Queens,Jointly Operated Playground,2.446,40.747403,-73.744908,0,0
+Q357A,Park,Queens,Strip,0.03,40.733894,-73.86764,2,74
+Q357A1,Park,Queens,Strip,0.022,40.733816,-73.865229,2,46
+Q357B,Real Good Playground,Queens,Playground,1.598,40.735551,-73.857335,1,7
+Q357B01,Barrier Playground,Queens,Neighborhood Park,0.867,40.736261,-73.854917,0,14
+Q357D,Park,Queens,Strip,0.023,40.757932,-73.738895,0,1
+Q357E,Park,Queens,Strip,0.02,40.75912,-73.737676,0,1
+Q357F,Park,Queens,Strip,0.02,40.759387,-73.735064,0,7
+Q357G,Turtle Playground,Queens,Playground,0.476,40.742105,-73.827372,0,18
+Q357I,Nassau Mall,Queens,Triangle/Plaza,0.836,40.764783,-73.724882,0,6
+Q357J,Nassau Mall South,Queens,Triangle/Plaza,0.834,40.763127,-73.726064,0,6
+Q358,Detective William T. Gunn Playground,Queens,Jointly Operated Playground,2.719,40.731848,-73.731783,0,5
+Q359,Haggerty Park,Queens,Neighborhood Park,3.867,40.712968,-73.757704,0,11
+Q360A,Park,Queens,Strip,0.006,40.732328,-73.92354,0,2
+Q360C,Park,Queens,Strip,0.006,40.732491,-73.918203,0,2
+Q360D,Park,Queens,Strip,0.005,40.733926,-73.923388,0,0
+Q360E,Hull Triangle,Queens,Triangle/Plaza,0.158,40.725422,-73.901577,0,14
+Q360F,Technical Sergeant Thomas J. Davey Triangle,Queens,Triangle/Plaza,0.126,40.726324,-73.90055,0,17
+Q360G,Whitefish Triangle,Queens,Triangle/Plaza,0.185,40.725153,-73.898842,0,23
+Q360H,Peter Chahales Park,Queens,Triangle/Plaza,0.074,40.724778,-73.894206,0,29
+Q360I,Park,Queens,Strip,0.011,40.729404,-73.880445,0,3
+Q360J,Crowley Playground,Queens,Neighborhood Park,1.7,40.729581,-73.879648,0,3
+Q360M,Frontera Park,Queens,Playground,1.47,40.724687,-73.895391,0,29
+Q360N,Hoffman Park,Queens,Playground,2.857,40.732813,-73.872143,2,57
+Q360P,Park Slope,Queens,Strip,0.005,40.727239,-73.907163,0,14
+Q360Q,Sitting Area 127 CXXVII,Queens,Triangle/Plaza,0.17,40.725049,-73.892196,0,27
+Q360R,Sitting Area,Queens,Triangle/Plaza,0.09,40.726289,-73.888981,0,25
+Q360S,Quick Brown Fox Triangle,Queens,Triangle/Plaza,0.07,40.727654,-73.888997,0,25
+Q360T,Sitting Area,Queens,Triangle/Plaza,0.047,40.728745,-73.887444,0,15
+Q360U,Notorious LIC Park,Queens,Recreational Field/Courts,0.318,40.74193,-73.951343,4,70
+Q360V,Park,Queens,Strip,0.002,40.73454,-73.881355,1,33
+Q360W,Park,Queens,Strip,0.001,40.721423,-73.858698,1,12
+Q360X,Park,Queens,Strip,0.002,40.733511,-73.881382,1,26
+Q360Y1,Park,Queens,Strip,0.004,40.728842,-73.895256,0,31
+Q360Y2,Park,Queens,Strip,0.002,40.725265,-73.888794,0,21
+Q361,Moore Homestead Playground,Queens,Neighborhood Park,1.978,40.742143,-73.8824,3,71
+Q362,Playground Ninety,Queens,Jointly Operated Playground,1.25,40.757314,-73.878579,0,62
+Q363,Northern Playground,Queens,Jointly Operated Playground,1.719,40.756061,-73.87457,0,52
+Q364,Marie Curie Playground,Queens,Jointly Operated Playground,2.552,40.75694,-73.771787,0,42
+Q366,Louis C. Moser Playground,Queens,Playground,1.502,40.763111,-73.892241,0,2
+Q367,Hammel Playground,Queens,Playground,1.03,40.5882,-73.809368,1,17
+Q369,Louis Pasteur Park,Queens,Jointly Operated Playground,3.673,40.762038,-73.735353,0,7
+Q370,Freedom Square Playground,Queens,Playground,0.327,40.723247,-73.820314,0,13
+Q371,Rockaway Community Park,Queens,Community Park,255.4,40.603053,-73.780758,0,0
+Q373,Helen Marshall Playground,Queens,Jointly Operated Playground,3.827,40.765579,-73.870806,0,11
+Q375,Willets Point Playground,Queens,Jointly Operated Playground,1.145,40.783779,-73.796388,0,4
+Q376,Cedar Grove Playground,Queens,Jointly Operated Playground,0.619,40.736154,-73.824457,0,6
+Q377,Playground Sixty Two LXII,Queens,Jointly Operated Playground,1.48,40.736159,-73.852964,0,17
+Q378,Ampere Playground,Queens,Jointly Operated Playground,1.267,40.681851,-73.856954,2,18
+Q379,Briarwood Playground,Queens,Jointly Operated Playground,1.3,40.710331,-73.81102,2,4
+Q381,Francis Lewis Playground,Queens,Jointly Operated Playground,1.206,40.760444,-73.784045,0,21
+Q382,Cardozo Playground,Queens,Jointly Operated Playground,2.096,40.59324,-73.786571,1,1
+Q383,Middle Village Veterans Triangle,Queens,Triangle/Plaza,0.028,40.714264,-73.876903,0,17
+Q385,Ditmars Playground,Queens,Playground,0.918,40.771614,-73.907169,1,80
+Q386,Centreville Playground,Queens,Neighborhood Park,2.095,40.670347,-73.839023,2,11
+Q387A,Bayside Fields,Queens,Recreational Field/Courts,2.69,40.77297,-73.785696,0,2
+Q387B,Clearview Park,Queens,Nature Area,6.05,40.777696,-73.785524,0,1
+Q387C,Park,Queens,Strip,0.02,40.755263,-73.776889,0,15
+Q387D,Clearview's Tail,Queens,Strip,0.012,40.725374,-73.75679,0,1
+Q387E,Baybridge Green,Queens,Strip,0.316,40.78509,-73.786274,0,4
+Q388,Linnaeus Park,Queens,Recreational Field/Courts,2.066,40.753821,-73.750771,0,0
+Q389,Bayside Playground,Queens,Jointly Operated Playground,1.21,40.584855,-73.825134,2,8
+Q390,Clintonville Playground,Queens,Jointly Operated Playground,1.553,40.783219,-73.807505,0,4
+Q391,Joseph Austin Playground,Queens,Jointly Operated Playground,3.814,40.715863,-73.800709,0,6
+Q392,Idlewild Park,Queens,Nature Area,180.85,40.650428,-73.752289,0,0
+Q393A,LaGuardia Landing Lights,Queens,Recreational Field/Courts,1.473,40.762158,-73.889949,0,14
+Q393B,Laguardia Landing Lights,Queens,Undeveloped,0.142,40.762624,-73.889339,0,10
+Q393D,LaGuardia Landing Lights,Queens,Recreational Field/Courts,1.607,40.764015,-73.888345,0,6
+Q393E,LaGuardia Landing Lights,Queens,Undeveloped,0.464,40.764456,-73.887568,0,12
+Q393F,LaGuardia Landing Lights,Queens,Recreational Field/Courts,0.249,40.765447,-73.887557,0,12
+Q393G,Laguardia Landing Lights,Queens,Recreational Field/Courts,0.348,40.766045,-73.887872,0,7
+Q393H,LaGuardia Landing Lights,Queens,Recreational Field/Courts,1.993,40.765857,-73.886825,0,12
+Q394,Conch Playground,Queens,Jointly Operated Playground,1.889,40.595991,-73.780662,2,3
+Q395,Steinway Playground,Queens,Jointly Operated Playground,0.809,40.77653,-73.903488,1,40
+Q396,Montbellier Park,Queens,Community Park,4.427,40.674716,-73.75657,0,2
+Q397,Auburndale Playground,Queens,Jointly Operated Playground,0.686,40.765861,-73.794338,0,20
+Q398,Rosemary's Playground,Queens,Jointly Operated Playground,1.967,40.704723,-73.903938,3,88
+Q399,Bay Terrace Playground,Queens,Jointly Operated Playground,0.91,40.782348,-73.777539,0,21
+Q400,Oakland Gardens,Queens,Jointly Operated Playground,1.166,40.753623,-73.759685,0,5
+Q401,Lost Battalion Hall Recreation Center,Queens,Community Park,2.412,40.732215,-73.865094,2,70
+Q402,Latimer Playground,Queens,Jointly Operated Playground,1.076,40.69652,-73.786246,0,9
+Q403,Beach Channel Playground,Queens,Jointly Operated Playground,1.051,40.588904,-73.805824,2,4
+Q404,East Springfield Playground,Queens,Jointly Operated Playground,1.146,40.698427,-73.740005,0,11
+Q405,Hollis Playground,Queens,Jointly Operated Playground,0.98,40.706503,-73.753134,0,14
+Q406,Springfield Park North,Queens,Jointly Operated Playground,1.045,40.664107,-73.759763,0,7
+Q407,Lanett Playground,Queens,Jointly Operated Playground,0.974,40.599474,-73.743986,0,0
+Q408,Harold Schneiderman Playground,Queens,Jointly Operated Playground,0.878,40.66499,-73.850404,0,5
+Q409,Park,Queens,Strip,0.001,40.708615,-73.860749,0,17
+Q410,Hinton Park,Queens,Neighborhood Park,3.735,40.75601,-73.854941,2,15
+Q411,Douglaston Park Golf Course,Queens,Managed Sites,104.6,40.752329,-73.732627,0,2
+Q412,Gwen Ifill Park,Queens,Nature Area,16.439,40.678425,-73.768175,0,14
+Q413,Rochdale Park,Queens,Jointly Operated Playground,8.833,40.67467,-73.774423,0,7
+Q414,Rocket Playground,Queens,Jointly Operated Playground,1.052,40.670669,-73.846281,0,13
+Q415,Louis Armstrong Playground,Queens,Jointly Operated Playground,1.085,40.755021,-73.855381,1,20
+Q416,Park,Queens,Undeveloped,0.704,40.581848,-73.850921,0,14
+Q417,Park,Queens,Strip,0.082,40.667719,-73.844439,0,11
+Q419,Hart Playground,Queens,Jointly Operated Playground,0.821,40.774038,-73.818976,0,2
+Q421,Walter Ward Playground,Queens,Jointly Operated Playground,0.935,40.657408,-73.843664,0,21
+Q422,Seaside Playground,Queens,Jointly Operated Playground,1.144,40.58085,-73.830817,2,13
+Q423,Reiff Playground,Queens,Neighborhood Park,1.529,40.718579,-73.901721,0,24
+Q424,Judge Angelo Graci Triangle,Queens,Triangle/Plaza,0.25,40.674486,-73.858701,2,10
+Q426,North Rochdale Playground,Queens,Jointly Operated Playground,1.071,40.679959,-73.77502,0,9
+Q427,South Rochdale Playground,Queens,Jointly Operated Playground,0.942,40.673845,-73.769033,0,7
+Q428,Horace Harding Playground,Queens,Jointly Operated Playground,1.304,40.73334,-73.860546,2,50
+Q429,Spirit Playground,Queens,Jointly Operated Playground,0.786,40.761215,-73.941478,1,21
+Q433A,Park,Queens,Strip,0.008,40.670034,-73.845385,0,12
+Q433B,Park,Queens,Strip,0.003,40.665936,-73.84038,2,15
+Q434,Long Island Mews,Queens,Neighborhood Park,0.323,40.736081,-73.890174,0,7
+Q435,Vernon Mall,Queens,Mall,0.135,40.74257,-73.954607,3,80
+Q436,Athens Square,Queens,Jointly Operated Playground,0.925,40.767819,-73.922295,3,112
+Q437,Murray Hill Playground,Queens,Jointly Operated Playground,1.206,40.761656,-73.811811,0,98
+Q439,Private William Gray Playground,Queens,Playground,0.069,40.757976,-73.871019,0,43
+Q440,Hilton Holiday Gardens,Queens,Recreational Field/Courts,1.2,40.668658,-73.79547,0,5
+Q441,Fisher Pool,Queens,Buildings/Institutions,0.817,40.758697,-73.869417,0,39
+Q443,Almeda Playground,Queens,Jointly Operated Playground,1.43,40.593537,-73.794673,2,12
+Q444,Sean's Place,Queens,Neighborhood Park,0.582,40.760751,-73.91829,4,177
+Q445,Frank Golden Park,Queens,Neighborhood Park,11.422,40.784837,-73.833737,0,17
+Q446,Sorrentino Recreation Center,Queens,Buildings/Institutions,0.231,40.602443,-73.751381,1,35
+Q447,Brinkerhoff Mall,Queens,Triangle/Plaza,0.396,40.695758,-73.782186,0,6
+Q448,Roy Wilkins Recreation Center,Queens,Community Park,56.831,40.687701,-73.771947,0,5
+Q450,Corona Golf Playground,Queens,Neighborhood Park,1.722,40.747587,-73.85462,2,55
+Q451,Underbridge Dog Run,Queens,Neighborhood Park,0.457,40.733872,-73.845238,0,18
+Q452,Udalls Park Preserve,Queens,Nature Area,44.44,40.774757,-73.744594,0,1
+Q453,Queens Farm Park,Queens,Managed Sites,47.08,40.747781,-73.722494,0,0
+Q454,Hook Creek Park,Queens,Nature Area,111.163,40.648778,-73.742196,0,0
+Q455,Rockaway Garage,Queens,Operations,1.285,40.591874,-73.802847,1,8
+Q457,College Point Park,Queens,Recreational Field/Courts,0.659,40.785625,-73.846488,0,36
+Q458,Fort Totten Park,Queens,Neighborhood Park,60.394,40.793107,-73.777892,0,0
+Q459,Dubos Point Wildlife Sanctuary,Queens,Nature Area,53.298,40.600782,-73.791001,0,0
+Q460,Broad Channel Park,Queens,Neighborhood Park,1.55,40.601006,-73.819743,0,4
+Q461,Powell's Cove Park,Queens,Nature Area,59.629,40.790253,-73.835178,0,12
+Q462,Manuel De Dios Unanue Triangle,Queens,Triangle/Plaza,0.04,40.747359,-73.882378,4,173
+Q463,Cornell Burial Ground,Queens,Cemetery,0.459,40.600066,-73.749589,1,23
+Q464,Brant Point Wildlife Sanctuary,Queens,Nature Area,19.693,40.598452,-73.803191,0,0
+Q465,Socrates Sculpture Park,Queens,Neighborhood Park,6.28,40.768808,-73.936583,0,9
+Q467,Broad Channel American Park,Queens,Recreational Field/Courts,18.768,40.596399,-73.822819,0,4
+Q468,Louis Armstrong Community Center,Queens,Buildings/Institutions,0.452,40.757267,-73.861368,1,21
+Q469,Seagirt Ave Wetlands,Queens,Nature Area,5.323,40.596863,-73.740141,0,0
+Q470,A.R.R.O.W. Field House,Queens,Buildings/Institutions,0.29,40.755881,-73.926382,5,97
+Q471,Hunter's Point South Park,Queens,Neighborhood Park,22.809,40.741025,-73.961499,1,12
+Q472,Vernam Barbadoes Peninsula,Queens,Nature Area,23.958,40.594108,-73.80607,0,0
+Q473,Sparrow's Nest Community Garden,Queens,Garden,0.205,40.740322,-73.859063,0,29
+Q474,Simeone Park,Queens,Neighborhood Park,1.78,40.740981,-73.859927,0,23
+Q474A,Corona Taxpayers Association,Queens,Garden,0.18,40.741638,-73.860041,0,29
+Q475,Project Eden,Queens,Garden,0.108,40.716213,-73.857663,0,7
+Q476,College Point Fields,Queens,Recreational Field/Courts,26.83,40.776527,-73.837124,0,1
+Q477,Two Coves Community Garden,Queens,Garden,0.778,40.772273,-73.931998,0,26
+Q478,Broad Channel Wetlands,Queens,Nature Area,37.95,40.610413,-73.822113,1,0
+Q479,Thursby Basin Park,Queens,Undeveloped,1.657,40.595567,-73.791806,2,3
+Q480,Remsen Family Cemetery,Queens,Cemetery,0.247,40.712253,-73.858343,0,18
+Q481,Southside Burial Ground,Queens,Cemetery,0.226,40.670661,-73.844219,1,14
+Q482,Prospect Cemetery,Queens,Cemetery,3.504,40.701404,-73.799543,3,41
+Q483,Corona Health Sanctuary,Queens,Playground,0.101,40.743744,-73.858279,1,44
+Q484,Edgemere Urban Renewal Park,Queens,Garden,0.961,40.595157,-73.776873,2,3
+Q486,B.C.C.A. Mini-park and Garden,Queens,Garden,0.092,40.683371,-73.792115,0,18
+Q487,Block Association #81,Queens,Garden,0.115,40.690663,-73.803739,0,7
+Q488,George Eagle Carr Community Garden,Queens,Garden,0.121,40.703695,-73.807031,4,64
+Q489,George Washington Carver Botanical Garden,Queens,Garden,0.057,40.692559,-73.794723,0,7
+Q490,Locust Manor Civic Association,Queens,Garden,0.083,40.683519,-73.773892,0,6
+Q492,Elmhurst Park,Queens,Community Park,6.219,40.729895,-73.885126,0,5
+Q493,Discovery Garden,Queens,Garden,0.294,40.694756,-73.790925,0,6
+Q494,Flight 587 Memorial Park,Queens,Triangle/Plaza,0.159,40.577986,-73.836223,1,25
+Q495,97th Street Block Association,Queens,Garden,0.057,40.755951,-73.871077,1,64
+Q496,Park at Beach 108 Street,Queens,Triangle/Plaza,13.826,40.58376,-73.834493,2,24
+Q497,Lewis H Latimer House,Queens,Historic House Park,0.319,40.766031,-73.829446,1,82
+Q498,Sunset Cove Park,Queens,Nature Area,9.375,40.598531,-73.822996,0,4
+Q499,Bay Breeze Park,Queens,Waterfront Facility,4.796,40.590666,-73.814502,2,26
+Q501,Sergeant Collins Triangle,Queens,Triangle/Plaza,0.118,40.7517,-73.902742,3,23
+Q502,Rory Staunton Field,Queens,Recreational Field/Courts,0.574,40.753992,-73.888376,0,55
+Q503,Garden,Queens,Garden,0.069,40.596894,-73.768357,3,1
+Q504,Park,Queens,Triangle/Plaza,0.026,40.76532,-73.888541,0,7
+Q505,Culinary Kids Garden,Queens,Garden,1.492,40.595592,-73.763601,2,1
+Q506,Gateway Park,Queens,Neighborhood Park,0.901,40.697008,-73.812277,2,4
+Q507,Windmill Community Garden,Queens,Garden,0.057,40.752931,-73.934899,6,36
+Q508,Park,Queens,Nature Area,1.226,40.600824,-73.822243,0,4
+Q509,Nameoke Park,Queens,Neighborhood Park,0.318,40.607271,-73.750855,1,20
+Q511,Edgemere Coalition,Queens,Garden,0.321,40.598197,-73.774737,2,2
+Q512,Garden,Queens,Garden,0.1,40.691594,-73.761931,0,18
+Q513,Garden,Queens,Undeveloped,0.07,40.67607,-73.798415,0,16
+Q514,Woodside Houses Park,Queens,Neighborhood Park,0.145,40.755522,-73.911146,2,44
+Q515,Legacy Park,Queens,Playground,0.292,40.730537,-73.812097,0,14
+Q516,Lt. Michael R. Davidson Playground,Queens,Undeveloped,0.229,40.74864,-73.913479,3,38
+Q517,Brinckerhoff Cemetery,Queens,Cemetery,0.209,40.73202,-73.788236,0,1
+Q518,Bay Beach 84 Garden,Queens,Garden,0.181,40.591094,-73.809852,1,10
+Q519,Laurelton Community Garden of Resilience,Queens,Garden,0.054,40.663806,-73.766005,0,7
+Q520,Arverne East Nature Preserve,Queens,Nature Area,32.86,40.591478,-73.781118,2,1
+Q522,Park,Queens,Undeveloped,0.957,40.656838,-73.83102,1,4
+Q523,Beach 43rd Street Waterfront Park,Queens,Neighborhood Park,0.239,40.60153,-73.775198,0,0
+Q525,Queensway,Queens,Undeveloped,0.032,40.708737,-73.857247,0,20
+Q527,LIC Pier,Queens,Waterfront Facility,0.131,40.749685,-73.955908,0,29
+R002,Pleasant Plains Plaza,Staten Island,Triangle/Plaza,0.054,40.523954,-74.216103,1,10
+R003,Barrett Park,Staten Island,Buildings/Institutions,8.108,40.625136,-74.11557,0,10
+R004,Barrett Triangle,Staten Island,Triangle/Plaza,0.159,40.641461,-74.075238,2,55
+R005,Clove Lakes Park,Staten Island,Community Park,193.423,40.619462,-74.113744,0,0
+R006,Conference House Park,Staten Island,Nature Area,286.572,40.499753,-74.242119,0,1
+R008,Faber Pool and Park,Staten Island,Community Park,4.339,40.641002,-74.13572,0,12
+R009,Amundsen Circle,Staten Island,Triangle/Plaza,0.916,40.564654,-74.131051,1,10
+R010,Staats Circle,Staten Island,Triangle/Plaza,0.28,40.59928,-74.072314,0,6
+R011,Hero Park,Staten Island,Neighborhood Park,3.024,40.630275,-74.088078,0,3
+R012,John E. White Park,Staten Island,Neighborhood Park,0.918,40.60759,-74.063155,0,4
+R013,LaTourette Park & Golf Course,Staten Island,Flagship Park,760.79,40.577603,-74.14953,0,1
+R015,Walker Park,Staten Island,Recreational Field/Courts,5.278,40.643321,-74.109458,0,3
+R016,Great Kills Park,Staten Island,Nature Area,334.502,40.55552,-74.108556,0,0
+R017,Freshkills Park,Staten Island,Community Park,953.065,40.583439,-74.178181,0,0
+R017A,Plant Ecology Center and Nursery,Staten Island,Buildings/Institutions,12.247,40.596075,-74.181554,0,3
+R019,Veterans Park,Staten Island,Neighborhood Park,1.324,40.637198,-74.131771,0,27
+R020,Egbert Triangle,Staten Island,Triangle/Plaza,0.207,40.625125,-74.144493,0,30
+R021,Forest Mall,Staten Island,Triangle/Plaza,0.45,40.630872,-74.091119,0,1
+R022,Silver Lake Park,Staten Island,Community Park,205.977,40.625947,-74.097441,0,1
+R024,Tompkinsville Park,Staten Island,Neighborhood Park,0.424,40.63754,-74.076578,2,39
+R025,Mahoney Playground,Staten Island,Neighborhood Park,2.21,40.643336,-74.085846,0,2
+R026,Gerard P. Dugan Playground,Staten Island,Community Park,3.333,40.561428,-74.110841,0,0
+R027,Long Pond Park,Staten Island,Nature Area,91.086,40.513767,-74.228192,1,0
+R027A,Aesop Park,Staten Island,Jointly Operated Playground,0.912,40.509552,-74.229886,0,1
+R028,Tappen Park,Staten Island,Historic House Park,1.777,40.62682,-74.076893,2,28
+R029,Westerleigh Park,Staten Island,Neighborhood Park,2.889,40.619825,-74.134458,0,0
+R030,Willowbrook Park,Staten Island,Community Park,214.947,40.600694,-74.156961,0,0
+R031,Wolfe's Pond Park,Staten Island,Community Park,302.693,40.520338,-74.190975,0,0
+R032,Maple Woods,Staten Island,Nature Area,0.765,40.611133,-74.088169,0,3
+R033,Levy Playground,Staten Island,Playground,0.49,40.633939,-74.128984,0,12
+R034,Austin J. McDonald Playground,Staten Island,Recreational Field/Courts,1.352,40.629609,-74.115257,0,20
+R035,De Matti Park,Staten Island,Neighborhood Park,2.335,40.614526,-74.074172,1,5
+R036,Bobbie Lewis Jr. Playground,Staten Island,Neighborhood Park,0.271,40.636569,-74.16048,0,1
+R037,Liotti Ikefugi Playground,Staten Island,Neighborhood Park,0.408,40.638744,-74.083891,1,19
+R038,Midland Playground,Staten Island,Jointly Operated Playground,1.681,40.574908,-74.098822,0,14
+R038A,Midland Field,Staten Island,Jointly Operated Playground,7.463,40.576158,-74.09859,0,14
+R042,Kaltenmeier Playground,Staten Island,Neighborhood Park,1.02,40.614826,-74.068793,1,25
+R043,Lyons Pool,Staten Island,Buildings/Institutions,3.195,40.63705,-74.074264,2,36
+R045,Schmul Park,Staten Island,Neighborhood Park,7.395,40.588946,-74.186336,0,4
+R046,Franklin D. Roosevelt Boardwalk and Beach,Staten Island,Waterfront Facility,644.9,40.578899,-74.074099,0,0
+R047,Willowbrook Parkway,Staten Island,Parkway,198.481,40.583623,-74.135174,0,0
+R048,Jones Woods Park,Staten Island,Nature Area,16.93,40.637174,-74.090764,0,4
+R052,Allison Pond Park,Staten Island,Nature Area,9.2,40.637099,-74.101306,0,2
+R053,Harris Brothers Park,Staten Island,Neighborhood Park,2.288,40.533074,-74.202313,0,0
+R059,Von Briesen Park,Staten Island,Neighborhood Park,13.938,40.607751,-74.058623,0,4
+R060,Dodgers Triangle,Staten Island,Triangle/Plaza,0.033,40.614921,-74.119754,0,20
+R061,Rev. Dr. Maggie Howard Playground,Staten Island,Jointly Operated Playground,4.096,40.623247,-74.07965,2,14
+R062,Arrochar Playground,Staten Island,Jointly Operated Playground,0.892,40.597751,-74.070948,0,8
+R063,Old Town Playground,Staten Island,Playground,2.586,40.595151,-74.081184,1,20
+R064,Christopher J. Igneri Playground,Staten Island,Neighborhood Park,1.145,40.60869,-74.119578,0,13
+R065,Richmond Parkway,Staten Island,Parkway,350.983,40.57063,-74.15023,0,1
+R066,North Shore Esplanade,Staten Island,Triangle/Plaza,1.521,40.647537,-74.081295,1,7
+R067,Gen. Douglas MacArthur Park,Staten Island,Community Park,5.165,40.586585,-74.100236,2,16
+R068,The Big Park,Staten Island,Neighborhood Park,3.014,40.630808,-74.16451,0,19
+R069,Terrace Playground,Staten Island,Jointly Operated Playground,1.922,40.613674,-74.098596,0,6
+R070,Clove's Tail,Staten Island,Recreational Field/Courts,2.056,40.613127,-74.113811,0,0
+R071,Great Kills Veterans Playground,Staten Island,Jointly Operated Playground,1.065,40.547027,-74.15179,1,12
+R072,Clawson Playground,Staten Island,Jointly Operated Playground,3.593,40.56061,-74.123842,1,0
+R073,Naples Playground,Staten Island,Jointly Operated Playground,3.216,40.602504,-74.090069,2,2
+R075A,Father Macris Park,Staten Island,Recreational Field/Courts,13.469,40.616624,-74.161633,0,13
+R075B,Westwood Park,Staten Island,Nature Area,6.563,40.60641,-74.141858,0,0
+R075C,Ingram Woods,Staten Island,Nature Area,3.77,40.609177,-74.136611,0,4
+R075D,Sports Park,Staten Island,Managed Sites,4.647,40.609503,-74.119754,0,22
+R075E,Park,Staten Island,Strip,0.113,40.611696,-74.112859,0,0
+R075F,Park,Staten Island,Strip,0.071,40.610827,-74.114937,0,1
+R075G,Bradys Pond Park,Staten Island,Nature Area,6.402,40.604975,-74.079015,1,3
+R076,Markham Playground,Staten Island,Jointly Operated Playground,2.836,40.62348,-74.145893,0,30
+R077,St. George Park,Staten Island,Triangle/Plaza,0.089,40.644576,-74.077919,1,35
+R078,Northerleigh Park,Staten Island,Neighborhood Park,3.861,40.622823,-74.133919,0,39
+R079,Lemon Creek Park,Staten Island,Waterfront Facility,104.545,40.512991,-74.201797,0,1
+R080,Annadale Green,Staten Island,Triangle/Plaza,0.3,40.541389,-74.177563,1,12
+R083,North Shore Esplanade,Staten Island,Undeveloped,0.731,40.64711,-74.088885,0,2
+R085,E.M.T. Christopher J. Prescott Playground,Staten Island,Jointly Operated Playground,1.124,40.522602,-74.186089,0,0
+R086,Davis Playground,Staten Island,Jointly Operated Playground,0.949,40.642303,-74.08564,0,4
+R087,Dongan Playground,Staten Island,Jointly Operated Playground,1.05,40.582639,-74.089412,0,12
+R088,High Rock Park,Staten Island,Nature Area,94.1,40.582922,-74.124155,0,0
+R089,Greencroft Playground,Staten Island,Jointly Operated Playground,3.23,40.551779,-74.136434,1,0
+R090,Lieutenant John H. Martinson Playground,Staten Island,Jointly Operated Playground,1.375,40.536863,-74.162645,0,0
+R094,Park,Staten Island,Triangle/Plaza,1.178,40.533801,-74.200159,1,0
+R095,Park,Staten Island,Nature Area,0.735,40.537153,-74.191011,1,3
+R096,Park,Staten Island,Triangle/Plaza,0.184,40.538465,-74.188802,1,0
+R097,Ida Court,Staten Island,Playground,1.6,40.538391,-74.187126,2,0
+R098,Park,Staten Island,Parkway,5.848,40.536181,-74.189352,1,11
+R100,Drumgoole Tot Lot,Staten Island,Playground,0.636,40.54941,-74.179907,0,0
+R101,Wegener Park,Staten Island,Nature Area,3.464,40.552556,-74.176147,0,0
+R102,Park,Staten Island,Strip,0.006,40.544007,-74.183722,1,0
+R103,Park,Staten Island,Strip,0.006,40.54195,-74.179875,1,12
+R104,South Shore Country Club,Staten Island,Managed Sites,173.994,40.550771,-74.205415,0,2
+R105,Prall Playground,Staten Island,Jointly Operated Playground,1.307,40.628608,-74.118146,0,12
+R106,Bloomingdale Park,Staten Island,Community Park,138.1,40.532693,-74.214282,0,0
+R107,New Dorp Park,Staten Island,Nature Area,0.785,40.569777,-74.118394,1,16
+R109,CPL. Thompson Park,Staten Island,Community Park,10.5,40.638064,-74.118851,0,5
+R111,Lt. Lia Playground,Staten Island,Playground,1.37,40.643564,-74.079834,1,31
+R112,Meredith Woods,Staten Island,Nature Area,37.064,40.597659,-74.18872,0,1
+R114,Jennifer's Playground,Staten Island,Neighborhood Park,1.6,40.620052,-74.163127,0,0
+R115,Deere Park,Staten Island,Nature Area,39.131,40.606064,-74.109284,0,0
+R116,Snug Harbor Cultural Center,Staten Island,Historic House Park,83.3,40.642694,-74.103242,0,4
+R117,Alice Austen Park,Staten Island,Historic House Park,15.524,40.615834,-74.062569,0,13
+R118,Reed's Basket Willow Swamp Park,Staten Island,Nature Area,52.683,40.601383,-74.104274,0,0
+R119,Blue Heron Park,Staten Island,Nature Area,217.543,40.532231,-74.174381,0,0
+R120,Arden Woods,Staten Island,Nature Area,146.126,40.557935,-74.190497,0,0
+R121,Siedenburg Park,Staten Island,Nature Area,22.882,40.556142,-74.14427,1,4
+R122,Pralls Island,Staten Island,Nature Area,107.514,40.608798,-74.200817,0,0
+R123,Cottages Hill New Brighton Park,Staten Island,Neighborhood Park,2.057,40.639389,-74.089504,0,4
+R124,Eibs Pond Park,Staten Island,Nature Area,16.505,40.61115,-74.081115,0,0
+R125,Lopez Playground,Staten Island,Neighborhood Park,1.115,40.611495,-74.085069,0,3
+R126,Gaeta Park,Staten Island,Triangle/Plaza,1.43,40.610069,-74.149446,0,5
+R127,Joseph Manna Park,Staten Island,Triangle/Plaza,0.85,40.625818,-74.17694,0,0
+R128,Shooters Island,Staten Island,Nature Area,34.689,40.6427,-74.15844,0,0
+R129,Blood Root Valley,Staten Island,Nature Area,161.242,40.59141,-74.133932,0,0
+R130,Saw Mill Creek Marsh,Staten Island,Nature Area,181.923,40.609336,-74.191479,0,0
+R131,Huguenot Ponds Park,Staten Island,Nature Area,1.53,40.530373,-74.189577,1,11
+R132,Bunker Ponds Park,Staten Island,Nature Area,36.691,40.523589,-74.182756,0,0
+R133,Arbutus Woods Park,Staten Island,Nature Area,2.65,40.528657,-74.185263,1,0
+R134,Park,Staten Island,Undeveloped,0.96,40.638333,-74.121945,0,4
+R135,Crescent Beach Park,Staten Island,Nature Area,111.53,40.532729,-74.146989,0,0
+R136,Hybrid Oak Woods Park,Staten Island,Nature Area,9.763,40.503242,-74.234152,0,0
+R137,Bayview Terrace Park,Staten Island,Nature Area,16.944,40.525697,-74.163671,0,2
+R138,Kingdom Pond Park,Staten Island,Nature Area,4.22,40.525437,-74.184945,0,0
+R139,Tottenville Shore Park,Staten Island,Nature Area,9.181,40.510919,-74.253559,1,4
+R140,King Fisher Park,Staten Island,Nature Area,23.01,40.562375,-74.150931,0,2
+R141,Graniteville Swamp Park,Staten Island,Nature Area,9.187,40.624951,-74.174236,0,1
+R142,Mariners Marsh Park,Staten Island,Undeveloped,107.576,40.637161,-74.174952,0,0
+R143,Staten Island Industrial Park,Staten Island,Nature Area,210.928,40.612585,-74.174011,0,4
+R144,Sobel Court Park,Staten Island,Playground,1.137,40.614967,-74.083779,0,4
+R145,Seaside Wildlife Nature Park,Staten Island,Neighborhood Park,20.907,40.540134,-74.141772,0,12
+R146,Joe Holzka Community Garden,Staten Island,Garden,0.429,40.634531,-74.12158,0,10
+R147,South Beach Wetlands,Staten Island,Nature Area,5.188,40.587192,-74.072597,0,0
+R148,Last Chance Pond Park,Staten Island,Nature Area,3.903,40.585363,-74.098619,2,29
+R149,Ocean Breeze Park,Staten Island,Nature Area,136.568,40.586156,-74.078593,0,0
+R150,Graniteville Quarry Park,Staten Island,Nature Area,4.465,40.624885,-74.153955,0,15
+R151,Isle Of Meadows,Staten Island,Nature Area,87.516,40.576267,-74.203382,0,0
+R152,Carlton Park,Staten Island,Nature Area,1.25,40.55191,-74.184462,0,0
+R153,Fairview Park,Staten Island,Community Park,42.6,40.531122,-74.230678,0,11
+R154,Richmond Terrace Cemetery,Staten Island,Cemetery,0.124,40.63934,-74.121012,0,2
+R155,South Clove Road Cemetery,Staten Island,Cemetery,0.3,40.608878,-74.091595,0,3
+R156,Sylvan Grove Cemetery,Staten Island,Triangle/Plaza,2.476,40.591374,-74.192149,0,7
+R157,Sleight Family Graveyard,Staten Island,Cemetery,0.231,40.556382,-74.212597,0,4
+R158,Fort Hill Park,Staten Island,Nature Area,0.845,40.641098,-74.081732,2,33
+R159,Old Place Creek Park,Staten Island,Nature Area,44.733,40.630657,-74.192037,0,0
+R160,Heritage Park,Staten Island,Neighborhood Park,9.934,40.641148,-74.122591,0,1
+R161,Laredo Avenue Parcel,Staten Island,Nature Area,2.223,40.548454,-74.173933,0,0
+R162,Olmsted-Beil House Park,Staten Island,Historic House Park,2.76,40.531878,-74.15775,0,2
+R163,Meredith Woods,Staten Island,Nature Area,15.368,40.597465,-74.19512,0,3
+R164,Targee Street Triangle,Staten Island,Triangle/Plaza,0.206,40.608661,-74.087839,1,3
+R165,Blueberry Park,Staten Island,Neighborhood Park,0.724,40.528577,-74.160208,0,2
+R166,Manor Park,Staten Island,Nature Area,1.78,40.588699,-74.126986,0,0
+R167,Richmond Terrace Park,Staten Island,Nature Area,11.193,40.63811,-74.153742,0,1
+R168,Park,Staten Island,Triangle/Plaza,0.049,40.548196,-74.220343,0,3
+R169,Goodhue Park,Staten Island,Neighborhood Park,26.532,40.636188,-74.096786,0,1
+R170,Stapleton Esplanade,Staten Island,Waterfront Facility,4.605,40.627846,-74.073072,2,23
+R171,Arlington Marsh Park,Staten Island,Undeveloped,70.6,40.643229,-74.174998,0,0
+R172,Brookfield Park,Staten Island,Neighborhood Park,258.72,40.565421,-74.161107,0,1
+R173,Snug Harbor Cemetery,Staten Island,Nature Area,6.489,40.637676,-74.100359,0,1
+X001,Aqueduct Walk,Bronx,Community Park,4.926,40.865133,-73.902172,5,61
+X001A,Aqueduct Walk,Bronx,Community Park,8.607,40.856692,-73.909205,4,39
+X001B,Barnhill Square,Bronx,Triangle/Plaza,0.009,40.86827,-73.89997,4,36
+X002,Bronx Park,Bronx,Flagship Park,718.373,40.856622,-73.875829,1,1
+X003,Pelham Parkway,Bronx,Parkway,108.91,40.857533,-73.852817,2,18
+X004,Bronx River Parkway,Bronx,Parkway,206.717,40.869426,-73.868283,2,29
+X005,Bryan Park,Bronx,Triangle/Plaza,0.15,40.862302,-73.894476,4,90
+X006,Bergen Triangle,Bronx,Triangle/Plaza,0.21,40.854686,-73.901224,5,57
+X007,Castle Hill Park,Bronx,Neighborhood Park,8.834,40.811899,-73.847495,0,0
+X008,Claremont Park,Bronx,Community Park,38.536,40.840458,-73.907436,3,16
+X009,Monsignor Raul Del Valle Square,Bronx,Triangle/Plaza,0.42,40.820766,-73.890802,5,48
+X010,Crotona Park,Bronx,Flagship Park,127.5,40.838586,-73.894896,1,2
+X010A,Walter Gladwin Park,Bronx,Neighborhood Park,15.0,40.845272,-73.895245,0,30
+X011,Crotona Parkway Malls,Bronx,Mall,8.75,40.844053,-73.884776,2,31
+X012,Church Triangle,Bronx,Triangle/Plaza,0.09,40.829853,-73.850224,2,41
+X013,Devoe Park,Bronx,Neighborhood Park,5.44,40.863301,-73.906227,3,40
+X014,Horseshoe Playground,Bronx,Playground,0.432,40.824034,-73.897534,4,35
+X015,Joseph Rodman Drake Park & Enslaved African Burial Ground,Bronx,Neighborhood Park,2.49,40.810269,-73.882542,0,6
+X016,Owen F. Dolen Park,Bronx,Neighborhood Park,1.4,40.84056,-73.842885,3,41
+X017,Richman (Echo) Park,Bronx,Neighborhood Park,4.385,40.849294,-73.90158,3,40
+X018,Echo Triangle,Bronx,Triangle/Plaza,0.16,40.849956,-73.90623,4,56
+X019,Ewen Park,Bronx,Neighborhood Park,7.84,40.882197,-73.91003,1,30
+X020,Fort Independence Playground,Bronx,Playground,3.02,40.881895,-73.894915,1,5
+X021,Drew Playground,Bronx,Playground,0.94,40.833148,-73.903336,0,23
+X022,Benjamin Gladstone Square,Bronx,Triangle/Plaza,0.2,40.82528,-73.890841,5,41
+X023,Graham Triangle,Bronx,Triangle/Plaza,0.126,40.810763,-73.927643,3,49
+X025,Hugh J. Grant Circle,Bronx,Triangle/Plaza,1.11,40.833126,-73.860944,2,55
+X026,Hines Park,Bronx,Playground,0.383,40.828601,-73.905654,0,24
+X028,Joyce Kilmer Park,Bronx,Community Park,6.882,40.828528,-73.922664,3,99
+X029,Lyons Square Playground,Bronx,Playground,1.322,40.822772,-73.888065,4,42
+X030,Macombs Dam Park,Bronx,Community Park,44.174,40.828765,-73.92818,1,70
+X031,McKinley Square,Bronx,Triangle/Plaza,0.12,40.831148,-73.90076,1,18
+X032,Railroad Park,Bronx,Neighborhood Park,0.732,40.825128,-73.915373,0,30
+X033,Mosholu Parkway,Bronx,Parkway,80.936,40.876295,-73.883141,4,34
+X034,Rev. T. Wendell Foster Park and Recreation Center,Bronx,Community Park,15.049,40.832775,-73.924208,3,34
+X035,Muller Triangle,Bronx,Triangle/Plaza,0.04,40.863035,-73.899087,6,85
+X036,Murphy Triangle,Bronx,Triangle/Plaza,0.1,40.850995,-73.893044,0,39
+X037,O'Brien Oval,Bronx,Triangle/Plaza,0.232,40.847886,-73.901323,2,38
+X038,Washington's Walk,Bronx,Neighborhood Park,4.637,40.873637,-73.899615,2,6
+X039,Pelham Bay Park,Bronx,Flagship Park,2771.747,40.868113,-73.80418,0,3
+X040,Poe Park,Bronx,Playground,2.331,40.8648,-73.894606,4,73
+X041,Pulaski Park,Bronx,Recreational Field/Courts,1.45,40.805245,-73.92457,2,36
+X042,Rose Hill Park,Bronx,Triangle/Plaza,0.745,40.862015,-73.89039,2,61
+X043,Ryan Triangle,Bronx,Triangle/Plaza,0.22,40.815186,-73.924017,4,52
+X044,St. James Park,Bronx,Neighborhood Park,11.39,40.865161,-73.897792,4,77
+X045,St. Mary's Park,Bronx,Community Park,35.311,40.81147,-73.912219,6,18
+X047,Franz Sigel Park,Bronx,Community Park,15.99,40.823316,-73.925602,2,50
+X049,Schneider Sampson Square,Bronx,Mall,0.09,40.836568,-73.825765,0,15
+X050,Throgs Neck Park,Bronx,Undeveloped,0.444,40.833985,-73.828042,0,28
+X051,University Woods,Bronx,Neighborhood Park,3.306,40.859203,-73.915008,1,11
+X052,Triangle,Bronx,Triangle/Plaza,0.054,40.824486,-73.910714,0,25
+X053,O'Neill Triangle,Bronx,Neighborhood Park,0.636,40.82361,-73.911266,0,26
+X055,Brust Park,Bronx,Neighborhood Park,1.79,40.889897,-73.903874,2,29
+X056,Park,Bronx,Triangle/Plaza,0.06,40.825173,-73.908037,0,23
+X057,Michel Triangle,Bronx,Triangle/Plaza,0.28,40.838928,-73.906084,1,16
+X058,Keltch Park,Bronx,Triangle/Plaza,0.287,40.840344,-73.91751,5,47
+X059,Sergeant Johnson Triangle,Bronx,Triangle/Plaza,0.74,40.857941,-73.881289,0,25
+X060,Sheridan Triangle,Bronx,Triangle/Plaza,0.06,40.904772,-73.896445,0,11
+X061,Flood Triangle,Bronx,Triangle/Plaza,0.072,40.858374,-73.890931,1,120
+X062,Beatty Plaza,Bronx,Triangle/Plaza,0.1,40.831501,-73.901699,0,20
+X063,Martin Luther King Triangle,Bronx,Triangle/Plaza,0.16,40.811179,-73.903417,3,27
+X064,Bryant Triangle,Bronx,Triangle/Plaza,0.17,40.826667,-73.888687,4,28
+X065,Woodrow Wilson Triangle,Bronx,Triangle/Plaza,0.1,40.813411,-73.858028,0,2
+X067,Martin Luther King Triangle,Bronx,Triangle/Plaza,0.117,40.838601,-73.923879,3,46
+X068,D'Auria-Murphy Triangle,Bronx,Triangle/Plaza,0.31,40.853293,-73.88921,0,108
+X069,Hutton Triangle,Bronx,Triangle/Plaza,0.1,40.852281,-73.890048,0,105
+X070,Heath Triangle,Bronx,Triangle/Plaza,0.11,40.868683,-73.907428,2,10
+X071,Whalen Grove,Bronx,Triangle/Plaza,0.13,40.851076,-73.885951,0,81
+X073,Young Park,Bronx,Triangle/Plaza,0.44,40.840055,-73.871257,2,14
+X077,Featherbed Triangle,Bronx,Triangle/Plaza,0.17,40.846442,-73.920913,3,16
+X078,Franklin Triangle,Bronx,Triangle/Plaza,0.12,40.826877,-73.906866,0,18
+X079,Major General John R Brown Triangle,Bronx,Triangle/Plaza,0.135,40.869348,-73.903614,3,20
+X080,Henry Hudson Park,Bronx,Neighborhood Park,8.972,40.881331,-73.919966,0,3
+X081,Mount Eden Malls,Bronx,Mall,1.682,40.84297,-73.910001,5,25
+X082,University Malls,Bronx,Mall,0.743,40.848673,-73.918184,3,27
+X084,D'Onofrio Square,Bronx,Triangle/Plaza,0.38,40.880157,-73.864985,2,24
+X085,Slattery Playground,Bronx,Playground,0.911,40.857307,-73.898483,4,62
+X086,Charlton-Thompson Garden,Bronx,Neighborhood Park,0.488,40.824655,-73.907056,1,21
+X087,Zimmerman Playground,Bronx,Playground,0.974,40.866154,-73.868726,2,32
+X088,Pugsley Creek Park,Bronx,Nature Area,68.017,40.813214,-73.852189,0,1
+X088A,Waterfront Garden,Bronx,Garden,0.27,40.80974,-73.850518,0,0
+X088B,Clason Point Park,Bronx,Community Park,14.872,40.80658,-73.848481,0,0
+X090,Spuyten Duyvil Shorefront Park,Bronx,Nature Area,6.6,40.87848,-73.920808,0,3
+X091,Park,Bronx,Triangle/Plaza,0.187,40.880434,-73.92248,0,1
+X093,Van Nest Park,Bronx,Playground,0.401,40.843454,-73.865976,2,36
+X094,Bridge Park,Bronx,Neighborhood Park,7.156,40.84631,-73.92706,1,9
+X095,Marcus Garvey Square,Bronx,Triangle/Plaza,1.395,40.877538,-73.866532,3,19
+X096,Rita Ley Triangle,Bronx,Triangle/Plaza,0.12,40.899234,-73.873334,0,10
+X101,Hutchinson River Parkway,Bronx,Parkway,229.14,40.848274,-73.833428,3,20
+X101A,Samuel H. Young Park,Bronx,Recreational Field/Courts,1.285,40.841665,-73.83879,3,33
+X102,Ciccarone Park,Bronx,Neighborhood Park,0.553,40.855949,-73.886673,0,125
+X103,People's Park,Bronx,Playground,1.394,40.809481,-73.916998,5,49
+X104,Williamsbridge Oval,Bronx,Neighborhood Park,19.749,40.877627,-73.877385,2,25
+X105,Jerome Slope,Bronx,Nature Area,0.764,40.832491,-73.925899,3,59
+X106,Evelina Antonetty Playground,Bronx,Playground,0.696,40.81754,-73.928318,3,47
+X107,Hawkins Park,Bronx,Triangle/Plaza,0.136,40.84664,-73.786589,0,13
+X108,Belmont Playground,Bronx,Playground,2.213,40.850255,-73.887634,0,54
+X110,Henry Hudson Parkway,Bronx,Parkway,54.1,40.897534,-73.90468,0,0
+X110A,Hackett Park,Bronx,Triangle/Plaza,1.0,40.901332,-73.905386,0,8
+X110C,Park,Bronx,Triangle/Plaza,0.5,40.882848,-73.9152,0,3
+X110D,Bell Tower Park,Bronx,Triangle/Plaza,0.5,40.889282,-73.90844,0,37
+X111,Cedar Playground,Bronx,Neighborhood Park,1.8,40.855088,-73.917326,0,12
+X112,Hilton White Playground,Bronx,Jointly Operated Playground,0.454,40.822871,-73.907369,2,23
+X113,Hunts Point Playground,Bronx,Jointly Operated Playground,0.717,40.814075,-73.88586,0,12
+X114,Goble Playground,Bronx,Playground,0.381,40.843786,-73.917079,5,43
+X115,Mott Playground,Bronx,Jointly Operated Playground,0.977,40.831281,-73.914736,2,37
+X116,Rev J Polite Playground,Bronx,Jointly Operated Playground,1.815,40.82709,-73.897045,3,19
+X118,Soundview Park,Bronx,Flagship Park,269.415,40.81157,-73.866216,0,1
+X118A,Harding Park Beautification Project,Bronx,Garden,1.16,40.807683,-73.858228,0,0
+X119,Alexander's Alley,Bronx,Neighborhood Park,0.11,40.811538,-73.923281,4,48
+X120,Highbridge Park,Bronx,Neighborhood Park,0.82,40.842078,-73.92679,1,14
+X121,Bufano Park,Bronx,Playground,1.904,40.838196,-73.831129,1,17
+X122,Colucci Playground,Bronx,Neighborhood Park,4.0,40.852768,-73.834564,2,7
+X123,Noble Playground,Bronx,Playground,3.21,40.837304,-73.872242,3,10
+X124,Watson Gleason Playground,Bronx,Neighborhood Park,3.301,40.828442,-73.868964,2,24
+X126,Ferry Point Park,Bronx,Flagship Park,398.09,40.812382,-73.833292,0,1
+X129,Devanney Triangle,Bronx,Triangle/Plaza,0.12,40.852555,-73.904562,5,57
+X130,Barry Plaza,Bronx,Triangle/Plaza,0.09,40.843083,-73.904772,1,17
+X131,Lozada Playground,Bronx,Jointly Operated Playground,1.05,40.807948,-73.92495,3,60
+X133,Derosa O'Boyle Triangle,Bronx,Triangle/Plaza,0.017,40.822488,-73.818931,0,29
+X134,Freeman Triangle,Bronx,Triangle/Plaza,0.016,40.829424,-73.888105,4,15
+X136,Harris Park,Bronx,Neighborhood Park,15.32,40.876281,-73.891881,3,21
+X137,Jerome Park,Bronx,Neighborhood Park,4.359,40.878654,-73.891972,3,5
+X138,Playground One Thirty Four CXXXIV,Bronx,Neighborhood Park,1.95,40.803187,-73.917548,2,28
+X139,Gouverneur Morris Triangle,Bronx,Triangle/Plaza,0.313,40.804859,-73.913103,3,25
+X141,Rienzi Playground,Bronx,Jointly Operated Playground,1.23,40.887617,-73.858565,3,27
+X142,Riverdale Park,Bronx,Nature Area,144.29,40.892625,-73.919388,0,0
+X145,La Finca del Sur Community Garden,Bronx,Garden,0.255,40.812574,-73.930004,3,16
+X147A,Starlight Park,Bronx,Neighborhood Park,17.256,40.832632,-73.882501,4,21
+X148A,Park,Bronx,Strip,0.294,40.844033,-73.920533,3,30
+X148A1,Park,Bronx,Strip,0.031,40.844785,-73.920642,2,28
+X148A2,Plimpton Playground,Bronx,Playground,1.0,40.843917,-73.922402,2,22
+X148A4,Park,Bronx,Parkway,0.167,40.845053,-73.921389,2,21
+X148B1,Park,Bronx,Strip,0.027,40.844538,-73.917566,5,35
+X148B2,Park,Bronx,Triangle/Plaza,0.041,40.844959,-73.917381,5,34
+X148C,Park,Bronx,Strip,0.029,40.845367,-73.915728,5,40
+X148C1,Featherbenches,Bronx,Triangle/Plaza,0.213,40.845545,-73.91473,5,42
+X148C3,Inwood Park,Bronx,Triangle/Plaza,0.36,40.844756,-73.915276,5,37
+X148C4,Townsend Walk,Bronx,Strip,0.037,40.846038,-73.913117,5,38
+X148C5,Jennie Jerome Playground,Bronx,Playground,0.287,40.845553,-73.913452,5,33
+X148C6,Walton Walk,Bronx,Strip,0.037,40.845611,-73.912509,5,35
+X148C7,Jerome Playground South,Bronx,Recreational Field/Courts,0.345,40.844859,-73.913862,5,35
+X148D,Walton Slope,Bronx,Parkway,0.55,40.845106,-73.911594,6,33
+X148D1,Morris Mesa,Bronx,Playground,0.15,40.845339,-73.909969,5,33
+X148E1,Park,Bronx,Undeveloped,0.032,40.845162,-73.906265,4,28
+X148F1,Park,Bronx,Undeveloped,0.897,40.844287,-73.899071,0,29
+X148F2,Park,Bronx,Undeveloped,0.511,40.844079,-73.898075,0,33
+X148F3,Park,Bronx,Undeveloped,0.592,40.844309,-73.900263,1,28
+X148F4,Park,Bronx,Undeveloped,0.759,40.844559,-73.902044,2,27
+X148F5,Park,Bronx,Strip,0.017,40.845472,-73.904146,3,33
+X148G,Park,Bronx,Strip,0.038,40.844209,-73.894363,0,29
+X148G1,Park,Bronx,Strip,0.025,40.843687,-73.893058,0,30
+X148G2,Park,Bronx,Strip,0.046,40.843452,-73.894075,0,30
+X148H,Admiral Farragut Playground,Bronx,Playground,1.359,40.842956,-73.891781,1,30
+X148H1,Prospect Playground,Bronx,Jointly Operated Playground,1.438,40.843271,-73.89072,1,33
+X148H2,Fairmount Playground,Bronx,Triangle/Plaza,0.47,40.842803,-73.88963,1,30
+X148H3,Park,Bronx,Strip,0.023,40.842125,-73.888622,2,29
+X148I,Park,Bronx,Strip,0.027,40.841305,-73.887251,2,30
+X148I2,Park,Bronx,Strip,0.023,40.840112,-73.885082,2,27
+X148I3,Park,Bronx,Strip,0.03,40.839321,-73.883304,2,25
+X148J,Park,Bronx,Strip,0.083,40.837248,-73.877392,2,12
+X148J2,Boone Slope,Bronx,Strip,0.03,40.837122,-73.882264,2,16
+X148K2,St. Lawrence Triangle,Bronx,Triangle/Plaza,0.14,40.834992,-73.867827,2,43
+X148K3,Wood Park,Bronx,Triangle/Plaza,0.191,40.835133,-73.865276,2,59
+X148K4,Park,Bronx,Triangle/Plaza,0.138,40.834334,-73.865607,2,58
+X148L,Virginia Playground,Bronx,Playground,0.461,40.834227,-73.862136,2,62
+X148L1,Virginia Park,Bronx,Neighborhood Park,0.918,40.833473,-73.862168,2,55
+X148M,Chief Dennis L. Devlin Park,Bronx,Triangle/Plaza,0.52,40.831976,-73.854682,2,72
+X148M1,Havemeyer Playground,Bronx,Playground,0.442,40.829904,-73.847862,2,30
+X149,Miele Park,Bronx,Triangle/Plaza,0.39,40.834807,-73.826163,0,25
+X150E,Fordham Landing Playground,Bronx,Playground,3.9,40.864402,-73.909778,3,10
+X150G,Siren Slope,Bronx,Parkway,0.275,40.876779,-73.90399,2,54
+X150H,Crescent Park,Bronx,Triangle/Plaza,0.436,40.879756,-73.902129,2,53
+X150I,Cooney Grauer Field,Bronx,Recreational Field/Courts,1.274,40.880296,-73.901425,2,63
+X150J,Bailey Playground,Bronx,Playground,3.533,40.882064,-73.90003,2,39
+X150K,Park,Bronx,Strip,0.088,40.884875,-73.896971,2,26
+X150L,Van Cortlandt's Tail,Bronx,Triangle/Plaza,0.35,40.886085,-73.899698,2,40
+X150M,Park,Bronx,Undeveloped,0.03,40.865751,-73.907984,2,11
+X151,P.O. Serrano Playground,Bronx,Neighborhood Park,2.618,40.823401,-73.851017,0,5
+X152,Vinmont Veteran Park,Bronx,Jointly Operated Playground,3.5,40.902441,-73.90493,0,19
+X153,Merriam Playground,Bronx,Playground,2.944,40.83964,-73.926772,2,21
+X154,Melrose Playground,Bronx,Playground,1.001,40.820483,-73.91844,2,60
+X155,Patterson Playground,Bronx,Jointly Operated Playground,2.37,40.815788,-73.922295,4,65
+X156,Eastchester Playground,Bronx,Playground,1.025,40.869759,-73.852752,1,15
+X157,Mazzei Playground,Bronx,Playground,1.59,40.862536,-73.858459,1,18
+X158,Sedgwick Playground,Bronx,Playground,1.054,40.845707,-73.923398,2,12
+X159,Captain William Harry Thompson Playground,Bronx,Neighborhood Park,1.0,40.834345,-73.877758,3,8
+X160,Caserta Playground,Bronx,Jointly Operated Playground,1.0,40.837335,-73.854024,3,53
+X161,Gun Hill Playground,Bronx,Playground,0.716,40.874683,-73.865485,2,28
+X162,Parkside Playground,Bronx,Playground,0.817,40.868394,-73.868047,2,32
+X163,Loreto Playground,Bronx,Community Park,2.181,40.849061,-73.852125,0,24
+X164,Dawson Playground,Bronx,Jointly Operated Playground,0.743,40.819695,-73.898309,5,39
+X164A,Wishing Well Garden,Bronx,Garden,0.351,40.819506,-73.898644,5,41
+X165,Edenwald Playground,Bronx,Jointly Operated Playground,2.537,40.884366,-73.845012,0,5
+X166,Behagen Playground,Bronx,Playground,3.348,40.825304,-73.901411,3,14
+X168,Nelson Playground,Bronx,Playground,1.264,40.834785,-73.926836,3,24
+X169,Agnes Haywood Playground,Bronx,Jointly Operated Playground,1.32,40.880289,-73.861802,2,29
+X170,The Pearly Gates,Bronx,Playground,0.659,40.838724,-73.845548,3,42
+X171,Spuyten Duyvil Playground,Bronx,Jointly Operated Playground,1.51,40.887047,-73.915869,0,4
+X172,Allerton Playground,Bronx,Jointly Operated Playground,1.597,40.865989,-73.850526,1,1
+X174,Webster Playground,Bronx,Playground,0.744,40.859379,-73.892883,3,84
+X175,Riverbend Playground,Bronx,Jointly Operated Playground,0.637,40.872061,-73.90577,2,25
+X176,Taylor Playground,Bronx,Jointly Operated Playground,1.578,40.839001,-73.866112,2,19
+X177,Castle Hill Playground,Bronx,Jointly Operated Playground,1.368,40.839242,-73.853212,2,33
+X178,Matthews Muliner Playground,Bronx,Playground,1.02,40.846911,-73.861493,1,31
+X180,Whalen Playground,Bronx,Triangle/Plaza,0.326,40.874409,-73.877867,2,26
+X182,Millbrook Playground,Bronx,Playground,1.053,40.804366,-73.916669,2,40
+X183,Bruckner Playground,Bronx,Jointly Operated Playground,1.053,40.82677,-73.82857,0,14
+X185,Dunbar Playground,Bronx,Jointly Operated Playground,1.44,40.823014,-73.906461,2,24
+X186,Riverdale Playground,Bronx,Jointly Operated Playground,2.58,40.887735,-73.914919,0,16
+X188,Wakefield Playground,Bronx,Jointly Operated Playground,1.104,40.901925,-73.854532,2,27
+X190,Tiffany Playground,Bronx,Jointly Operated Playground,1.144,40.824831,-73.894358,5,46
+X191A,Bicentennial Veterans Memorial Park,Bronx,Neighborhood Park,9.395,40.823507,-73.813861,0,6
+X191D,Park,Bronx,Strip,0.008,40.816249,-73.799075,0,1
+X193,Stars & Stripes Playground,Bronx,Jointly Operated Playground,2.646,40.885422,-73.839532,2,9
+X194,Captain Rivera Playground,Bronx,Playground,0.988,40.817933,-73.90693,3,16
+X195A,Colgate Close,Bronx,Neighborhood Park,1.871,40.824159,-73.881491,2,16
+X195B,Park,Bronx,Strip,0.102,40.825664,-73.877321,3,49
+X195C,Park,Bronx,Strip,0.007,40.830176,-73.830226,0,29
+X195D,Park,Bronx,Strip,0.006,40.82712,-73.857663,1,17
+X195E,Park,Bronx,Undeveloped,0.042,40.828656,-73.843104,0,1
+X195F,Park,Bronx,Strip,0.025,40.829172,-73.843553,0,1
+X196,Haffen Park,Bronx,Neighborhood Park,9.238,40.873684,-73.839168,2,2
+X197,Mosholu Playground,Bronx,Jointly Operated Playground,0.412,40.87252,-73.882923,3,37
+X200,Clark Playground,Bronx,Jointly Operated Playground,0.722,40.813719,-73.921306,5,65
+X201,Seton Park,Bronx,Community Park,11.689,40.886053,-73.91672,0,1
+X202,Marble Hill Playground,Bronx,Playground,1.646,40.877498,-73.908204,2,61
+X203,Randall Playground,Bronx,Playground,1.0,40.819301,-73.849602,0,5
+X204,Story Playground,Bronx,Jointly Operated Playground,2.075,40.822915,-73.862846,0,21
+X205,FDNY-EMT Yadira Arroyo Playground,Bronx,Jointly Operated Playground,0.322,40.828418,-73.858005,1,19
+X206,Morgan Playground,Bronx,Jointly Operated Playground,0.782,40.832278,-73.907442,0,22
+X207,Pontiac Playground,Bronx,Jointly Operated Playground,0.913,40.814256,-73.90824,3,35
+X208,Haviland Playground,Bronx,Jointly Operated Playground,0.84,40.829032,-73.858597,1,17
+X209,Wave Hill,Bronx,Historic House Park,20.867,40.898887,-73.912435,0,1
+X211,Stebbins Playground,Bronx,Jointly Operated Playground,0.83,40.82278,-73.89854,5,36
+X214,Magenta Playground,Bronx,Jointly Operated Playground,1.205,40.87374,-73.867856,2,21
+X215,Valentine Varian House,Bronx,Historic House Park,0.455,40.877345,-73.879422,3,28
+X216,Abigail Playground,Bronx,Playground,0.529,40.817323,-73.904658,4,25
+X217,Willis Playground,Bronx,Jointly Operated Playground,1.882,40.810934,-73.922951,4,52
+X219,Arcilla Playground,Bronx,Jointly Operated Playground,1.377,40.827103,-73.914311,0,26
+X221,Space Time Playground,Bronx,Jointly Operated Playground,1.28,40.822317,-73.859862,0,16
+X222,Gouverneur Playground,Bronx,Playground,0.977,40.835724,-73.903438,0,17
+X224,MacLaughlin Playground,Bronx,Playground,0.284,40.887918,-73.905307,2,42
+X225,Park,Bronx,Undeveloped,0.022,40.833739,-73.915901,4,39
+X226,Park,Bronx,Undeveloped,0.013,40.838132,-73.912324,4,33
+X228,I-Am-Park,Bronx,Jointly Operated Playground,0.712,40.811286,-73.910187,4,13
+X232,Burns Playground,Bronx,Jointly Operated Playground,1.623,40.863256,-73.836595,0,3
+X233,Fountain Of Youth Playground,Bronx,Jointly Operated Playground,1.375,40.813987,-73.905247,5,39
+X233A,El Flamboyan Garden,Bronx,Garden,0.402,40.813615,-73.90561,4,39
+X235,Grove Hill Playground,Bronx,Jointly Operated Playground,1.186,40.819882,-73.908861,2,27
+X236,Mapes Pool,Bronx,Neighborhood Park,0.68,40.846603,-73.886301,0,33
+X237,Yankee Stadium Garages/Lots,Bronx,Lot,11.414,40.825858,-73.927227,1,74
+X239,Castle Hill Little League Field,Bronx,Recreational Field/Courts,1.707,40.832419,-73.844027,2,3
+X241,Hoe Garden,Bronx,Garden,0.23,40.822626,-73.890071,4,49
+X242,Youth Village,Bronx,Playground,0.27,40.828691,-73.902904,0,20
+X243,Estella Diggs Park,Bronx,Neighborhood Park,0.919,40.82898,-73.906161,0,23
+X243A,Garden,Bronx,Garden,0.095,40.828452,-73.906184,0,21
+X244,Grand Playground,Bronx,Playground,0.381,40.856025,-73.907217,4,59
+X245,River Garden,Bronx,Garden,0.44,40.841973,-73.876668,2,9
+X246,Brook Park,Bronx,Garden,0.76,40.809542,-73.918733,4,57
+X247,Fox Park,Bronx,Neighborhood Park,0.94,40.814898,-73.898482,3,26
+X248,Barretto Park,Bronx,Neighborhood Park,0.12,40.812923,-73.888763,1,13
+X250,Kingsbridge Heights Community Center,Bronx,Buildings/Institutions,0.329,40.877574,-73.900693,2,41
+X251,Co-op City Field,Bronx,Recreational Field/Courts,3.4,40.875816,-73.823636,0,4
+X252,Bathgate Playground,Bronx,Neighborhood Park,2.5,40.852806,-73.894268,1,42
+X253,Ambrosini Field,Bronx,Recreational Field/Courts,6.1,40.844501,-73.783393,0,12
+X254,Lot,Bronx,Lot,1.194,40.831177,-73.923435,3,75
+X255,Bill Rainey Park,Bronx,Recreational Field/Courts,7.738,40.818788,-73.897492,5,43
+X256,Pelham Bay Little League,Bronx,Recreational Field/Courts,1.26,40.841573,-73.839337,2,34
+X257,Mount Hope Playground,Bronx,Playground,0.7,40.850303,-73.909447,5,52
+X258,Cleopatra Playground,Bronx,Playground,0.618,40.845429,-73.904215,3,33
+X259,Raoul Wallenberg Forest,Bronx,Nature Area,4.73,40.887464,-73.917809,0,0
+X260,Julio Carballo Fields,Bronx,Recreational Field/Courts,3.351,40.815598,-73.889264,2,20
+X261,Kwame Ture Recreation Center,Bronx,Buildings/Institutions,1.88,40.844272,-73.91939,5,37
+X262,Harding Park,Bronx,Neighborhood Park,2.16,40.809314,-73.856615,0,1
+X263,Quarry Ballfields,Bronx,Recreational Field/Courts,4.417,40.850865,-73.890858,0,52
+X264,Field Of Dreams Court,Bronx,Recreational Field/Courts,0.172,40.826601,-73.892301,5,35
+X265,Galileo Playground,Bronx,Playground,0.714,40.848604,-73.915688,3,37
+X266,Vidalia Park,Bronx,Neighborhood Park,2.136,40.843866,-73.881432,2,19
+X267,Eae J Mitchell Park,Bronx,Neighborhood Park,0.183,40.836479,-73.884423,2,16
+X268,Givans Creek Woods,Bronx,Nature Area,10.735,40.880073,-73.829839,1,7
+X269,Cpl Fischer Park,Bronx,Neighborhood Park,0.44,40.840488,-73.923078,2,39
+X270,Freeman Garden,Bronx,Garden,0.05,40.829357,-73.890659,3,17
+X271,Grant Park,Bronx,Neighborhood Park,4.72,40.836852,-73.912955,4,47
+X272,Ranaqua Playground,Bronx,Neighborhood Park,0.972,40.806716,-73.922188,3,66
+X273,Rock Garden Park,Bronx,Neighborhood Park,0.977,40.835283,-73.885117,2,17
+X274,Mount Hope Garden,Bronx,Playground,0.28,40.852552,-73.905348,5,54
+X275,Mosaic Success Garden,Bronx,Garden,0.286,40.840539,-73.925442,2,21
+X276,Granja Farm OTF,Bronx,Garden,0.375,40.815667,-73.911466,3,34
+X277,St. Luke's Park,Bronx,Garden,0.401,40.805636,-73.915382,3,39
+X277A,United We Stand Garden,Bronx,Garden,0.344,40.805368,-73.915533,3,40
+X278,Boston Garden,Bronx,Triangle/Plaza,0.024,40.865518,-73.861419,1,34
+X279,City Island Wetlands,Bronx,Nature Area,8.005,40.847868,-73.791809,0,9
+X280,Washington Park,Bronx,Playground,0.516,40.855781,-73.893652,2,69
+X281,Stop & Go Playground,Bronx,Playground,0.316,40.844986,-73.898772,0,33
+X282,Seabury Playground,Bronx,Playground,0.186,40.836481,-73.887857,3,16
+X283,Beanstalk Playground,Bronx,Playground,0.267,40.853803,-73.916728,2,19
+X284,Printers Park,Bronx,Playground,1.341,40.82394,-73.890844,5,42
+X285,Padre Plaza,Bronx,Garden,0.367,40.80791,-73.917429,3,51
+X287,Ogden Plimpton Playground,Bronx,Playground,0.229,40.841868,-73.923676,2,19
+X288,West Farms Rapids,Bronx,Neighborhood Park,1.016,40.841133,-73.877757,2,10
+X289,Mapes Park,Bronx,Neighborhood Park,1.868,40.847224,-73.885806,0,43
+X290,Longfellow Playground,Bronx,Playground,0.367,40.825588,-73.887543,5,27
+X291,Walton Park,Bronx,Playground,0.344,40.855222,-73.905111,4,71
+X292,Mabel Hampton Playground,Bronx,Playground,0.436,40.854556,-73.903985,4,73
+X293,Garden Of Happiness,Bronx,Garden,0.341,40.84862,-73.885136,0,24
+X294,Palmer Inlet,Bronx,Nature Area,7.49,40.843658,-73.816293,0,4
+X295,Half-Nelson Playground,Bronx,Playground,0.61,40.846807,-73.919332,4,25
+X296,Taqwa Community Farm,Bronx,Garden,0.494,40.832574,-73.929016,2,53
+X297,Garden Of Eden,Bronx,Garden,0.207,40.843428,-73.90733,5,21
+X298,Garden Of Life,Bronx,Garden,0.183,40.843518,-73.907971,4,19
+X299,Little Claremont Playground,Bronx,Playground,0.549,40.838764,-73.903732,0,9
+X300,Davidson Playground,Bronx,Playground,0.207,40.855051,-73.90769,4,56
+X301,Park,Bronx,Managed Sites,1.13,40.805559,-73.849514,0,0
+X302,Thorpe Family Playground,Bronx,Playground,0.201,40.856226,-73.894881,3,40
+X303,Sweetgum Community Garden,Bronx,Garden,0.061,40.833123,-73.930418,2,53
+X304,Tiffany Street Pier,Bronx,Waterfront Facility,4.231,40.805439,-73.890679,0,2
+X305,Concrete Plant Park,Bronx,Neighborhood Park,6.282,40.825732,-73.885086,5,22
+X306,Garrison Park,Bronx,Neighborhood Park,0.995,40.822009,-73.884329,3,3
+X307,Barretto Point Park,Bronx,Neighborhood Park,12.224,40.805,-73.888363,0,1
+X308,North Brother Island,Bronx,Nature Area,30.395,40.800932,-73.898393,0,0
+X310,Locust Point Marina,Bronx,Managed Sites,22.07,40.815313,-73.805555,0,2
+X311,West Farms Soldiers Cemetery,Bronx,Cemetery,0.68,40.843672,-73.879214,2,15
+X312,Ferris Family Burial Plot,Bronx,Cemetery,0.133,40.838703,-73.841939,3,36
+X313,El Batey Borincano Garden,Bronx,Garden,0.17,40.820705,-73.90932,2,24
+X314,Isla Verde Garden,Bronx,Garden,0.16,40.814938,-73.906844,4,36
+X315,Bryant Hill Garden,Bronx,Garden,0.34,40.819904,-73.887183,3,29
+X316,Genesis Community Garden,Bronx,Garden,0.054,40.829593,-73.904472,0,20
+X317,Rainbow Garden,Bronx,Garden,0.174,40.82327,-73.914896,0,37
+X318,Franklin Memorial Garden,Bronx,Garden,0.12,40.826293,-73.905289,0,17
+X319,Jackson Forest Garden,Bronx,Garden,0.18,40.828161,-73.902513,0,21
+X320,Jardin De La Familia,Bronx,Garden,0.32,40.837987,-73.903573,0,11
+X321,Claremont Neighborhood Garden,Bronx,Garden,0.19,40.834121,-73.910168,2,29
+X322,Jardin De Las Rosas,Bronx,Garden,0.06,40.858088,-73.904739,5,62
+X323,El Batey de Doña Provi Garden,Bronx,Garden,0.13,40.847893,-73.896459,1,38
+X324,176th Street Community Garden,Bronx,Garden,0.213,40.848003,-73.909615,5,40
+X325,Taylor-Soundview Block Assoc. Garden,Bronx,Garden,0.13,40.816995,-73.861186,0,5
+X326,Daly Ave Garden,Bronx,Garden,0.172,40.844118,-73.883459,1,26
+X327,La Isla Garden,Bronx,Garden,0.11,40.831919,-73.929281,3,52
+X328,Las Casitas Community Garden,Bronx,Garden,0.19,40.835557,-73.925374,2,35
+X329,Miracle Garden,Bronx,Garden,0.11,40.84258,-73.887931,2,28
+X330,P.S. 186 Day Treatment Program,Bronx,Garden,0.07,40.832044,-73.898428,1,15
+X331,Townsend Garden,Bronx,Garden,0.15,40.846932,-73.911045,5,37
+X332,Schomberg Academy Garden,Bronx,Garden,0.032,40.823375,-73.898998,4,31
+X333,Woodycrest Community Garden,Bronx,Garden,0.012,40.831263,-73.929379,2,55
+X334,Mohegan Triangle,Bronx,Playground,0.096,40.844271,-73.884709,1,31
+X335,Risse Street Park,Bronx,Neighborhood Park,0.806,40.878526,-73.885215,4,35
+X336,Hunts Point Riverside Park,Bronx,Neighborhood Park,0.426,40.81772,-73.881669,0,3
+X337,Latinos Unidos Garden,Bronx,Garden,0.116,40.821517,-73.914048,2,42
+X338,Courtlandt Avenue Association Garden,Bronx,Garden,0.171,40.822412,-73.916,1,38
+X339,Angie Lee Gonzales Garden,Bronx,Garden,0.131,40.836693,-73.884688,2,15
+X340,CS 134 Community Improvement Garden,Bronx,Garden,0.16,40.83099,-73.895014,2,12
+X341,Edith Garden,Bronx,Garden,0.116,40.822694,-73.912321,1,31
+X342,Model T Senior Citizen's Garden,Bronx,Garden,0.272,40.830948,-73.894025,2,9
+X343,Davidson Ave. Community Gardeners Group,Bronx,Garden,0.115,40.864255,-73.900931,5,85
+X344,Mill Pond Park,Bronx,Neighborhood Park,11.57,40.822818,-73.931723,4,23
+X345,St. Ann's Block Association Garden,Bronx,Garden,0.029,40.81746,-73.911624,2,47
+X346,Volky Garden & Flowers,Bronx,Garden,0.114,40.847023,-73.882545,1,17
+X347,Vogue Garden,Bronx,Garden,0.047,40.820537,-73.914018,2,43
+X348,River Avenue Parks,Bronx,Playground,0.67,40.825507,-73.926912,2,78
+X349,Jardin de la Roca,Bronx,Garden,0.227,40.822931,-73.912825,0,32
+X350,Melrose Commons Park,Bronx,Neighborhood Park,1.381,40.824907,-73.91264,0,28
+X351,811 Family and Friends Garden,Bronx,Garden,0.064,40.822923,-73.916463,1,38
+X352,Family Group Garden,Bronx,Garden,0.101,40.821874,-73.914137,1,42
+X353,Yolanda García Park,Bronx,Neighborhood Park,1.075,40.823107,-73.913814,0,33
+X354,P.S. 29 Ballfield,Bronx,Jointly Operated Playground,1.107,40.821592,-73.916134,1,40
+X355,Leave it Better Kids' Garden,Bronx,Garden,0.244,40.852322,-73.910509,4,49
+X356,Little Green Garden,Bronx,Garden,0.116,40.824065,-73.914987,0,39
+X357,Rainbow Garden of Life and Health,Bronx,Garden,0.248,40.821493,-73.915539,1,41
+X358,College Avenue Garden,Bronx,Garden,0.43,40.838043,-73.909939,2,23
+X360,Citywide Services Shops and Storehouse,Bronx,Operations,1.326,40.80277,-73.909289,2,6
+X361,Synergi Urban Garden UCFP,Bronx,Garden,0.336,40.829279,-73.891138,3,17
+X362,Catherine Scott Promenade,Bronx,Waterfront Facility,0.53,40.855101,-73.791485,0,10
+X363,Centro Cultural Rincon Criollo,Bronx,Garden,0.179,40.820522,-73.912045,2,39
+X365,Black Joy Farm,Bronx,Garden,0.098,40.821989,-73.892587,5,54
+X366,United Gardens,Bronx,Undeveloped,0.037,40.847683,-73.893332,0,36
+X368,Park,Bronx,Undeveloped,2.25,40.817714,-73.931543,3,29
+X369,Watson Houses Playground,Bronx,Playground,0.26,40.826083,-73.881045,3,32
+X370,Hart Island,Bronx,Managed Sites,119.095,40.853703,-73.769943,0,0
+X371,Park,Bronx,Undeveloped,3.876,40.881667,-73.901151,2,58
+X372,Garden of Youth,Bronx,Garden,0.157,40.849249,-73.885098,0,22
+X373,Justice Sotomayor Houses Playground,Bronx,Playground,0.227,40.827745,-73.864127,2,16
