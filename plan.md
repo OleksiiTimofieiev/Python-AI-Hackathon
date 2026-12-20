@@ -32,7 +32,14 @@ population: Nora
 
 2-3 questions for locations:
 100%
-parks: quontiny of subway station in radius of 800m (0.3), quantity of restaraunts location - 500m (0.2),population (0.5)
+parks: 
+
+- accesebility of the subway (0.3), 
+- quantiny of subway station in radius of 800m (0.2), 
+- quantity of restaraunts location - 500m (0.2), 
+- population (0.3),
+
+park 1 = 1/0*0.3 + 20*0.2 + 100 *0.2 + 20000*0.3
 
 
 
