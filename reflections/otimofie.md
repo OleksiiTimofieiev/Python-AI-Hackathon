@@ -1,0 +1,3 @@
+- captain
+- overall implementation planning
+- coordinating the Team
