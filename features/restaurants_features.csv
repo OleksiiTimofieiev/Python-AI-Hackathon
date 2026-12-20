@@ -1,4 +1,4 @@
-camis,name,borough,cuisine,lat,lon,nearest_park_id,nearest_park,nearest_park_m,nearest_subway,nearest_subway_m,git l
+camis,name,borough,cuisine,lat,lon,nearest_park_id,nearest_park,nearest_park_m,nearest_subway,nearest_subway_m,last_inspection
 50075766,MOMO CRAVE,Queens,Asian/Asian Fusion,40.746891963273,-73.896425077029,Q067,Pigeon Paradise,198,69 St,63,2026-01-15
 50109067,BUBBA'S CHICKEN,Staten Island,Chicken,40.638662452589,-74.08748764206,R123,Cottages Hill New Brighton Park,188,Tompkinsville,1084,2024-10-25
 50101607,VIDA'S BROOKLYN,Brooklyn,Frozen Desserts,40.691765263545,-73.947864277541,B351,Kosciuszko Pool,147,Myrtle-Willoughby Avs,327,2020-01-22

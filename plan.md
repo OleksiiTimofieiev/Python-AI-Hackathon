@@ -32,7 +32,13 @@ population: Nora
 
 2-3 questions for locations:
 100%
-parks: quontiny of subway station in radius of 800m (0.3), quantity of restaraunts location - 500m (0.2), square (0.5)
+parks: quontiny of subway station in radius of 800m (0.3), quantity of restaraunts location - 500m (0.2),population (0.5)
+
+
+
+
+
+
 restaurants: distance to park (0.25), distance to subway (0.25), last_inspection (0.5)
 
 
