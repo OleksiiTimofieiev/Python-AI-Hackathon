@@ -1,71 +1,47 @@
-# Python AI Hackathon
+# City Pulse Lab
 
-## Setting up the environment with `make`
+Обираємо 3–5 парків Нью-Йорка для міських подій: доступність, метро, ресторани поруч, населення, баланс між районами.
 
-The project uses a Python virtual environment in `.venv`, with the packages
-listed in `requirements.txt`. The `Makefile` creates and manages it for you.
+## Команда
 
-You need `make`, `python3` and bash or zsh (macOS or Linux).
+| Учасник | Роль |
+|---|---|
+| Oleksii Timofieiev | очищення парків, ознаки локацій (`location_features`) |
+| Максим (Muzhyk) | очищення метро, модель оцінювання `LocationScorer` |
+| Сергій Орлов | очищення ресторанів, населення поруч з парками (перепис 2020) |
+| Nora Audonnet | очищення населення, мапа |
+| Nazar Shulak | EDA, перевірка `subway_accessibility` |
 
-### Quick start
 
-```sh
-make activate     # creates .venv on first run, then opens a shell with it active
-# ... work: python, pytest, jupyter ...
-make deactivate   # or `exit`: returns to your original shell
-```
+AI-інструменти: [AI_LOG.md](AI_LOG.md).
 
-### Commands
 
-Run `make` with no target to print this list.
+## Запуск
 
-| Command           | What it does                                                                 |
-| ----------------- | ---------------------------------------------------------------------------- |
-| `make help`       | Show the available commands (the default when you run `make`).              |
-| `make create`     | Create `.venv` and sync it with `requirements.txt` when that file changes.   |
-| `make activate`   | Open a new shell with `.venv` active. Runs `make create` first if needed.    |
-| `make deactivate` | Leave the shell opened by `make activate`.                                   |
-| `make clean`      | Delete `.venv`. Deactivate it first if it is active.                         |
+1. Очищення -> `clean_data/`: [otimofie.ipynb](https://colab.research.google.com/github/OleksiiTimofieiev/Python-AI-Hackathon/blob/main/otimofie.ipynb), [muzh1k_oops_ipynb.ipynb](https://colab.research.google.com/github/OleksiiTimofieiev/Python-AI-Hackathon/blob/main/muzh1k_oops_ipynb.ipynb), [Orlov_python_hackathon.ipynb](https://colab.research.google.com/github/OleksiiTimofieiev/Python-AI-Hackathon/blob/main/Orlov_python_hackathon.ipynb), [noraaudonnet.ipynb](https://colab.research.google.com/github/OleksiiTimofieiev/Python-AI-Hackathon/blob/main/noraaudonnet.ipynb), [nazarshulak.ipynb](https://colab.research.google.com/github/OleksiiTimofieiev/Python-AI-Hackathon/blob/main/nazarshulak.ipynb)
+2. Ознаки -> `features/`: [location_features.ipynb](https://colab.research.google.com/github/OleksiiTimofieiev/Python-AI-Hackathon/blob/main/location_features.ipynb)
+3. EDA: [nazarshulak.ipynb](https://colab.research.google.com/github/OleksiiTimofieiev/Python-AI-Hackathon/blob/main/nazarshulak.ipynb)
+4. Населення поруч з парками: [Orlov_python_hackathon.ipynb](https://colab.research.google.com/github/OleksiiTimofieiev/Python-AI-Hackathon/blob/main/Orlov_python_hackathon.ipynb)
 
-### Why `make activate` opens a new shell
+## Дані
 
-`make` cannot change the shell you run it from, so `make activate` starts a new
-shell (your zsh or bash, with your usual config) that has `.venv` active. Run
-`make deactivate` or `exit` inside it to go back to the shell you started from.
+- [set-python-hackathon-data](https://github.com/masters24-cloud/set-python-hackathon-data): `parks`, `subway_stations`, `restaurants`, `population_by_zip`, `subway_accessibility` (14:00).
+- US Census Bureau, перепис 2020: `clean_data/2020_gaz_tracts_36.txt` - координати переписних ділянок штату NY ([Gazetteer Files](https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html)); `clean_data/nyc_census_tract_population_2020.json` - населення за ділянками (Census API, Decennial Census 2020).
 
-### Adding or removing a package
+## Проблеми в даних
 
-Edit `requirements.txt` and save it. `.venv` follows it: packages you add are
-installed, and packages you delete are uninstalled (unless another installed
-package still needs them; their own dependencies stay installed).
+- **parks** (2 122 ->  1 849): 61 дублікат, 41 без району, 61 площа в м² замість акрів (поділили на 4 046,9), 51 без площі/координат/waterfront, 3 з чужим ZIP, 124 непідхожі типи (Lot, Cemetery…) - видалено або виправлено.
+- **subway_stations** (496): 19 переплутаних lat/lon - поміняли місцями; коди районів -> повні назви.
+- **restaurants** (31 506 -> 30 477): 18 написань району -> 5 назв; 888 без координат або поза NYC - видалено; дата `1900-01-01` (4 148) -> пропуск; 142 закриті - видалено.
+- **population_by_zip** (178 -> 177): числа як текст (`"23,072"`) -> число; 4 пропуски -> медіана району; фіктивний ZIP 99999 - видалено.
+- **subway_accessibility** (496): перевірено (унікальні id, `ada` ∈ {0,1,2}, узгоджена з напрямками) - проблем немає.
 
-- In the shell opened by `make activate`, this happens by itself at the next
-  prompt: press Enter or run any command.
-- Anywhere else, run `make create`. It does nothing if `requirements.txt` has
-  not changed since the last sync.
+## Методологія
 
-### Using a different Python version
+Критерії: станції метро в 800 м, ресторани в 500 м, площа, населення.
 
-```sh
-make create PYTHON=python3.12
-```
+EDA: найменше парків на мешканця в Брукліні (1,6 акра / 1 000), найбільше на Стейтен-Айленді (15,9). Парків біля метро (800 м): Мангеттен 95%, Квінс 38%, Стейтен-Айленд 25%.
 
-`PYTHON` is only used when `.venv` is created. To switch an existing
-environment to another version, recreate it:
+---
 
-```sh
-make deactivate   # if you are in the .venv shell
-make clean
-make create PYTHON=python3.12
-```
-
-### Without `make`
-
-`venv.sh` does the work behind the `Makefile`. Sourced, it activates `.venv` in
-your current shell instead of opening a new one:
-
-```sh
-source venv.sh create       # create .venv, install requirements.txt, activate it
-source venv.sh activate     # activate .venv in the current shell
-deactivate                  # deactivate it
-```
+Локально: `make activate` (створює `.venv` з `requirements.txt`), `make help` — усі команди.
