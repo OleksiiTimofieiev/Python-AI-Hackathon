@@ -26,7 +26,7 @@ AI-інструменти: [AI_LOG.md](AI_LOG.md).
 ## Дані
 
 - [set-python-hackathon-data](https://github.com/masters24-cloud/set-python-hackathon-data): `parks`, `subway_stations`, `restaurants`, `population_by_zip`, `subway_accessibility` (14:00).
-- US Census Bureau, перепис 2020: `clean_data/2020_gaz_tracts_36.txt` - координати переписних ділянок штату NY ([Gazetteer Files](https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html)); `clean_data/nyc_census_tract_population_2020.json` - населення за ділянками (Census API, Decennial Census 2020).
+- US Census Bureau, перепис 2020: `raw_data/2020_gaz_tracts_36.txt` - координати переписних ділянок штату NY ([Gazetteer Files](https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html)); `raw_data/nyc_census_tract_population_2020.json` - населення за ділянками (Census API, Decennial Census 2020).
 
 ## Проблеми в даних
 
